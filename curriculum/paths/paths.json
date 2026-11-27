@@ -1,0 +1,6 @@
+[
+  {"id":"physics-from-zero","title":"Physics from Zero","description":"Begin with the mathematical and physical foundations.","courseIds":["FND-04","MAT-01","PHY-01","CMP-01"]},
+  {"id":"undergraduate-review","title":"Undergraduate Review","description":"Review the core undergraduate topics currently available.","courseIds":["MAT-01","PHY-01","CMP-01"]},
+  {"id":"particle-astroparticle","title":"Particle & Astroparticle Physics","description":"Begin the foundational courses for particle physics.","courseIds":["FND-04","MAT-01","PHY-01"]},
+  {"id":"computational-physics","title":"Computational Physics","description":"Start with scientific programming and mathematical tools.","courseIds":["MAT-01","CMP-01"]}
+]

@@ -4,3 +4,11 @@
 @media(max-width:1100px){.metrics{grid-template-columns:repeat(2,minmax(0,1fr))}.course-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.dashboard-row{grid-template-columns:1fr}.heatmap{max-width:680px}}
 @media(max-width:760px){.sidebar,.desktop-caption,.local-label{display:none}.workspace{margin-left:0}.topbar{height:57px;padding:0 16px}.mobile-brand{display:flex;align-items:center;gap:7px;font-size:14px}.mobile-brand svg{color:var(--primary)}.mobile-menu{display:grid}.top-actions{gap:8px}.main-content{padding:22px 15px 25px;gap:16px}.panel{padding:15px}.block-panel{padding:0}.metrics{gap:9px}.metric{min-height:132px;padding:12px}.metric>strong{font-size:26px}.metric-label{font-size:11px}.metric-label svg{width:16px}.course-grid{grid-template-columns:1fr}.course-card h3{min-height:0}.bottom-nav{display:flex;position:fixed;bottom:0;left:0;right:0;z-index:30;background:var(--surface);border-top:1px solid var(--border);justify-content:space-around;padding:5px 4px calc(5px + env(safe-area-inset-bottom))}.bottom-nav .nav-link{flex:1;display:flex;flex-direction:column;gap:3px;align-items:center;padding:7px 2px;font-size:10px;text-align:center}.mobile-drawer{display:flex;flex-direction:column;position:fixed;inset:57px 0 auto 0;background:var(--surface);padding:10px 15px;border-bottom:1px solid var(--border);box-shadow:0 12px 20px #0002;z-index:25}footer{padding-bottom:90px}.filter-row{flex-wrap:wrap}.segments button{padding:6px 10px}.heatmap{gap:1.5px}.block-header{padding:14px}.block-body{padding:12px}.theme-options button{padding:12px}.section-heading h2{font-size:16px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
+
+/* Core tracker additions */
+.level-filter { display:flex; align-items:center; gap:12px; margin:12px 0; font-size:14px; }
+.level-filter select { background:var(--color-surface, transparent); color:inherit; border:1px solid currentColor; border-radius:8px; padding:8px; max-width:80%; }
+.prior-mode { margin:8px 0; }
+.prior-label { display:block; font-size:11px; opacity:.75; }
+.path-button { border:1px solid #0d9488; border-radius:8px; padding:8px 14px; color:inherit; cursor:pointer; margin-top:8px; }
+.path-button:disabled { opacity:.65; cursor:default; }

@@ -1,4 +1,20 @@
-import { BookOpen, Atom, Code2, GraduationCap } from 'lucide-react';
+import { Link } from 'react-router-dom';
+import { Route } from 'lucide-react';
 import { PageIntro } from '../../components/ui/PageIntro';
-const paths=[{title:'Physics from Zero',description:'From mathematical foundations to introductory physics.',Icon:BookOpen},{title:'Undergraduate Review',description:'Revisit the core undergraduate curriculum.',Icon:GraduationCap},{title:'Particle & Astroparticle Physics',description:'Build the foundations for high-energy physics research.',Icon:Atom},{title:'Computational Physics',description:'Develop scientific programming and numerical methods.',Icon:Code2}];
-export function PathsPage(){return <><PageIntro title="Learning Paths" description="Preview of the planned academic pathways. Selection will be implemented with the path engine."/><div className="course-grid">{paths.map(({title,description,Icon})=><section className="panel" key={title}><div className="icon-tile"><Icon size={24}/></div><h2>{title}</h2><p className="muted">{description}</p><span className="status">Planned path</span></section>)}</div></>;}
+import { ProgressBar } from '../../components/ui/ProgressBar';
+import { paths, resolvePath, pathTopicIds } from '../../services/pathService';
+import { courses } from '../../services/curriculumService';
+import { useLearningStore } from '../../stores/learningStore';
+import { calculateProgress, countCompleted } from '../../domain/progress/calculateProgress';
+export function PathsPage(){
+  const {activePath,customCourses,completed,setActivePath,toggleCustomCourse}=useLearningStore();
+  const active=resolvePath(activePath,customCourses);
+  return <><PageIntro title="Learning Paths" description="Choose a direction. Progress is shared across every path. These are preview routes."/>
+    <div className="course-grid">{[...paths,resolvePath('custom',customCourses)].map(p=>{
+      const ids=pathTopicIds(p.courseIds),n=countCompleted(ids,completed),selected=active.id===p.id;
+      return <section className="panel" key={p.id}><div className="icon-tile"><Route size={24}/></div><h2>{p.title}</h2><p className="muted">{p.description}</p><ProgressBar value={calculateProgress(n,ids.length)}/><p className="muted">{n}/{ids.length} topics · {p.courseIds.length} courses</p><button className="path-button" disabled={selected} onClick={()=>setActivePath(p.id)}>{selected?'Active path':'Select path'}</button></section>;
+    })}</div>
+    <section className="panel"><h2>Active path · {active.title}</h2>{courses.filter(c=>active.courseIds.includes(c.id)).map(c=><Link className="result-row" key={c.id} to={`/curriculum/course/${c.id}`}><strong>{c.title}</strong></Link>)}{!active.courseIds.length&&<p className="muted">Choose courses below to start.</p>}</section>
+    <section className="panel"><h2>Customize your path</h2>{courses.map(c=><label className="topic-row" key={c.id}><input type="checkbox" checked={customCourses.includes(c.id)} onChange={()=>toggleCustomCourse(c.id)}/><span>{c.title}</span></label>)}</section>
+  </>;
+}

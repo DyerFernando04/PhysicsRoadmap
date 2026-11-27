@@ -21,3 +21,13 @@ for (const c of courses) {
   for (const id of [...c.prerequisites.required,...c.prerequisites.recommended]) if (!courses.some(x=>x.id===id)) throw new Error(`Unknown prerequisite: ${id}`);
 }
 export const topicIds = new Set(allTopics.map(t=>t.id));
+// Required prerequisites must form a directed acyclic graph.
+const visiting=new Set<string>(),visited=new Set<string>();
+function visit(id:string){
+  if(visiting.has(id))throw new Error(`Circular prerequisite: ${id}`);
+  if(visited.has(id))return;
+  visiting.add(id);
+  for(const dependency of courses.find(c=>c.id===id)!.prerequisites.required)visit(dependency);
+  visiting.delete(id);visited.add(id);
+}
+for(const c of courses)visit(c.id);

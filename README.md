@@ -1,6 +1,6 @@
 # Physics Roadmap
 
-From fundamentals to research. An open-learning tracker for physics, starting with a development preview (v0.1.0).
+From fundamentals to research. An open-learning tracker for physics, starting with a development preview (v0.2.0).
 
 ## Run locally
 
@@ -33,3 +33,7 @@ The first installation generates `package-lock.json`; commit it after validating
 This is a development preview. Do not depend on it for irreplaceable long-term progress: backup and migrations are not yet implemented. Clearing browser data will remove local progress. Multiple tabs may overwrite one another. No public GitHub repository or deployment is created by this archive.
 
 See `docs/ARCHITECTURE.md` and `docs/ROADMAP.md`.
+
+## v0.2.0 — Core tracker preview
+
+Adds selectable and custom learning paths, prior-knowledge marking, level filtering, unit and prerequisite progress, recent-course ordering and required-prerequisite cycle validation. The sample curriculum is unchanged. Storage retains the v0.1 key and reads the old format. Study sessions, goals, streaks and backups remain planned. Local progress is specific to the browser origin; retain the same localhost URL/port when testing updates.
