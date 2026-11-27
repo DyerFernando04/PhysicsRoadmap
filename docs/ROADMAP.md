@@ -1,0 +1,28 @@
+# Development roadmap
+
+## Phase 01 — Project initialization
+- [x] React + TypeScript + Vite source scaffold
+- [x] Tailwind configuration and visual tokens
+- [x] Desktop and mobile navigation
+- [x] Seven page routes and theme selection
+- [ ] Install dependencies, compile and verify in browser
+
+## Phase 02 — Curriculum system
+- [x] Sample JSON courses, parsing and duplicate checks
+- [x] Initial searchable hierarchy
+- [ ] Full catalog, paths, indexes and prerequisite graph validation
+
+## Phase 03 — Core tracker
+- [x] Preview checkbox and local progress storage
+- [x] Preview derived progress in overview and statistics
+- [ ] Stable schema, prior knowledge, undo, migrations and backups
+- [ ] Complete tests and learning paths
+
+## Phase 04 — Habit tracking
+- [ ] Sessions, goals, streaks, local calendar and activity heatmap
+
+## Phase 05 — Statistics and achievements
+- [ ] Historical statistics and achievement engine
+
+## Phase 06 — Quality and release
+- [ ] Accessibility, responsive browser tests, storage tests, CI and deployment

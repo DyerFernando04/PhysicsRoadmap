@@ -1,0 +1,80 @@
+{
+  "id": "FND-04",
+  "title": "Foundations of Physics",
+  "level": "00",
+  "area": "physics",
+  "version": 1,
+  "status": "draft",
+  "prerequisites": {
+    "required": [],
+    "recommended": []
+  },
+  "blocks": [
+    {
+      "id": "FND-04-B001",
+      "title": "Measurements",
+      "units": [
+        {
+          "id": "FND-04-U001",
+          "title": "Physical quantities",
+          "topics": [
+            {
+              "id": "FND-04-T001",
+              "title": "SI base units"
+            },
+            {
+              "id": "FND-04-T002",
+              "title": "Derived units"
+            },
+            {
+              "id": "FND-04-T003",
+              "title": "Dimensional analysis"
+            }
+          ]
+        },
+        {
+          "id": "FND-04-U002",
+          "title": "Measurement and estimation",
+          "topics": [
+            {
+              "id": "FND-04-T004",
+              "title": "Significant figures"
+            },
+            {
+              "id": "FND-04-T005",
+              "title": "Orders of magnitude"
+            },
+            {
+              "id": "FND-04-T006",
+              "title": "Measurement uncertainty"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "FND-04-B002",
+      "title": "Vectors",
+      "units": [
+        {
+          "id": "FND-04-U003",
+          "title": "Vector fundamentals",
+          "topics": [
+            {
+              "id": "FND-04-T007",
+              "title": "Scalars and vectors"
+            },
+            {
+              "id": "FND-04-T008",
+              "title": "Vector components"
+            },
+            {
+              "id": "FND-04-T009",
+              "title": "Vector addition"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

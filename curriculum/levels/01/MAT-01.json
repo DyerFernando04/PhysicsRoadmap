@@ -1,0 +1,66 @@
+{
+  "id": "MAT-01",
+  "title": "Differential Calculus",
+  "level": "01",
+  "area": "mathematics",
+  "version": 1,
+  "status": "draft",
+  "prerequisites": {
+    "required": [],
+    "recommended": []
+  },
+  "blocks": [
+    {
+      "id": "MAT-01-B001",
+      "title": "Limits and Continuity",
+      "units": [
+        {
+          "id": "MAT-01-U001",
+          "title": "Limits",
+          "topics": [
+            {
+              "id": "MAT-01-T001",
+              "title": "Definition of a limit"
+            },
+            {
+              "id": "MAT-01-T002",
+              "title": "One-sided limits"
+            },
+            {
+              "id": "MAT-01-T003",
+              "title": "Continuity"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "MAT-01-B002",
+      "title": "Differentiation",
+      "units": [
+        {
+          "id": "MAT-01-U002",
+          "title": "Derivatives",
+          "topics": [
+            {
+              "id": "MAT-01-T004",
+              "title": "Definition of the derivative"
+            },
+            {
+              "id": "MAT-01-T005",
+              "title": "Product and quotient rules"
+            },
+            {
+              "id": "MAT-01-T006",
+              "title": "Chain rule"
+            },
+            {
+              "id": "MAT-01-T007",
+              "title": "Taylor approximations"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "id": "PHY-01",
+  "title": "Newtonian Mechanics",
+  "level": "01",
+  "area": "physics",
+  "version": 1,
+  "status": "draft",
+  "prerequisites": {
+    "required": [
+      "FND-04"
+    ],
+    "recommended": [
+      "MAT-01"
+    ]
+  },
+  "blocks": [
+    {
+      "id": "PHY-01-B001",
+      "title": "Kinematics",
+      "units": [
+        {
+          "id": "PHY-01-U001",
+          "title": "Motion in One Dimension",
+          "topics": [
+            {
+              "id": "PHY-01-T001",
+              "title": "Position and displacement"
+            },
+            {
+              "id": "PHY-01-T002",
+              "title": "Average and instantaneous velocity"
+            },
+            {
+              "id": "PHY-01-T003",
+              "title": "Average and instantaneous acceleration"
+            },
+            {
+              "id": "PHY-01-T004",
+              "title": "Free fall"
+            }
+          ]
+        },
+        {
+          "id": "PHY-01-U002",
+          "title": "Motion in Two Dimensions",
+          "topics": [
+            {
+              "id": "PHY-01-T005",
+              "title": "Projectile motion"
+            },
+            {
+              "id": "PHY-01-T006",
+              "title": "Circular motion"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PHY-01-B002",
+      "title": "Newtonian Dynamics",
+      "units": [
+        {
+          "id": "PHY-01-U003",
+          "title": "Newton’s Laws",
+          "topics": [
+            {
+              "id": "PHY-01-T007",
+              "title": "Newton’s first law"
+            },
+            {
+              "id": "PHY-01-T008",
+              "title": "Newton’s second law"
+            },
+            {
+              "id": "PHY-01-T009",
+              "title": "Newton’s third law"
+            },
+            {
+              "id": "PHY-01-T010",
+              "title": "Free-body diagrams"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PHY-01-B003",
+      "title": "Work and Energy",
+      "units": [
+        {
+          "id": "PHY-01-U004",
+          "title": "Mechanical Energy",
+          "topics": [
+            {
+              "id": "PHY-01-T011",
+              "title": "Work done by a force"
+            },
+            {
+              "id": "PHY-01-T012",
+              "title": "Kinetic energy"
+            },
+            {
+              "id": "PHY-01-T013",
+              "title": "Conservative forces"
+            },
+            {
+              "id": "PHY-01-T014",
+              "title": "Conservation of mechanical energy"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

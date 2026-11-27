@@ -1,0 +1,62 @@
+{
+  "id": "CMP-01",
+  "title": "Scientific Programming",
+  "level": "01",
+  "area": "computational",
+  "version": 1,
+  "status": "draft",
+  "prerequisites": {
+    "required": [],
+    "recommended": []
+  },
+  "blocks": [
+    {
+      "id": "CMP-01-B001",
+      "title": "Python Foundations",
+      "units": [
+        {
+          "id": "CMP-01-U001",
+          "title": "Programming Basics",
+          "topics": [
+            {
+              "id": "CMP-01-T001",
+              "title": "Variables and data types"
+            },
+            {
+              "id": "CMP-01-T002",
+              "title": "Control flow"
+            },
+            {
+              "id": "CMP-01-T003",
+              "title": "Functions"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CMP-01-B002",
+      "title": "Numerical Computing",
+      "units": [
+        {
+          "id": "CMP-01-U002",
+          "title": "Scientific Tools",
+          "topics": [
+            {
+              "id": "CMP-01-T004",
+              "title": "NumPy arrays"
+            },
+            {
+              "id": "CMP-01-T005",
+              "title": "Matplotlib"
+            },
+            {
+              "id": "CMP-01-T006",
+              "title": "Numerical precision"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
