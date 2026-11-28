@@ -1,0 +1,264 @@
+{
+  "id": "PHY-08",
+  "title": "Special Relativity",
+  "level": "02",
+  "area": "physics",
+  "version": 1,
+  "status": "draft",
+  "prerequisites": {
+    "required": [
+      "PHY-01",
+      "MAT-03"
+    ],
+    "recommended": [
+      "PHY-03",
+      "MAT-04"
+    ]
+  },
+  "blocks": [
+    {
+      "id": "PHY-08-B001",
+      "title": "Spacetime Kinematics",
+      "units": [
+        {
+          "id": "PHY-08-U001",
+          "title": "Postulates and events",
+          "topics": [
+            {
+              "id": "PHY-08-T001",
+              "title": "Inertial frames and operational clocks"
+            },
+            {
+              "id": "PHY-08-T002",
+              "title": "Einstein synchronization"
+            },
+            {
+              "id": "PHY-08-T003",
+              "title": "Invariance of light speed"
+            },
+            {
+              "id": "PHY-08-T004",
+              "title": "Relativity of simultaneity"
+            },
+            {
+              "id": "PHY-08-T005",
+              "title": "Lorentz factor and limiting behavior"
+            }
+          ]
+        },
+        {
+          "id": "PHY-08-U002",
+          "title": "Lorentz transformations",
+          "topics": [
+            {
+              "id": "PHY-08-T006",
+              "title": "Derivation of boosts along one axis"
+            },
+            {
+              "id": "PHY-08-T007",
+              "title": "Time dilation and proper time"
+            },
+            {
+              "id": "PHY-08-T008",
+              "title": "Length contraction and simultaneity convention"
+            },
+            {
+              "id": "PHY-08-T009",
+              "title": "Relativistic velocity addition"
+            },
+            {
+              "id": "PHY-08-T010",
+              "title": "Velocity transformation in transverse directions"
+            },
+            {
+              "id": "PHY-08-T011",
+              "title": "Rapidity and collinear boosts"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PHY-08-B002",
+      "title": "Minkowski Geometry",
+      "units": [
+        {
+          "id": "PHY-08-U003",
+          "title": "Spacetime diagrams",
+          "topics": [
+            {
+              "id": "PHY-08-T012",
+              "title": "Invariant interval"
+            },
+            {
+              "id": "PHY-08-T013",
+              "title": "Timelike, spacelike and null separations"
+            },
+            {
+              "id": "PHY-08-T014",
+              "title": "Light cones and causal order"
+            },
+            {
+              "id": "PHY-08-T015",
+              "title": "Worldlines and proper-time integrals"
+            },
+            {
+              "id": "PHY-08-T016",
+              "title": "Twin paradox using worldlines"
+            }
+          ]
+        },
+        {
+          "id": "PHY-08-U004",
+          "title": "Four-vectors",
+          "topics": [
+            {
+              "id": "PHY-08-T017",
+              "title": "Metric signature conventions"
+            },
+            {
+              "id": "PHY-08-T018",
+              "title": "Four-position and four-velocity"
+            },
+            {
+              "id": "PHY-08-T019",
+              "title": "Lorentz scalar product"
+            },
+            {
+              "id": "PHY-08-T020",
+              "title": "Index raising and lowering"
+            },
+            {
+              "id": "PHY-08-T021",
+              "title": "Four-acceleration and orthogonality"
+            },
+            {
+              "id": "PHY-08-T022",
+              "title": "Lorentz transformation matrices"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PHY-08-B003",
+      "title": "Relativistic Dynamics",
+      "units": [
+        {
+          "id": "PHY-08-U005",
+          "title": "Energy and momentum",
+          "topics": [
+            {
+              "id": "PHY-08-T023",
+              "title": "Four-momentum"
+            },
+            {
+              "id": "PHY-08-T024",
+              "title": "Invariant mass and mass-shell relation"
+            },
+            {
+              "id": "PHY-08-T025",
+              "title": "Relativistic kinetic energy"
+            },
+            {
+              "id": "PHY-08-T026",
+              "title": "Massless particle four-momentum"
+            },
+            {
+              "id": "PHY-08-T027",
+              "title": "Nonrelativistic expansion"
+            },
+            {
+              "id": "PHY-08-T028",
+              "title": "Four-force and power"
+            }
+          ]
+        },
+        {
+          "id": "PHY-08-U006",
+          "title": "Collisions and decays",
+          "topics": [
+            {
+              "id": "PHY-08-T029",
+              "title": "Four-momentum conservation"
+            },
+            {
+              "id": "PHY-08-T030",
+              "title": "Invariant center-of-mass energy"
+            },
+            {
+              "id": "PHY-08-T031",
+              "title": "Laboratory and center-of-momentum frames"
+            },
+            {
+              "id": "PHY-08-T032",
+              "title": "Two-body decay kinematics"
+            },
+            {
+              "id": "PHY-08-T033",
+              "title": "Threshold production conditions"
+            },
+            {
+              "id": "PHY-08-T034",
+              "title": "Invariant mass reconstruction"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PHY-08-B004",
+      "title": "Relativity and Electromagnetism",
+      "units": [
+        {
+          "id": "PHY-08-U007",
+          "title": "Light and observations",
+          "topics": [
+            {
+              "id": "PHY-08-T035",
+              "title": "Relativistic Doppler shift"
+            },
+            {
+              "id": "PHY-08-T036",
+              "title": "Aberration of light"
+            },
+            {
+              "id": "PHY-08-T037",
+              "title": "Transformation of photon energy and direction"
+            },
+            {
+              "id": "PHY-08-T038",
+              "title": "Relativistic beaming as a kinematic effect"
+            }
+          ]
+        },
+        {
+          "id": "PHY-08-U008",
+          "title": "Fields and covariance",
+          "topics": [
+            {
+              "id": "PHY-08-T039",
+              "title": "Charge-current four-vector"
+            },
+            {
+              "id": "PHY-08-T040",
+              "title": "Electric and magnetic field transformations for boosts"
+            },
+            {
+              "id": "PHY-08-T041",
+              "title": "Electromagnetic field invariants"
+            },
+            {
+              "id": "PHY-08-T042",
+              "title": "Covariance of the Lorentz force"
+            },
+            {
+              "id": "PHY-08-T043",
+              "title": "Field tensor as a preview of covariant electrodynamics"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,309 @@
+{
+  "id": "MAT-05",
+  "title": "Ordinary Differential Equations",
+  "level": "02",
+  "area": "mathematics",
+  "version": 1,
+  "status": "draft",
+  "prerequisites": {
+    "required": [
+      "MAT-01",
+      "MAT-02",
+      "MAT-03"
+    ],
+    "recommended": [
+      "MAT-04",
+      "PHY-01"
+    ]
+  },
+  "blocks": [
+    {
+      "id": "MAT-05-B001",
+      "title": "First-Order Equations and Initial Values",
+      "units": [
+        {
+          "id": "MAT-05-U001",
+          "title": "Formulation",
+          "topics": [
+            {
+              "id": "MAT-05-T001",
+              "title": "Order, linearity and autonomy"
+            },
+            {
+              "id": "MAT-05-T002",
+              "title": "Initial and boundary data"
+            },
+            {
+              "id": "MAT-05-T003",
+              "title": "Explicit and implicit solutions"
+            },
+            {
+              "id": "MAT-05-T004",
+              "title": "Existence and uniqueness hypotheses"
+            },
+            {
+              "id": "MAT-05-T005",
+              "title": "Maximal intervals of existence"
+            }
+          ]
+        },
+        {
+          "id": "MAT-05-U002",
+          "title": "Analytical methods",
+          "topics": [
+            {
+              "id": "MAT-05-T006",
+              "title": "Separable equations"
+            },
+            {
+              "id": "MAT-05-T007",
+              "title": "Integrating factors for linear equations"
+            },
+            {
+              "id": "MAT-05-T008",
+              "title": "Exact differential equations"
+            },
+            {
+              "id": "MAT-05-T009",
+              "title": "Bernoulli equations"
+            },
+            {
+              "id": "MAT-05-T010",
+              "title": "Substitutions for homogeneous first-order equations"
+            }
+          ]
+        },
+        {
+          "id": "MAT-05-U003",
+          "title": "Qualitative behavior",
+          "topics": [
+            {
+              "id": "MAT-05-T011",
+              "title": "Direction fields"
+            },
+            {
+              "id": "MAT-05-T012",
+              "title": "Equilibrium solutions"
+            },
+            {
+              "id": "MAT-05-T013",
+              "title": "Phase-line stability"
+            },
+            {
+              "id": "MAT-05-T014",
+              "title": "Finite-time blow-up"
+            },
+            {
+              "id": "MAT-05-T015",
+              "title": "Nondimensionalization of rate equations"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "MAT-05-B002",
+      "title": "Linear Higher-Order Equations",
+      "units": [
+        {
+          "id": "MAT-05-U004",
+          "title": "Homogeneous equations",
+          "topics": [
+            {
+              "id": "MAT-05-T016",
+              "title": "Linear differential operators"
+            },
+            {
+              "id": "MAT-05-T017",
+              "title": "Superposition and fundamental solutions"
+            },
+            {
+              "id": "MAT-05-T018",
+              "title": "Wronskian and linear independence"
+            },
+            {
+              "id": "MAT-05-T019",
+              "title": "Constant-coefficient characteristic equations"
+            },
+            {
+              "id": "MAT-05-T020",
+              "title": "Repeated and complex roots"
+            }
+          ]
+        },
+        {
+          "id": "MAT-05-U005",
+          "title": "Forced equations",
+          "topics": [
+            {
+              "id": "MAT-05-T021",
+              "title": "Undetermined coefficients"
+            },
+            {
+              "id": "MAT-05-T022",
+              "title": "Variation of parameters"
+            },
+            {
+              "id": "MAT-05-T023",
+              "title": "Transient and steady-state response"
+            },
+            {
+              "id": "MAT-05-T024",
+              "title": "Resonant forcing"
+            },
+            {
+              "id": "MAT-05-T025",
+              "title": "Impulse response and convolution"
+            }
+          ]
+        },
+        {
+          "id": "MAT-05-U006",
+          "title": "Series solutions",
+          "topics": [
+            {
+              "id": "MAT-05-T026",
+              "title": "Ordinary points"
+            },
+            {
+              "id": "MAT-05-T027",
+              "title": "Power-series recurrence relations"
+            },
+            {
+              "id": "MAT-05-T028",
+              "title": "Regular singular points"
+            },
+            {
+              "id": "MAT-05-T029",
+              "title": "Frobenius method"
+            },
+            {
+              "id": "MAT-05-T030",
+              "title": "Indicial roots and logarithmic solutions"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "MAT-05-B003",
+      "title": "Systems and Phase Space",
+      "units": [
+        {
+          "id": "MAT-05-U007",
+          "title": "Linear systems",
+          "topics": [
+            {
+              "id": "MAT-05-T031",
+              "title": "Reduction to first-order systems"
+            },
+            {
+              "id": "MAT-05-T032",
+              "title": "Fundamental matrices"
+            },
+            {
+              "id": "MAT-05-T033",
+              "title": "Matrix exponential"
+            },
+            {
+              "id": "MAT-05-T034",
+              "title": "Diagonalizable systems"
+            },
+            {
+              "id": "MAT-05-T035",
+              "title": "Defective systems"
+            },
+            {
+              "id": "MAT-05-T036",
+              "title": "Inhomogeneous linear systems"
+            }
+          ]
+        },
+        {
+          "id": "MAT-05-U008",
+          "title": "Nonlinear systems",
+          "topics": [
+            {
+              "id": "MAT-05-T037",
+              "title": "Nullclines and equilibria"
+            },
+            {
+              "id": "MAT-05-T038",
+              "title": "Linearization with the Jacobian"
+            },
+            {
+              "id": "MAT-05-T039",
+              "title": "Nodes, saddles and spirals"
+            },
+            {
+              "id": "MAT-05-T040",
+              "title": "Phase portraits"
+            },
+            {
+              "id": "MAT-05-T041",
+              "title": "Limits of linear stability tests"
+            },
+            {
+              "id": "MAT-05-T042",
+              "title": "Limit cycles as qualitative phenomena"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "MAT-05-B004",
+      "title": "Boundary Problems and Physical Models",
+      "units": [
+        {
+          "id": "MAT-05-U009",
+          "title": "Boundary conditions",
+          "topics": [
+            {
+              "id": "MAT-05-T043",
+              "title": "Two-point boundary problems"
+            },
+            {
+              "id": "MAT-05-T044",
+              "title": "Homogeneous versus inhomogeneous boundaries"
+            },
+            {
+              "id": "MAT-05-T045",
+              "title": "Existence and nonuniqueness of boundary solutions"
+            },
+            {
+              "id": "MAT-05-T046",
+              "title": "Eigenvalue boundary problems"
+            }
+          ]
+        },
+        {
+          "id": "MAT-05-U010",
+          "title": "Applications",
+          "topics": [
+            {
+              "id": "MAT-05-T047",
+              "title": "Driven damped oscillator equation"
+            },
+            {
+              "id": "MAT-05-T048",
+              "title": "Coupled linear oscillators"
+            },
+            {
+              "id": "MAT-05-T049",
+              "title": "Population and decay chains"
+            },
+            {
+              "id": "MAT-05-T050",
+              "title": "Electrical circuit differential equations"
+            },
+            {
+              "id": "MAT-05-T051",
+              "title": "Comparison with numerical trajectories"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

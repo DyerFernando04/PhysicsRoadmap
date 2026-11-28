@@ -1,6 +1,6 @@
 # Architecture v0.1
 
-- `curriculum/`: versioned academic JSON; stable course, block, unit and topic IDs. Five Level 00 and twelve Level 01 course drafts. Do not recycle IDs.
+- `curriculum/`: versioned academic JSON; stable course, block, unit and topic IDs. Five Level 00, twelve Level 01 and twelve Level 02 course drafts. Do not recycle IDs.
 - `src/app/`: HashRouter and theme lifecycle.
 - `src/layouts/`: responsive navigation and app shell.
 - `src/features/`: page-specific components.

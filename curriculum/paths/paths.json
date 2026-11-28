@@ -2,7 +2,7 @@
   {
     "id": "physics-from-zero",
     "title": "Physics from Zero",
-    "description": "Build mathematical and physical foundations before starting university-level physics.",
+    "description": "Build foundations and progress through the available intermediate university physics courses.",
     "courseIds": [
       "FND-01",
       "FND-02",
@@ -20,13 +20,25 @@
       "PHY-05",
       "CMP-01",
       "EXP-01",
-      "CHM-01"
+      "CHM-01",
+      "MAT-05",
+      "MAT-06",
+      "MAT-07",
+      "PHY-06",
+      "PHY-07",
+      "PHY-08",
+      "PHY-09",
+      "PHY-10",
+      "STA-01",
+      "CMP-02",
+      "EXP-02",
+      "EXP-03"
     ]
   },
   {
     "id": "undergraduate-review",
     "title": "Undergraduate Review",
-    "description": "Review the core undergraduate topics currently available.",
+    "description": "Review the currently available introductory and intermediate undergraduate courses; assumes Level 00 foundations.",
     "courseIds": [
       "MAT-01",
       "MAT-02",
@@ -39,13 +51,25 @@
       "PHY-05",
       "CMP-01",
       "EXP-01",
-      "CHM-01"
+      "CHM-01",
+      "MAT-05",
+      "MAT-06",
+      "MAT-07",
+      "PHY-06",
+      "PHY-07",
+      "PHY-08",
+      "PHY-09",
+      "PHY-10",
+      "STA-01",
+      "CMP-02",
+      "EXP-02",
+      "EXP-03"
     ]
   },
   {
     "id": "particle-astroparticle",
     "title": "Particle & Astroparticle Physics",
-    "description": "Start the foundational sequence for particle and astroparticle physics; advanced courses will be added later.",
+    "description": "Build the mathematical, physical, computational and experimental foundations for particle and astroparticle physics.",
     "courseIds": [
       "FND-01",
       "FND-02",
@@ -61,13 +85,25 @@
       "PHY-03",
       "PHY-04",
       "CMP-01",
-      "EXP-01"
+      "EXP-01",
+      "MAT-05",
+      "MAT-06",
+      "MAT-07",
+      "PHY-06",
+      "PHY-07",
+      "PHY-08",
+      "PHY-09",
+      "PHY-10",
+      "STA-01",
+      "CMP-02",
+      "EXP-02",
+      "EXP-03"
     ]
   },
   {
     "id": "computational-physics",
     "title": "Computational Physics",
-    "description": "Start with scientific programming and mathematical tools.",
+    "description": "Develop scientific programming, numerical analysis, probability and the physical models needed for computational physics.",
     "courseIds": [
       "FND-01",
       "FND-03",
@@ -81,7 +117,16 @@
       "PHY-01",
       "PHY-02",
       "PHY-03",
-      "PHY-04"
+      "PHY-04",
+      "MAT-05",
+      "MAT-06",
+      "MAT-07",
+      "PHY-06",
+      "PHY-07",
+      "PHY-08",
+      "PHY-10",
+      "STA-01",
+      "CMP-02"
     ]
   }
 ]

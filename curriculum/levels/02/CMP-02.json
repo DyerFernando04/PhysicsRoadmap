@@ -1,0 +1,353 @@
+{
+  "id": "CMP-02",
+  "title": "Computational Physics I",
+  "level": "02",
+  "area": "computational",
+  "version": 1,
+  "status": "draft",
+  "prerequisites": {
+    "required": [
+      "CMP-01",
+      "MAT-02",
+      "MAT-03",
+      "MAT-05"
+    ],
+    "recommended": [
+      "MAT-04",
+      "STA-01",
+      "PHY-01"
+    ]
+  },
+  "blocks": [
+    {
+      "id": "CMP-02-B001",
+      "title": "Numerical Reliability and Nonlinear Equations",
+      "units": [
+        {
+          "id": "CMP-02-U001",
+          "title": "Numerical error",
+          "topics": [
+            {
+              "id": "CMP-02-T001",
+              "title": "Floating-point representation and machine precision"
+            },
+            {
+              "id": "CMP-02-T002",
+              "title": "Cancellation and loss of significance"
+            },
+            {
+              "id": "CMP-02-T003",
+              "title": "Absolute and relative error"
+            },
+            {
+              "id": "CMP-02-T004",
+              "title": "Conditioning versus algorithm stability"
+            },
+            {
+              "id": "CMP-02-T005",
+              "title": "Convergence order"
+            },
+            {
+              "id": "CMP-02-T006",
+              "title": "Verification with analytic benchmarks"
+            }
+          ]
+        },
+        {
+          "id": "CMP-02-U002",
+          "title": "Root finding",
+          "topics": [
+            {
+              "id": "CMP-02-T007",
+              "title": "Bisection with bracketing"
+            },
+            {
+              "id": "CMP-02-T008",
+              "title": "Newton-Raphson method"
+            },
+            {
+              "id": "CMP-02-T009",
+              "title": "Secant method"
+            },
+            {
+              "id": "CMP-02-T010",
+              "title": "Fixed-point iteration"
+            },
+            {
+              "id": "CMP-02-T011",
+              "title": "Termination tolerances and failure modes"
+            },
+            {
+              "id": "CMP-02-T012",
+              "title": "Nonlinear systems using Jacobians"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CMP-02-B002",
+      "title": "Interpolation, Differentiation and Integration",
+      "units": [
+        {
+          "id": "CMP-02-U003",
+          "title": "Approximation",
+          "topics": [
+            {
+              "id": "CMP-02-T013",
+              "title": "Lagrange polynomial interpolation"
+            },
+            {
+              "id": "CMP-02-T014",
+              "title": "Newton divided differences"
+            },
+            {
+              "id": "CMP-02-T015",
+              "title": "Runge phenomenon"
+            },
+            {
+              "id": "CMP-02-T016",
+              "title": "Piecewise linear and cubic spline interpolation"
+            },
+            {
+              "id": "CMP-02-T017",
+              "title": "Interpolation error estimation"
+            },
+            {
+              "id": "CMP-02-T018",
+              "title": "Least-squares approximation distinction"
+            }
+          ]
+        },
+        {
+          "id": "CMP-02-U004",
+          "title": "Numerical calculus",
+          "topics": [
+            {
+              "id": "CMP-02-T019",
+              "title": "Forward, backward and centered differences"
+            },
+            {
+              "id": "CMP-02-T020",
+              "title": "Truncation versus rounding error in derivatives"
+            },
+            {
+              "id": "CMP-02-T021",
+              "title": "Richardson extrapolation"
+            },
+            {
+              "id": "CMP-02-T022",
+              "title": "Composite trapezoidal and Simpson quadrature"
+            },
+            {
+              "id": "CMP-02-T023",
+              "title": "Gaussian quadrature"
+            },
+            {
+              "id": "CMP-02-T024",
+              "title": "Adaptive quadrature and error estimates"
+            },
+            {
+              "id": "CMP-02-T025",
+              "title": "Improper integrals by transformations"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CMP-02-B003",
+      "title": "Numerical Linear Algebra",
+      "units": [
+        {
+          "id": "CMP-02-U005",
+          "title": "Solving systems",
+          "topics": [
+            {
+              "id": "CMP-02-T026",
+              "title": "Gaussian elimination with pivoting"
+            },
+            {
+              "id": "CMP-02-T027",
+              "title": "LU factorization"
+            },
+            {
+              "id": "CMP-02-T028",
+              "title": "Cholesky factorization"
+            },
+            {
+              "id": "CMP-02-T029",
+              "title": "QR least-squares solution"
+            },
+            {
+              "id": "CMP-02-T030",
+              "title": "Residual and condition number"
+            },
+            {
+              "id": "CMP-02-T031",
+              "title": "Sparse matrix representation"
+            }
+          ]
+        },
+        {
+          "id": "CMP-02-U006",
+          "title": "Eigenproblems",
+          "topics": [
+            {
+              "id": "CMP-02-T032",
+              "title": "Power iteration"
+            },
+            {
+              "id": "CMP-02-T033",
+              "title": "Inverse iteration"
+            },
+            {
+              "id": "CMP-02-T034",
+              "title": "Symmetric eigenvalue solvers"
+            },
+            {
+              "id": "CMP-02-T035",
+              "title": "Eigenvector residual checks"
+            },
+            {
+              "id": "CMP-02-T036",
+              "title": "Singular value decomposition and numerical rank"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CMP-02-B004",
+      "title": "Numerical Differential Equations",
+      "units": [
+        {
+          "id": "CMP-02-U007",
+          "title": "Initial-value algorithms",
+          "topics": [
+            {
+              "id": "CMP-02-T037",
+              "title": "Explicit Euler method"
+            },
+            {
+              "id": "CMP-02-T038",
+              "title": "Midpoint and Heun methods"
+            },
+            {
+              "id": "CMP-02-T039",
+              "title": "Classical fourth-order Runge-Kutta"
+            },
+            {
+              "id": "CMP-02-T040",
+              "title": "Embedded adaptive Runge-Kutta methods"
+            },
+            {
+              "id": "CMP-02-T041",
+              "title": "Local and global truncation errors"
+            },
+            {
+              "id": "CMP-02-T042",
+              "title": "Absolute stability regions"
+            },
+            {
+              "id": "CMP-02-T043",
+              "title": "Stiffness and implicit Euler introduction"
+            }
+          ]
+        },
+        {
+          "id": "CMP-02-U008",
+          "title": "Physical simulations",
+          "topics": [
+            {
+              "id": "CMP-02-T044",
+              "title": "Harmonic oscillator convergence study"
+            },
+            {
+              "id": "CMP-02-T045",
+              "title": "Energy drift in orbital integration"
+            },
+            {
+              "id": "CMP-02-T046",
+              "title": "Leapfrog and velocity Verlet"
+            },
+            {
+              "id": "CMP-02-T047",
+              "title": "Event detection and interpolation"
+            },
+            {
+              "id": "CMP-02-T048",
+              "title": "Two-point boundary problems by shooting"
+            },
+            {
+              "id": "CMP-02-T049",
+              "title": "Comparison to exact limiting cases"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CMP-02-B005",
+      "title": "Scientific Workflows and Stochastic Methods",
+      "units": [
+        {
+          "id": "CMP-02-U009",
+          "title": "Monte Carlo computation",
+          "topics": [
+            {
+              "id": "CMP-02-T050",
+              "title": "Monte Carlo quadrature"
+            },
+            {
+              "id": "CMP-02-T051",
+              "title": "Uncertainty of sample averages"
+            },
+            {
+              "id": "CMP-02-T052",
+              "title": "Variance reduction by importance sampling"
+            },
+            {
+              "id": "CMP-02-T053",
+              "title": "Random walks and diffusion simulation"
+            },
+            {
+              "id": "CMP-02-T054",
+              "title": "Reproducible random streams"
+            }
+          ]
+        },
+        {
+          "id": "CMP-02-U010",
+          "title": "Implementation practice",
+          "topics": [
+            {
+              "id": "CMP-02-T055",
+              "title": "Vectorization and memory layout"
+            },
+            {
+              "id": "CMP-02-T056",
+              "title": "Profiling before optimization"
+            },
+            {
+              "id": "CMP-02-T057",
+              "title": "Regression tests for numerical results"
+            },
+            {
+              "id": "CMP-02-T058",
+              "title": "Tolerance-based comparison"
+            },
+            {
+              "id": "CMP-02-T059",
+              "title": "Documenting computational parameters and units"
+            },
+            {
+              "id": "CMP-02-T060",
+              "title": "Reproducible scripts and output metadata"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

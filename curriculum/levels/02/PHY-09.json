@@ -1,0 +1,278 @@
+{
+  "id": "PHY-09",
+  "title": "Modern Physics",
+  "level": "02",
+  "area": "physics",
+  "version": 1,
+  "status": "draft",
+  "prerequisites": {
+    "required": [
+      "PHY-01",
+      "PHY-03",
+      "MAT-02"
+    ],
+    "recommended": [
+      "PHY-08",
+      "PHY-05",
+      "MAT-05"
+    ]
+  },
+  "blocks": [
+    {
+      "id": "PHY-09-B001",
+      "title": "Experimental Origins of Quantum Theory",
+      "units": [
+        {
+          "id": "PHY-09-U001",
+          "title": "Radiation and photons",
+          "topics": [
+            {
+              "id": "PHY-09-T001",
+              "title": "Blackbody spectrum and classical failure"
+            },
+            {
+              "id": "PHY-09-T002",
+              "title": "Planck energy quantization"
+            },
+            {
+              "id": "PHY-09-T003",
+              "title": "Photoelectric threshold and stopping potential"
+            },
+            {
+              "id": "PHY-09-T004",
+              "title": "Compton wavelength shift"
+            },
+            {
+              "id": "PHY-09-T005",
+              "title": "Photon momentum transfer"
+            },
+            {
+              "id": "PHY-09-T006",
+              "title": "X-ray spectra and characteristic lines"
+            }
+          ]
+        },
+        {
+          "id": "PHY-09-U002",
+          "title": "Matter waves",
+          "topics": [
+            {
+              "id": "PHY-09-T007",
+              "title": "de Broglie wavelength"
+            },
+            {
+              "id": "PHY-09-T008",
+              "title": "Electron diffraction"
+            },
+            {
+              "id": "PHY-09-T009",
+              "title": "Double-slit interference with particles"
+            },
+            {
+              "id": "PHY-09-T010",
+              "title": "Wave packets and group velocity"
+            },
+            {
+              "id": "PHY-09-T011",
+              "title": "Qualitative position-momentum uncertainty"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PHY-09-B002",
+      "title": "Introductory Quantum Mechanics",
+      "units": [
+        {
+          "id": "PHY-09-U003",
+          "title": "Wave description",
+          "topics": [
+            {
+              "id": "PHY-09-T012",
+              "title": "Wavefunction and Born probability"
+            },
+            {
+              "id": "PHY-09-T013",
+              "title": "Normalization on the real line"
+            },
+            {
+              "id": "PHY-09-T014",
+              "title": "Probability density and expectation values"
+            },
+            {
+              "id": "PHY-09-T015",
+              "title": "Time-dependent Schroedinger equation"
+            },
+            {
+              "id": "PHY-09-T016",
+              "title": "Stationary states and separation of time"
+            },
+            {
+              "id": "PHY-09-T017",
+              "title": "Boundary conditions for wavefunctions"
+            }
+          ]
+        },
+        {
+          "id": "PHY-09-U004",
+          "title": "One-dimensional models",
+          "topics": [
+            {
+              "id": "PHY-09-T018",
+              "title": "Infinite square-well eigenstates"
+            },
+            {
+              "id": "PHY-09-T019",
+              "title": "Finite potential well bound states"
+            },
+            {
+              "id": "PHY-09-T020",
+              "title": "Potential step reflection and transmission"
+            },
+            {
+              "id": "PHY-09-T021",
+              "title": "Tunneling through a barrier"
+            },
+            {
+              "id": "PHY-09-T022",
+              "title": "Harmonic oscillator spectrum as a preview"
+            },
+            {
+              "id": "PHY-09-T023",
+              "title": "Probability current and continuity"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PHY-09-B003",
+      "title": "Atomic and Molecular Structure",
+      "units": [
+        {
+          "id": "PHY-09-U005",
+          "title": "Atoms",
+          "topics": [
+            {
+              "id": "PHY-09-T024",
+              "title": "Rutherford scattering and nuclear atom"
+            },
+            {
+              "id": "PHY-09-T025",
+              "title": "Bohr quantization and its limitations"
+            },
+            {
+              "id": "PHY-09-T026",
+              "title": "Hydrogen spectral series"
+            },
+            {
+              "id": "PHY-09-T027",
+              "title": "Quantum numbers of hydrogen"
+            },
+            {
+              "id": "PHY-09-T028",
+              "title": "Orbital angular momentum and magnetic moments"
+            },
+            {
+              "id": "PHY-09-T029",
+              "title": "Electron spin and Stern-Gerlach experiment"
+            }
+          ]
+        },
+        {
+          "id": "PHY-09-U006",
+          "title": "Many-electron and molecular ideas",
+          "topics": [
+            {
+              "id": "PHY-09-T030",
+              "title": "Pauli exclusion and electron configurations"
+            },
+            {
+              "id": "PHY-09-T031",
+              "title": "Periodic trends from shell structure"
+            },
+            {
+              "id": "PHY-09-T032",
+              "title": "Atomic excitation and emission"
+            },
+            {
+              "id": "PHY-09-T033",
+              "title": "Molecular rotational spectra"
+            },
+            {
+              "id": "PHY-09-T034",
+              "title": "Molecular vibrational spectra"
+            },
+            {
+              "id": "PHY-09-T035",
+              "title": "Laser population inversion concept"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PHY-09-B004",
+      "title": "Nuclear, Particle and Solid-State Introductions",
+      "units": [
+        {
+          "id": "PHY-09-U007",
+          "title": "Nuclear phenomena",
+          "topics": [
+            {
+              "id": "PHY-09-T036",
+              "title": "Nuclear size and isotope notation"
+            },
+            {
+              "id": "PHY-09-T037",
+              "title": "Mass defect and binding energy"
+            },
+            {
+              "id": "PHY-09-T038",
+              "title": "Exponential radioactive decay law"
+            },
+            {
+              "id": "PHY-09-T039",
+              "title": "Alpha, beta and gamma decay overview"
+            },
+            {
+              "id": "PHY-09-T040",
+              "title": "Fission and fusion energetics"
+            }
+          ]
+        },
+        {
+          "id": "PHY-09-U008",
+          "title": "Matter and particles",
+          "topics": [
+            {
+              "id": "PHY-09-T041",
+              "title": "Elementary particle families overview"
+            },
+            {
+              "id": "PHY-09-T042",
+              "title": "Antiparticles and pair production thresholds"
+            },
+            {
+              "id": "PHY-09-T043",
+              "title": "Conservation laws in particle reactions"
+            },
+            {
+              "id": "PHY-09-T044",
+              "title": "Energy bands in solids"
+            },
+            {
+              "id": "PHY-09-T045",
+              "title": "Conductors, semiconductors and insulators"
+            },
+            {
+              "id": "PHY-09-T046",
+              "title": "Intrinsic and doped semiconductors"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

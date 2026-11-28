@@ -1,0 +1,327 @@
+{
+  "id": "PHY-06",
+  "title": "Classical Mechanics I",
+  "level": "02",
+  "area": "physics",
+  "version": 1,
+  "status": "draft",
+  "prerequisites": {
+    "required": [
+      "PHY-01",
+      "MAT-04",
+      "MAT-05"
+    ],
+    "recommended": [
+      "MAT-03",
+      "PHY-02"
+    ]
+  },
+  "blocks": [
+    {
+      "id": "PHY-06-B001",
+      "title": "Generalized Coordinates and Constraints",
+      "units": [
+        {
+          "id": "PHY-06-U001",
+          "title": "Configuration space",
+          "topics": [
+            {
+              "id": "PHY-06-T001",
+              "title": "Degrees of freedom and generalized coordinates"
+            },
+            {
+              "id": "PHY-06-T002",
+              "title": "Holonomic and nonholonomic constraints"
+            },
+            {
+              "id": "PHY-06-T003",
+              "title": "Scleronomic and rheonomic constraints"
+            },
+            {
+              "id": "PHY-06-T004",
+              "title": "Virtual displacements"
+            },
+            {
+              "id": "PHY-06-T005",
+              "title": "Ideal constraint forces"
+            }
+          ]
+        },
+        {
+          "id": "PHY-06-U002",
+          "title": "Virtual work",
+          "topics": [
+            {
+              "id": "PHY-06-T006",
+              "title": "Principle of virtual work"
+            },
+            {
+              "id": "PHY-06-T007",
+              "title": "D'Alembert principle"
+            },
+            {
+              "id": "PHY-06-T008",
+              "title": "Generalized forces"
+            },
+            {
+              "id": "PHY-06-T009",
+              "title": "Kinetic energy in generalized coordinates"
+            },
+            {
+              "id": "PHY-06-T010",
+              "title": "Constraint reaction forces using multipliers"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PHY-06-B002",
+      "title": "Variational and Lagrangian Mechanics",
+      "units": [
+        {
+          "id": "PHY-06-U003",
+          "title": "Variational calculus",
+          "topics": [
+            {
+              "id": "PHY-06-T011",
+              "title": "Functionals and fixed-endpoint variations"
+            },
+            {
+              "id": "PHY-06-T012",
+              "title": "Euler-Lagrange equation derivation"
+            },
+            {
+              "id": "PHY-06-T013",
+              "title": "Boundary terms"
+            },
+            {
+              "id": "PHY-06-T014",
+              "title": "Multiple-coordinate functionals"
+            },
+            {
+              "id": "PHY-06-T015",
+              "title": "Stationary action versus minimum action"
+            }
+          ]
+        },
+        {
+          "id": "PHY-06-U004",
+          "title": "Lagrangian dynamics",
+          "topics": [
+            {
+              "id": "PHY-06-T016",
+              "title": "Hamilton's principle"
+            },
+            {
+              "id": "PHY-06-T017",
+              "title": "Lagrangian for conservative systems"
+            },
+            {
+              "id": "PHY-06-T018",
+              "title": "Euler-Lagrange equations in curvilinear coordinates"
+            },
+            {
+              "id": "PHY-06-T019",
+              "title": "Velocity-dependent potentials"
+            },
+            {
+              "id": "PHY-06-T020",
+              "title": "Rayleigh dissipation function"
+            },
+            {
+              "id": "PHY-06-T021",
+              "title": "Forced generalized equations"
+            }
+          ]
+        },
+        {
+          "id": "PHY-06-U005",
+          "title": "Symmetries",
+          "topics": [
+            {
+              "id": "PHY-06-T022",
+              "title": "Cyclic coordinates and conserved momenta"
+            },
+            {
+              "id": "PHY-06-T023",
+              "title": "Time translation and conserved energy"
+            },
+            {
+              "id": "PHY-06-T024",
+              "title": "Spatial translation symmetry"
+            },
+            {
+              "id": "PHY-06-T025",
+              "title": "Rotational invariance"
+            },
+            {
+              "id": "PHY-06-T026",
+              "title": "Elementary Noether theorem for point transformations"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PHY-06-B003",
+      "title": "Central Forces and Orbital Dynamics",
+      "units": [
+        {
+          "id": "PHY-06-U006",
+          "title": "Two-body reduction",
+          "topics": [
+            {
+              "id": "PHY-06-T027",
+              "title": "Center-of-mass and relative coordinates"
+            },
+            {
+              "id": "PHY-06-T028",
+              "title": "Reduced mass"
+            },
+            {
+              "id": "PHY-06-T029",
+              "title": "Planar motion under central forces"
+            },
+            {
+              "id": "PHY-06-T030",
+              "title": "Effective radial potential"
+            },
+            {
+              "id": "PHY-06-T031",
+              "title": "Turning points and circular orbit stability"
+            }
+          ]
+        },
+        {
+          "id": "PHY-06-U007",
+          "title": "Orbital solutions",
+          "topics": [
+            {
+              "id": "PHY-06-T032",
+              "title": "Binet equation"
+            },
+            {
+              "id": "PHY-06-T033",
+              "title": "Inverse-square force orbits"
+            },
+            {
+              "id": "PHY-06-T034",
+              "title": "Kepler laws from dynamics"
+            },
+            {
+              "id": "PHY-06-T035",
+              "title": "Bound and unbound trajectories"
+            },
+            {
+              "id": "PHY-06-T036",
+              "title": "Scattering angle in a central potential"
+            },
+            {
+              "id": "PHY-06-T037",
+              "title": "Small radial oscillations about circular motion"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PHY-06-B004",
+      "title": "Coupled Systems and Rotating Frames",
+      "units": [
+        {
+          "id": "PHY-06-U008",
+          "title": "Small oscillations",
+          "topics": [
+            {
+              "id": "PHY-06-T038",
+              "title": "Equilibrium expansion of the Lagrangian"
+            },
+            {
+              "id": "PHY-06-T039",
+              "title": "Mass and stiffness matrices"
+            },
+            {
+              "id": "PHY-06-T040",
+              "title": "Generalized eigenvalue problem"
+            },
+            {
+              "id": "PHY-06-T041",
+              "title": "Normal coordinates"
+            },
+            {
+              "id": "PHY-06-T042",
+              "title": "Mode orthogonality"
+            },
+            {
+              "id": "PHY-06-T043",
+              "title": "Driven normal modes"
+            }
+          ]
+        },
+        {
+          "id": "PHY-06-U009",
+          "title": "Noninertial mechanics",
+          "topics": [
+            {
+              "id": "PHY-06-T044",
+              "title": "Time derivatives in rotating frames"
+            },
+            {
+              "id": "PHY-06-T045",
+              "title": "Centrifugal acceleration"
+            },
+            {
+              "id": "PHY-06-T046",
+              "title": "Coriolis acceleration"
+            },
+            {
+              "id": "PHY-06-T047",
+              "title": "Euler acceleration"
+            },
+            {
+              "id": "PHY-06-T048",
+              "title": "Effective potential in a uniformly rotating frame"
+            },
+            {
+              "id": "PHY-06-T049",
+              "title": "Foucault pendulum approximation"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PHY-06-B005",
+      "title": "Introduction to Hamiltonian Mechanics",
+      "units": [
+        {
+          "id": "PHY-06-U010",
+          "title": "Canonical variables",
+          "topics": [
+            {
+              "id": "PHY-06-T050",
+              "title": "Conjugate momenta"
+            },
+            {
+              "id": "PHY-06-T051",
+              "title": "Regular Legendre transformation"
+            },
+            {
+              "id": "PHY-06-T052",
+              "title": "Hamiltonian and energy distinction"
+            },
+            {
+              "id": "PHY-06-T053",
+              "title": "Hamilton's equations"
+            },
+            {
+              "id": "PHY-06-T054",
+              "title": "Elementary phase-space trajectories"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

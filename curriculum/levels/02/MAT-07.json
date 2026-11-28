@@ -1,0 +1,299 @@
+{
+  "id": "MAT-07",
+  "title": "Mathematical Foundations and Real Analysis",
+  "level": "02",
+  "area": "mathematics",
+  "version": 1,
+  "status": "draft",
+  "prerequisites": {
+    "required": [
+      "MAT-01",
+      "MAT-02"
+    ],
+    "recommended": [
+      "FND-05",
+      "MAT-03",
+      "MAT-04"
+    ]
+  },
+  "blocks": [
+    {
+      "id": "MAT-07-B001",
+      "title": "Proof and the Real Number System",
+      "units": [
+        {
+          "id": "MAT-07-U001",
+          "title": "Formal reasoning",
+          "topics": [
+            {
+              "id": "MAT-07-T001",
+              "title": "Quantifiers and negation"
+            },
+            {
+              "id": "MAT-07-T002",
+              "title": "Direct proof and contrapositive"
+            },
+            {
+              "id": "MAT-07-T003",
+              "title": "Proof by contradiction"
+            },
+            {
+              "id": "MAT-07-T004",
+              "title": "Induction and strong induction"
+            },
+            {
+              "id": "MAT-07-T005",
+              "title": "Counterexamples and necessary conditions"
+            }
+          ]
+        },
+        {
+          "id": "MAT-07-U002",
+          "title": "Real numbers",
+          "topics": [
+            {
+              "id": "MAT-07-T006",
+              "title": "Ordered field properties"
+            },
+            {
+              "id": "MAT-07-T007",
+              "title": "Upper and lower bounds"
+            },
+            {
+              "id": "MAT-07-T008",
+              "title": "Supremum and infimum"
+            },
+            {
+              "id": "MAT-07-T009",
+              "title": "Completeness axiom"
+            },
+            {
+              "id": "MAT-07-T010",
+              "title": "Archimedean property"
+            },
+            {
+              "id": "MAT-07-T011",
+              "title": "Density of rational and irrational numbers"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "MAT-07-B002",
+      "title": "Sequences, Series and Topology",
+      "units": [
+        {
+          "id": "MAT-07-U003",
+          "title": "Sequences",
+          "topics": [
+            {
+              "id": "MAT-07-T012",
+              "title": "Epsilon definition of convergence"
+            },
+            {
+              "id": "MAT-07-T013",
+              "title": "Uniqueness and limit algebra"
+            },
+            {
+              "id": "MAT-07-T014",
+              "title": "Monotone convergence theorem"
+            },
+            {
+              "id": "MAT-07-T015",
+              "title": "Subsequences"
+            },
+            {
+              "id": "MAT-07-T016",
+              "title": "Bolzano-Weierstrass theorem"
+            },
+            {
+              "id": "MAT-07-T017",
+              "title": "Cauchy criterion"
+            }
+          ]
+        },
+        {
+          "id": "MAT-07-U004",
+          "title": "Series",
+          "topics": [
+            {
+              "id": "MAT-07-T018",
+              "title": "Absolute versus conditional convergence"
+            },
+            {
+              "id": "MAT-07-T019",
+              "title": "Cauchy criterion for series"
+            },
+            {
+              "id": "MAT-07-T020",
+              "title": "Comparison and ratio tests as proofs"
+            },
+            {
+              "id": "MAT-07-T021",
+              "title": "Rearrangements of absolutely convergent series"
+            },
+            {
+              "id": "MAT-07-T022",
+              "title": "Conditional rearrangement phenomena"
+            }
+          ]
+        },
+        {
+          "id": "MAT-07-U005",
+          "title": "Topology of the real line",
+          "topics": [
+            {
+              "id": "MAT-07-T023",
+              "title": "Open and closed sets"
+            },
+            {
+              "id": "MAT-07-T024",
+              "title": "Accumulation points and closure"
+            },
+            {
+              "id": "MAT-07-T025",
+              "title": "Compactness of closed bounded intervals"
+            },
+            {
+              "id": "MAT-07-T026",
+              "title": "Sequential compactness"
+            },
+            {
+              "id": "MAT-07-T027",
+              "title": "Connected subsets of the real line"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "MAT-07-B003",
+      "title": "Continuous and Differentiable Functions",
+      "units": [
+        {
+          "id": "MAT-07-U006",
+          "title": "Continuity",
+          "topics": [
+            {
+              "id": "MAT-07-T028",
+              "title": "Epsilon-delta definition"
+            },
+            {
+              "id": "MAT-07-T029",
+              "title": "Sequential characterization"
+            },
+            {
+              "id": "MAT-07-T030",
+              "title": "Intermediate value theorem"
+            },
+            {
+              "id": "MAT-07-T031",
+              "title": "Extreme value theorem"
+            },
+            {
+              "id": "MAT-07-T032",
+              "title": "Uniform continuity"
+            },
+            {
+              "id": "MAT-07-T033",
+              "title": "Heine-Cantor theorem"
+            }
+          ]
+        },
+        {
+          "id": "MAT-07-U007",
+          "title": "Differentiability",
+          "topics": [
+            {
+              "id": "MAT-07-T034",
+              "title": "Derivative as a limit"
+            },
+            {
+              "id": "MAT-07-T035",
+              "title": "Rolle's theorem"
+            },
+            {
+              "id": "MAT-07-T036",
+              "title": "Mean value theorem and consequences"
+            },
+            {
+              "id": "MAT-07-T037",
+              "title": "Taylor theorem with remainder"
+            },
+            {
+              "id": "MAT-07-T038",
+              "title": "Monotonicity proofs using derivatives"
+            },
+            {
+              "id": "MAT-07-T039",
+              "title": "Differentiability versus continuity"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "MAT-07-B004",
+      "title": "Integration and Function Sequences",
+      "units": [
+        {
+          "id": "MAT-07-U008",
+          "title": "Riemann integration",
+          "topics": [
+            {
+              "id": "MAT-07-T040",
+              "title": "Partitions and Darboux sums"
+            },
+            {
+              "id": "MAT-07-T041",
+              "title": "Riemann integrability criterion"
+            },
+            {
+              "id": "MAT-07-T042",
+              "title": "Integrability of continuous and monotone functions"
+            },
+            {
+              "id": "MAT-07-T043",
+              "title": "Fundamental theorem of calculus with hypotheses"
+            },
+            {
+              "id": "MAT-07-T044",
+              "title": "Improper integral convergence"
+            }
+          ]
+        },
+        {
+          "id": "MAT-07-U009",
+          "title": "Sequences of functions",
+          "topics": [
+            {
+              "id": "MAT-07-T045",
+              "title": "Pointwise and uniform convergence"
+            },
+            {
+              "id": "MAT-07-T046",
+              "title": "Uniform Cauchy criterion"
+            },
+            {
+              "id": "MAT-07-T047",
+              "title": "Uniform limit of continuous functions"
+            },
+            {
+              "id": "MAT-07-T048",
+              "title": "Interchanging integration and uniform limits"
+            },
+            {
+              "id": "MAT-07-T049",
+              "title": "Conditions for termwise differentiation"
+            },
+            {
+              "id": "MAT-07-T050",
+              "title": "Weierstrass M-test"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

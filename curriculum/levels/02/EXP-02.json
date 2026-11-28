@@ -1,0 +1,297 @@
+{
+  "id": "EXP-02",
+  "title": "Electronics and Instrumentation",
+  "level": "02",
+  "area": "experimental",
+  "version": 1,
+  "status": "draft",
+  "prerequisites": {
+    "required": [
+      "PHY-03",
+      "EXP-01"
+    ],
+    "recommended": [
+      "MAT-05",
+      "MAT-06",
+      "CMP-01"
+    ]
+  },
+  "blocks": [
+    {
+      "id": "EXP-02-B001",
+      "title": "Circuit Analysis and Passive Networks",
+      "units": [
+        {
+          "id": "EXP-02-U001",
+          "title": "Network methods",
+          "topics": [
+            {
+              "id": "EXP-02-T001",
+              "title": "Kirchhoff equations for multi-loop networks"
+            },
+            {
+              "id": "EXP-02-T002",
+              "title": "Thevenin and Norton equivalents"
+            },
+            {
+              "id": "EXP-02-T003",
+              "title": "Superposition theorem"
+            },
+            {
+              "id": "EXP-02-T004",
+              "title": "Source loading and impedance matching"
+            },
+            {
+              "id": "EXP-02-T005",
+              "title": "Power and component ratings"
+            }
+          ]
+        },
+        {
+          "id": "EXP-02-U002",
+          "title": "Time and frequency response",
+          "topics": [
+            {
+              "id": "EXP-02-T006",
+              "title": "RC and RL step response"
+            },
+            {
+              "id": "EXP-02-T007",
+              "title": "RLC transient regimes"
+            },
+            {
+              "id": "EXP-02-T008",
+              "title": "Complex impedance and phasors"
+            },
+            {
+              "id": "EXP-02-T009",
+              "title": "Transfer functions"
+            },
+            {
+              "id": "EXP-02-T010",
+              "title": "Bode magnitude and phase plots"
+            },
+            {
+              "id": "EXP-02-T011",
+              "title": "Passive low-pass and high-pass filters"
+            },
+            {
+              "id": "EXP-02-T012",
+              "title": "Resonance and quality factor"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "EXP-02-B002",
+      "title": "Semiconductor Devices and Analog Circuits",
+      "units": [
+        {
+          "id": "EXP-02-U003",
+          "title": "Diodes and transistors",
+          "topics": [
+            {
+              "id": "EXP-02-T013",
+              "title": "Diode current-voltage characteristics"
+            },
+            {
+              "id": "EXP-02-T014",
+              "title": "Rectification and smoothing"
+            },
+            {
+              "id": "EXP-02-T015",
+              "title": "Zener voltage regulation"
+            },
+            {
+              "id": "EXP-02-T016",
+              "title": "Bipolar junction transistor operating regions"
+            },
+            {
+              "id": "EXP-02-T017",
+              "title": "MOSFET switching and amplification"
+            },
+            {
+              "id": "EXP-02-T018",
+              "title": "Biasing and small-signal models"
+            }
+          ]
+        },
+        {
+          "id": "EXP-02-U004",
+          "title": "Operational amplifiers",
+          "topics": [
+            {
+              "id": "EXP-02-T019",
+              "title": "Ideal op-amp assumptions and negative feedback"
+            },
+            {
+              "id": "EXP-02-T020",
+              "title": "Inverting and noninverting amplifiers"
+            },
+            {
+              "id": "EXP-02-T021",
+              "title": "Summing and differential amplifiers"
+            },
+            {
+              "id": "EXP-02-T022",
+              "title": "Integrator and differentiator circuits"
+            },
+            {
+              "id": "EXP-02-T023",
+              "title": "Active filters"
+            },
+            {
+              "id": "EXP-02-T024",
+              "title": "Gain-bandwidth and slew-rate limits"
+            },
+            {
+              "id": "EXP-02-T025",
+              "title": "Offset and saturation effects"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "EXP-02-B003",
+      "title": "Measurement Chains and Noise",
+      "units": [
+        {
+          "id": "EXP-02-U005",
+          "title": "Instrumentation",
+          "topics": [
+            {
+              "id": "EXP-02-T026",
+              "title": "Oscilloscope bandwidth and probes"
+            },
+            {
+              "id": "EXP-02-T027",
+              "title": "Multimeter loading"
+            },
+            {
+              "id": "EXP-02-T028",
+              "title": "Function generator output impedance"
+            },
+            {
+              "id": "EXP-02-T029",
+              "title": "Bridge circuits"
+            },
+            {
+              "id": "EXP-02-T030",
+              "title": "Instrumentation amplifiers"
+            },
+            {
+              "id": "EXP-02-T031",
+              "title": "Sensor calibration and linearity"
+            },
+            {
+              "id": "EXP-02-T032",
+              "title": "Ground loops and shielding"
+            }
+          ]
+        },
+        {
+          "id": "EXP-02-U006",
+          "title": "Signals and noise",
+          "topics": [
+            {
+              "id": "EXP-02-T033",
+              "title": "Thermal noise"
+            },
+            {
+              "id": "EXP-02-T034",
+              "title": "Shot noise"
+            },
+            {
+              "id": "EXP-02-T035",
+              "title": "Signal-to-noise ratio"
+            },
+            {
+              "id": "EXP-02-T036",
+              "title": "Noise bandwidth"
+            },
+            {
+              "id": "EXP-02-T037",
+              "title": "Differential signaling"
+            },
+            {
+              "id": "EXP-02-T038",
+              "title": "Lock-in detection principle"
+            },
+            {
+              "id": "EXP-02-T039",
+              "title": "Triggering and threshold discrimination"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "EXP-02-B004",
+      "title": "Digital Electronics and Acquisition",
+      "units": [
+        {
+          "id": "EXP-02-U007",
+          "title": "Digital signals",
+          "topics": [
+            {
+              "id": "EXP-02-T040",
+              "title": "Boolean gates and truth tables"
+            },
+            {
+              "id": "EXP-02-T041",
+              "title": "Combinational logic"
+            },
+            {
+              "id": "EXP-02-T042",
+              "title": "Flip-flops and counters"
+            },
+            {
+              "id": "EXP-02-T043",
+              "title": "Timing and clock signals"
+            },
+            {
+              "id": "EXP-02-T044",
+              "title": "Logic-level compatibility"
+            }
+          ]
+        },
+        {
+          "id": "EXP-02-U008",
+          "title": "Data conversion",
+          "topics": [
+            {
+              "id": "EXP-02-T045",
+              "title": "Sampling theorem and aliasing"
+            },
+            {
+              "id": "EXP-02-T046",
+              "title": "Analog-to-digital quantization"
+            },
+            {
+              "id": "EXP-02-T047",
+              "title": "ADC resolution and dynamic range"
+            },
+            {
+              "id": "EXP-02-T048",
+              "title": "Digital-to-analog conversion"
+            },
+            {
+              "id": "EXP-02-T049",
+              "title": "Anti-alias filtering"
+            },
+            {
+              "id": "EXP-02-T050",
+              "title": "Data acquisition timing and synchronization"
+            },
+            {
+              "id": "EXP-02-T051",
+              "title": "Safe bench practice and current limiting"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

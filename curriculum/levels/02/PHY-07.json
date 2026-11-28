@@ -1,0 +1,335 @@
+{
+  "id": "PHY-07",
+  "title": "Electrodynamics I",
+  "level": "02",
+  "area": "physics",
+  "version": 1,
+  "status": "draft",
+  "prerequisites": {
+    "required": [
+      "PHY-03",
+      "MAT-04",
+      "MAT-05"
+    ],
+    "recommended": [
+      "MAT-06",
+      "PHY-08"
+    ]
+  },
+  "blocks": [
+    {
+      "id": "PHY-07-B001",
+      "title": "Electrostatics as a Field Theory",
+      "units": [
+        {
+          "id": "PHY-07-U001",
+          "title": "Charge and potential",
+          "topics": [
+            {
+              "id": "PHY-07-T001",
+              "title": "Continuous charge distributions"
+            },
+            {
+              "id": "PHY-07-T002",
+              "title": "Coulomb field integral"
+            },
+            {
+              "id": "PHY-07-T003",
+              "title": "Differential electrostatic equations"
+            },
+            {
+              "id": "PHY-07-T004",
+              "title": "Electrostatic potential and gauge constant"
+            },
+            {
+              "id": "PHY-07-T005",
+              "title": "Potential of extended sources"
+            },
+            {
+              "id": "PHY-07-T006",
+              "title": "Electric field discontinuities"
+            }
+          ]
+        },
+        {
+          "id": "PHY-07-U002",
+          "title": "Boundary-value formulation",
+          "topics": [
+            {
+              "id": "PHY-07-T007",
+              "title": "Poisson and Laplace equations"
+            },
+            {
+              "id": "PHY-07-T008",
+              "title": "Dirichlet and Neumann boundary conditions"
+            },
+            {
+              "id": "PHY-07-T009",
+              "title": "Uniqueness theorem and its hypotheses"
+            },
+            {
+              "id": "PHY-07-T010",
+              "title": "Maximum principle for harmonic potentials"
+            },
+            {
+              "id": "PHY-07-T011",
+              "title": "Conducting surfaces"
+            },
+            {
+              "id": "PHY-07-T012",
+              "title": "Electrostatic energy in field and source forms"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PHY-07-B002",
+      "title": "Solving Electrostatic Boundary Problems",
+      "units": [
+        {
+          "id": "PHY-07-U003",
+          "title": "Exact methods",
+          "topics": [
+            {
+              "id": "PHY-07-T013",
+              "title": "Method of images for a plane"
+            },
+            {
+              "id": "PHY-07-T014",
+              "title": "Image charges for a grounded sphere"
+            },
+            {
+              "id": "PHY-07-T015",
+              "title": "Separation in Cartesian geometry"
+            },
+            {
+              "id": "PHY-07-T016",
+              "title": "Separation in spherical geometry"
+            },
+            {
+              "id": "PHY-07-T017",
+              "title": "Legendre expansions of axisymmetric potentials"
+            },
+            {
+              "id": "PHY-07-T018",
+              "title": "Matching boundary conditions"
+            }
+          ]
+        },
+        {
+          "id": "PHY-07-U004",
+          "title": "Multipole expansion",
+          "topics": [
+            {
+              "id": "PHY-07-T019",
+              "title": "Far-field expansion of the potential"
+            },
+            {
+              "id": "PHY-07-T020",
+              "title": "Electric dipole moment"
+            },
+            {
+              "id": "PHY-07-T021",
+              "title": "Quadrupole tensor introduction"
+            },
+            {
+              "id": "PHY-07-T022",
+              "title": "Origin dependence of multipoles"
+            },
+            {
+              "id": "PHY-07-T023",
+              "title": "Dipole interaction energy"
+            },
+            {
+              "id": "PHY-07-T024",
+              "title": "Forces and torques in nonuniform fields"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PHY-07-B003",
+      "title": "Electrostatics in Matter",
+      "units": [
+        {
+          "id": "PHY-07-U005",
+          "title": "Polarization",
+          "topics": [
+            {
+              "id": "PHY-07-T025",
+              "title": "Polarization density"
+            },
+            {
+              "id": "PHY-07-T026",
+              "title": "Bound volume and surface charge"
+            },
+            {
+              "id": "PHY-07-T027",
+              "title": "Electric displacement field"
+            },
+            {
+              "id": "PHY-07-T028",
+              "title": "Linear dielectric constitutive relations"
+            },
+            {
+              "id": "PHY-07-T029",
+              "title": "Dielectric interface conditions"
+            }
+          ]
+        },
+        {
+          "id": "PHY-07-U006",
+          "title": "Dielectric systems",
+          "topics": [
+            {
+              "id": "PHY-07-T030",
+              "title": "Layered dielectric capacitors"
+            },
+            {
+              "id": "PHY-07-T031",
+              "title": "Dielectric sphere in a uniform field"
+            },
+            {
+              "id": "PHY-07-T032",
+              "title": "Energy in linear dielectric media"
+            },
+            {
+              "id": "PHY-07-T033",
+              "title": "Limits of the linear isotropic approximation"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PHY-07-B004",
+      "title": "Magnetostatics",
+      "units": [
+        {
+          "id": "PHY-07-U007",
+          "title": "Current distributions",
+          "topics": [
+            {
+              "id": "PHY-07-T034",
+              "title": "Volume and surface current density"
+            },
+            {
+              "id": "PHY-07-T035",
+              "title": "Stationary continuity equation"
+            },
+            {
+              "id": "PHY-07-T036",
+              "title": "Biot-Savart integral"
+            },
+            {
+              "id": "PHY-07-T037",
+              "title": "Ampere law in differential form"
+            },
+            {
+              "id": "PHY-07-T038",
+              "title": "Magnetic vector potential"
+            },
+            {
+              "id": "PHY-07-T039",
+              "title": "Coulomb gauge in magnetostatics"
+            }
+          ]
+        },
+        {
+          "id": "PHY-07-U008",
+          "title": "Magnetic multipoles and media",
+          "topics": [
+            {
+              "id": "PHY-07-T040",
+              "title": "Magnetic dipole from localized currents"
+            },
+            {
+              "id": "PHY-07-T041",
+              "title": "Dipole torque and energy"
+            },
+            {
+              "id": "PHY-07-T042",
+              "title": "Magnetization and bound currents"
+            },
+            {
+              "id": "PHY-07-T043",
+              "title": "Auxiliary magnetic field H"
+            },
+            {
+              "id": "PHY-07-T044",
+              "title": "Magnetic interface conditions"
+            },
+            {
+              "id": "PHY-07-T045",
+              "title": "Linear susceptibility and permeability"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PHY-07-B005",
+      "title": "Induction and Maxwell Equations",
+      "units": [
+        {
+          "id": "PHY-07-U009",
+          "title": "Field evolution",
+          "topics": [
+            {
+              "id": "PHY-07-T046",
+              "title": "Faraday law in differential form"
+            },
+            {
+              "id": "PHY-07-T047",
+              "title": "Motional versus transformer electromotive force"
+            },
+            {
+              "id": "PHY-07-T048",
+              "title": "Self and mutual inductance"
+            },
+            {
+              "id": "PHY-07-T049",
+              "title": "Magnetic field energy"
+            },
+            {
+              "id": "PHY-07-T050",
+              "title": "Displacement current"
+            },
+            {
+              "id": "PHY-07-T051",
+              "title": "Local charge conservation from Maxwell equations"
+            }
+          ]
+        },
+        {
+          "id": "PHY-07-U010",
+          "title": "Transition to waves",
+          "topics": [
+            {
+              "id": "PHY-07-T052",
+              "title": "Maxwell equations in vacuum and simple media"
+            },
+            {
+              "id": "PHY-07-T053",
+              "title": "Electromagnetic wave equation in vacuum"
+            },
+            {
+              "id": "PHY-07-T054",
+              "title": "Plane-wave transversality"
+            },
+            {
+              "id": "PHY-07-T055",
+              "title": "Poynting vector and local energy conservation"
+            },
+            {
+              "id": "PHY-07-T056",
+              "title": "Overview of electromagnetic boundary matching"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

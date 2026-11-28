@@ -1,0 +1,288 @@
+{
+  "id": "PHY-10",
+  "title": "Thermodynamics",
+  "level": "02",
+  "area": "physics",
+  "version": 1,
+  "status": "draft",
+  "prerequisites": {
+    "required": [
+      "PHY-04",
+      "MAT-04"
+    ],
+    "recommended": [
+      "PHY-01",
+      "MAT-05"
+    ]
+  },
+  "blocks": [
+    {
+      "id": "PHY-10-B001",
+      "title": "Equilibrium and Thermodynamic Variables",
+      "units": [
+        {
+          "id": "PHY-10-U001",
+          "title": "State space",
+          "topics": [
+            {
+              "id": "PHY-10-T001",
+              "title": "Thermodynamic equilibrium and state variables"
+            },
+            {
+              "id": "PHY-10-T002",
+              "title": "Extensive and intensive variables"
+            },
+            {
+              "id": "PHY-10-T003",
+              "title": "Simple compressible systems"
+            },
+            {
+              "id": "PHY-10-T004",
+              "title": "Equations of state beyond ideal gases"
+            },
+            {
+              "id": "PHY-10-T005",
+              "title": "Quasistatic and reversible processes"
+            },
+            {
+              "id": "PHY-10-T006",
+              "title": "Exact and inexact differentials"
+            }
+          ]
+        },
+        {
+          "id": "PHY-10-U002",
+          "title": "First law",
+          "topics": [
+            {
+              "id": "PHY-10-T007",
+              "title": "Internal energy and work conventions"
+            },
+            {
+              "id": "PHY-10-T008",
+              "title": "Heat as path-dependent energy transfer"
+            },
+            {
+              "id": "PHY-10-T009",
+              "title": "Enthalpy and heat capacities"
+            },
+            {
+              "id": "PHY-10-T010",
+              "title": "Relations between response coefficients"
+            },
+            {
+              "id": "PHY-10-T011",
+              "title": "Joule expansion and Joule-Thomson effect"
+            },
+            {
+              "id": "PHY-10-T012",
+              "title": "Energy balance for open systems"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PHY-10-B002",
+      "title": "Second Law and Entropy",
+      "units": [
+        {
+          "id": "PHY-10-U003",
+          "title": "Reversibility and entropy",
+          "topics": [
+            {
+              "id": "PHY-10-T013",
+              "title": "Kelvin-Planck and Clausius statements"
+            },
+            {
+              "id": "PHY-10-T014",
+              "title": "Carnot theorem and absolute temperature"
+            },
+            {
+              "id": "PHY-10-T015",
+              "title": "Clausius inequality"
+            },
+            {
+              "id": "PHY-10-T016",
+              "title": "Entropy as a state function"
+            },
+            {
+              "id": "PHY-10-T017",
+              "title": "Entropy change in reversible and irreversible processes"
+            },
+            {
+              "id": "PHY-10-T018",
+              "title": "Entropy production and reservoirs"
+            }
+          ]
+        },
+        {
+          "id": "PHY-10-U004",
+          "title": "Equilibrium criteria",
+          "topics": [
+            {
+              "id": "PHY-10-T019",
+              "title": "Entropy maximization in isolated systems"
+            },
+            {
+              "id": "PHY-10-T020",
+              "title": "Thermal and mechanical equilibrium"
+            },
+            {
+              "id": "PHY-10-T021",
+              "title": "Chemical equilibrium condition"
+            },
+            {
+              "id": "PHY-10-T022",
+              "title": "Fundamental thermodynamic relation"
+            },
+            {
+              "id": "PHY-10-T023",
+              "title": "Euler relation for extensive systems"
+            },
+            {
+              "id": "PHY-10-T024",
+              "title": "Gibbs-Duhem relation"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PHY-10-B003",
+      "title": "Thermodynamic Potentials",
+      "units": [
+        {
+          "id": "PHY-10-U005",
+          "title": "Legendre transformations",
+          "topics": [
+            {
+              "id": "PHY-10-T025",
+              "title": "Helmholtz free energy"
+            },
+            {
+              "id": "PHY-10-T026",
+              "title": "Gibbs free energy"
+            },
+            {
+              "id": "PHY-10-T027",
+              "title": "Enthalpy as a potential"
+            },
+            {
+              "id": "PHY-10-T028",
+              "title": "Natural variables of potentials"
+            },
+            {
+              "id": "PHY-10-T029",
+              "title": "Equilibrium criteria at fixed temperature and pressure"
+            },
+            {
+              "id": "PHY-10-T030",
+              "title": "Maxwell relations"
+            }
+          ]
+        },
+        {
+          "id": "PHY-10-U006",
+          "title": "Response and stability",
+          "topics": [
+            {
+              "id": "PHY-10-T031",
+              "title": "Isothermal and adiabatic compressibility"
+            },
+            {
+              "id": "PHY-10-T032",
+              "title": "Thermal expansion coefficient"
+            },
+            {
+              "id": "PHY-10-T033",
+              "title": "Heat capacity difference"
+            },
+            {
+              "id": "PHY-10-T034",
+              "title": "Thermodynamic stability inequalities"
+            },
+            {
+              "id": "PHY-10-T035",
+              "title": "Jacobian methods for derivative identities"
+            },
+            {
+              "id": "PHY-10-T036",
+              "title": "Thermodynamic identities from measured responses"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PHY-10-B004",
+      "title": "Phase Equilibria and Applications",
+      "units": [
+        {
+          "id": "PHY-10-U007",
+          "title": "Phase transitions",
+          "topics": [
+            {
+              "id": "PHY-10-T037",
+              "title": "Coexistence and chemical potential equality"
+            },
+            {
+              "id": "PHY-10-T038",
+              "title": "Clapeyron equation"
+            },
+            {
+              "id": "PHY-10-T039",
+              "title": "Clausius-Clapeyron approximation"
+            },
+            {
+              "id": "PHY-10-T040",
+              "title": "Van der Waals isotherms"
+            },
+            {
+              "id": "PHY-10-T041",
+              "title": "Maxwell equal-area construction"
+            },
+            {
+              "id": "PHY-10-T042",
+              "title": "Critical point and qualitative critical behavior"
+            }
+          ]
+        },
+        {
+          "id": "PHY-10-U008",
+          "title": "Mixtures and cycles",
+          "topics": [
+            {
+              "id": "PHY-10-T043",
+              "title": "Partial molar quantities"
+            },
+            {
+              "id": "PHY-10-T044",
+              "title": "Ideal-mixture entropy"
+            },
+            {
+              "id": "PHY-10-T045",
+              "title": "Gibbs phase rule"
+            },
+            {
+              "id": "PHY-10-T046",
+              "title": "Chemical reaction equilibrium via affinity"
+            },
+            {
+              "id": "PHY-10-T047",
+              "title": "Efficiency of reversible cycles"
+            },
+            {
+              "id": "PHY-10-T048",
+              "title": "Third law and entropy at low temperature"
+            },
+            {
+              "id": "PHY-10-T049",
+              "title": "Limits of macroscopic thermodynamics"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

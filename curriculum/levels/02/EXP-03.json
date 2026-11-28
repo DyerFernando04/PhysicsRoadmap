@@ -1,0 +1,313 @@
+{
+  "id": "EXP-03",
+  "title": "Experimental Physics I",
+  "level": "02",
+  "area": "experimental",
+  "version": 1,
+  "status": "draft",
+  "prerequisites": {
+    "required": [
+      "EXP-01",
+      "PHY-03"
+    ],
+    "recommended": [
+      "EXP-02",
+      "STA-01",
+      "CMP-01",
+      "PHY-05",
+      "PHY-09"
+    ]
+  },
+  "blocks": [
+    {
+      "id": "EXP-03-B001",
+      "title": "Experimental Planning and Calibration",
+      "units": [
+        {
+          "id": "EXP-03-U001",
+          "title": "Measurement systems",
+          "topics": [
+            {
+              "id": "EXP-03-T001",
+              "title": "Operational definition of observables"
+            },
+            {
+              "id": "EXP-03-T002",
+              "title": "Instrument range and resolution selection"
+            },
+            {
+              "id": "EXP-03-T003",
+              "title": "Calibration against reference standards"
+            },
+            {
+              "id": "EXP-03-T004",
+              "title": "Calibration curve and residual inspection"
+            },
+            {
+              "id": "EXP-03-T005",
+              "title": "Drift and environmental controls"
+            },
+            {
+              "id": "EXP-03-T006",
+              "title": "Traceability of instrument settings"
+            }
+          ]
+        },
+        {
+          "id": "EXP-03-U002",
+          "title": "Uncertainty budgets",
+          "topics": [
+            {
+              "id": "EXP-03-T007",
+              "title": "Random and systematic uncertainty sources"
+            },
+            {
+              "id": "EXP-03-T008",
+              "title": "Repeated-measurement uncertainty"
+            },
+            {
+              "id": "EXP-03-T009",
+              "title": "Sensitivity coefficients and covariance propagation"
+            },
+            {
+              "id": "EXP-03-T010",
+              "title": "Correlated calibration errors"
+            },
+            {
+              "id": "EXP-03-T011",
+              "title": "Combining independent uncertainty components"
+            },
+            {
+              "id": "EXP-03-T012",
+              "title": "Reporting uncertainty with coverage conventions"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "EXP-03-B002",
+      "title": "Data Acquisition and Model Comparison",
+      "units": [
+        {
+          "id": "EXP-03-U003",
+          "title": "Acquisition practice",
+          "topics": [
+            {
+              "id": "EXP-03-T013",
+              "title": "Sampling rates and acquisition windows"
+            },
+            {
+              "id": "EXP-03-T014",
+              "title": "Trigger selection"
+            },
+            {
+              "id": "EXP-03-T015",
+              "title": "Baseline subtraction"
+            },
+            {
+              "id": "EXP-03-T016",
+              "title": "Background measurements"
+            },
+            {
+              "id": "EXP-03-T017",
+              "title": "Data quality cuts with documented criteria"
+            },
+            {
+              "id": "EXP-03-T018",
+              "title": "Preserving raw data and metadata"
+            }
+          ]
+        },
+        {
+          "id": "EXP-03-U004",
+          "title": "Fitting and diagnostics",
+          "topics": [
+            {
+              "id": "EXP-03-T019",
+              "title": "Weighted least-squares fitting"
+            },
+            {
+              "id": "EXP-03-T020",
+              "title": "Parameter covariance estimation"
+            },
+            {
+              "id": "EXP-03-T021",
+              "title": "Residual patterns and model inadequacy"
+            },
+            {
+              "id": "EXP-03-T022",
+              "title": "Reduced chi-squared and assumptions"
+            },
+            {
+              "id": "EXP-03-T023",
+              "title": "Confidence regions for simple fits"
+            },
+            {
+              "id": "EXP-03-T024",
+              "title": "Propagation from fitted parameters to derived quantities"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "EXP-03-B003",
+      "title": "Representative Laboratory Investigations",
+      "units": [
+        {
+          "id": "EXP-03-U005",
+          "title": "Mechanics and thermal experiments",
+          "topics": [
+            {
+              "id": "EXP-03-T025",
+              "title": "Pendulum period and amplitude correction"
+            },
+            {
+              "id": "EXP-03-T026",
+              "title": "Damped oscillator parameter estimation"
+            },
+            {
+              "id": "EXP-03-T027",
+              "title": "Moment of inertia measurement"
+            },
+            {
+              "id": "EXP-03-T028",
+              "title": "Specific heat by calorimetry"
+            },
+            {
+              "id": "EXP-03-T029",
+              "title": "Thermal conductivity from steady-state profiles"
+            }
+          ]
+        },
+        {
+          "id": "EXP-03-U006",
+          "title": "Electricity and optics experiments",
+          "topics": [
+            {
+              "id": "EXP-03-T030",
+              "title": "Circuit frequency response measurement"
+            },
+            {
+              "id": "EXP-03-T031",
+              "title": "Magnetic field mapping"
+            },
+            {
+              "id": "EXP-03-T032",
+              "title": "Diffraction grating wavelength calibration"
+            },
+            {
+              "id": "EXP-03-T033",
+              "title": "Interferometric length measurement"
+            },
+            {
+              "id": "EXP-03-T034",
+              "title": "Polarization measurements and Malus law"
+            },
+            {
+              "id": "EXP-03-T035",
+              "title": "Optical alignment and stray-light control"
+            }
+          ]
+        },
+        {
+          "id": "EXP-03-U007",
+          "title": "Modern physics experiments",
+          "topics": [
+            {
+              "id": "EXP-03-T036",
+              "title": "Photoelectric stopping-potential measurements"
+            },
+            {
+              "id": "EXP-03-T037",
+              "title": "Atomic emission spectroscopy"
+            },
+            {
+              "id": "EXP-03-T038",
+              "title": "Electron charge-to-mass ratio concept"
+            },
+            {
+              "id": "EXP-03-T039",
+              "title": "Radioactive counting statistics with approved laboratory procedures"
+            },
+            {
+              "id": "EXP-03-T040",
+              "title": "Detector dead-time and background correction"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "EXP-03-B004",
+      "title": "Scientific Reporting and Research Practice",
+      "units": [
+        {
+          "id": "EXP-03-U008",
+          "title": "Reproducibility",
+          "topics": [
+            {
+              "id": "EXP-03-T041",
+              "title": "Laboratory notebook conventions"
+            },
+            {
+              "id": "EXP-03-T042",
+              "title": "Versioned analysis scripts"
+            },
+            {
+              "id": "EXP-03-T043",
+              "title": "Uncertainty-aware tables and figures"
+            },
+            {
+              "id": "EXP-03-T044",
+              "title": "Documenting deviations from procedures"
+            },
+            {
+              "id": "EXP-03-T045",
+              "title": "Independent repetition and troubleshooting"
+            },
+            {
+              "id": "EXP-03-T046",
+              "title": "Data retention and provenance"
+            }
+          ]
+        },
+        {
+          "id": "EXP-03-U009",
+          "title": "Communication and integrity",
+          "topics": [
+            {
+              "id": "EXP-03-T047",
+              "title": "Scientific report structure"
+            },
+            {
+              "id": "EXP-03-T048",
+              "title": "Comparing measurements with theoretical predictions"
+            },
+            {
+              "id": "EXP-03-T049",
+              "title": "Distinguishing precision from agreement"
+            },
+            {
+              "id": "EXP-03-T050",
+              "title": "Reporting null and unexpected results"
+            },
+            {
+              "id": "EXP-03-T051",
+              "title": "Responsible data exclusion"
+            },
+            {
+              "id": "EXP-03-T052",
+              "title": "Oral presentation of experimental conclusions"
+            },
+            {
+              "id": "EXP-03-T053",
+              "title": "Laboratory risk assessment and supervision"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

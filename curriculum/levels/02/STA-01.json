@@ -1,0 +1,339 @@
+{
+  "id": "STA-01",
+  "title": "Probability and Statistics",
+  "level": "02",
+  "area": "statistics",
+  "version": 1,
+  "status": "draft",
+  "prerequisites": {
+    "required": [
+      "MAT-02",
+      "MAT-04"
+    ],
+    "recommended": [
+      "MAT-03",
+      "FND-05",
+      "CMP-01"
+    ]
+  },
+  "blocks": [
+    {
+      "id": "STA-01-B001",
+      "title": "Probability Foundations",
+      "units": [
+        {
+          "id": "STA-01-U001",
+          "title": "Events and conditioning",
+          "topics": [
+            {
+              "id": "STA-01-T001",
+              "title": "Sample spaces and events"
+            },
+            {
+              "id": "STA-01-T002",
+              "title": "Probability axioms and event algebra"
+            },
+            {
+              "id": "STA-01-T003",
+              "title": "Inclusion-exclusion"
+            },
+            {
+              "id": "STA-01-T004",
+              "title": "Conditional probability"
+            },
+            {
+              "id": "STA-01-T005",
+              "title": "Law of total probability"
+            },
+            {
+              "id": "STA-01-T006",
+              "title": "Bayes theorem"
+            },
+            {
+              "id": "STA-01-T007",
+              "title": "Independence versus mutual exclusivity"
+            }
+          ]
+        },
+        {
+          "id": "STA-01-U002",
+          "title": "Random variables",
+          "topics": [
+            {
+              "id": "STA-01-T008",
+              "title": "Discrete probability mass functions"
+            },
+            {
+              "id": "STA-01-T009",
+              "title": "Continuous probability densities"
+            },
+            {
+              "id": "STA-01-T010",
+              "title": "Cumulative distribution functions"
+            },
+            {
+              "id": "STA-01-T011",
+              "title": "Expectation and variance"
+            },
+            {
+              "id": "STA-01-T012",
+              "title": "Moments and generating functions"
+            },
+            {
+              "id": "STA-01-T013",
+              "title": "Transformations of one random variable"
+            },
+            {
+              "id": "STA-01-T014",
+              "title": "Quantiles and tail probabilities"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "STA-01-B002",
+      "title": "Distributions and Joint Models",
+      "units": [
+        {
+          "id": "STA-01-U003",
+          "title": "Standard distributions",
+          "topics": [
+            {
+              "id": "STA-01-T015",
+              "title": "Bernoulli and binomial models"
+            },
+            {
+              "id": "STA-01-T016",
+              "title": "Geometric and negative binomial models"
+            },
+            {
+              "id": "STA-01-T017",
+              "title": "Poisson counting model"
+            },
+            {
+              "id": "STA-01-T018",
+              "title": "Uniform distribution"
+            },
+            {
+              "id": "STA-01-T019",
+              "title": "Exponential waiting times"
+            },
+            {
+              "id": "STA-01-T020",
+              "title": "Gaussian distribution"
+            },
+            {
+              "id": "STA-01-T021",
+              "title": "Gamma distribution"
+            },
+            {
+              "id": "STA-01-T022",
+              "title": "Chi-squared, Student t and F distributions"
+            }
+          ]
+        },
+        {
+          "id": "STA-01-U004",
+          "title": "Multiple variables",
+          "topics": [
+            {
+              "id": "STA-01-T023",
+              "title": "Joint and marginal distributions"
+            },
+            {
+              "id": "STA-01-T024",
+              "title": "Conditional distributions"
+            },
+            {
+              "id": "STA-01-T025",
+              "title": "Covariance and correlation"
+            },
+            {
+              "id": "STA-01-T026",
+              "title": "Independent random variables"
+            },
+            {
+              "id": "STA-01-T027",
+              "title": "Transformation Jacobians"
+            },
+            {
+              "id": "STA-01-T028",
+              "title": "Sums of random variables by convolution"
+            },
+            {
+              "id": "STA-01-T029",
+              "title": "Multivariate normal distribution introduction"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "STA-01-B003",
+      "title": "Sampling and Limit Theorems",
+      "units": [
+        {
+          "id": "STA-01-U005",
+          "title": "Sampling concepts",
+          "topics": [
+            {
+              "id": "STA-01-T030",
+              "title": "Random samples and identically distributed observations"
+            },
+            {
+              "id": "STA-01-T031",
+              "title": "Sample mean and variance"
+            },
+            {
+              "id": "STA-01-T032",
+              "title": "Sampling distributions"
+            },
+            {
+              "id": "STA-01-T033",
+              "title": "Standard error"
+            },
+            {
+              "id": "STA-01-T034",
+              "title": "Bias of sample variance"
+            },
+            {
+              "id": "STA-01-T035",
+              "title": "Law of large numbers"
+            },
+            {
+              "id": "STA-01-T036",
+              "title": "Central limit theorem and its assumptions"
+            }
+          ]
+        },
+        {
+          "id": "STA-01-U006",
+          "title": "Simulation",
+          "topics": [
+            {
+              "id": "STA-01-T037",
+              "title": "Pseudo-random number generators and seeds"
+            },
+            {
+              "id": "STA-01-T038",
+              "title": "Inverse-transform sampling"
+            },
+            {
+              "id": "STA-01-T039",
+              "title": "Rejection sampling basics"
+            },
+            {
+              "id": "STA-01-T040",
+              "title": "Monte Carlo estimation of expectations"
+            },
+            {
+              "id": "STA-01-T041",
+              "title": "Sampling error scaling"
+            },
+            {
+              "id": "STA-01-T042",
+              "title": "Checking simulations against known distributions"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "STA-01-B004",
+      "title": "Introduction to Statistical Inference",
+      "units": [
+        {
+          "id": "STA-01-U007",
+          "title": "Estimation",
+          "topics": [
+            {
+              "id": "STA-01-T043",
+              "title": "Parameters versus statistics"
+            },
+            {
+              "id": "STA-01-T044",
+              "title": "Point estimators and bias"
+            },
+            {
+              "id": "STA-01-T045",
+              "title": "Consistency and mean squared error"
+            },
+            {
+              "id": "STA-01-T046",
+              "title": "Likelihood function"
+            },
+            {
+              "id": "STA-01-T047",
+              "title": "Maximum likelihood estimation in simple models"
+            },
+            {
+              "id": "STA-01-T048",
+              "title": "Method of moments"
+            }
+          ]
+        },
+        {
+          "id": "STA-01-U008",
+          "title": "Uncertainty and tests",
+          "topics": [
+            {
+              "id": "STA-01-T049",
+              "title": "Confidence interval interpretation"
+            },
+            {
+              "id": "STA-01-T050",
+              "title": "Exact binomial and normal intervals overview"
+            },
+            {
+              "id": "STA-01-T051",
+              "title": "Null and alternative hypotheses"
+            },
+            {
+              "id": "STA-01-T052",
+              "title": "Type I and Type II errors"
+            },
+            {
+              "id": "STA-01-T053",
+              "title": "Power and significance level"
+            },
+            {
+              "id": "STA-01-T054",
+              "title": "P-value interpretation"
+            },
+            {
+              "id": "STA-01-T055",
+              "title": "Simple chi-squared goodness-of-fit test"
+            }
+          ]
+        },
+        {
+          "id": "STA-01-U009",
+          "title": "Bayesian foundations",
+          "topics": [
+            {
+              "id": "STA-01-T056",
+              "title": "Prior and posterior densities"
+            },
+            {
+              "id": "STA-01-T057",
+              "title": "Evidence and normalization"
+            },
+            {
+              "id": "STA-01-T058",
+              "title": "Conjugate beta-binomial model"
+            },
+            {
+              "id": "STA-01-T059",
+              "title": "Credible intervals versus confidence intervals"
+            },
+            {
+              "id": "STA-01-T060",
+              "title": "Posterior predictive distribution introduction"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

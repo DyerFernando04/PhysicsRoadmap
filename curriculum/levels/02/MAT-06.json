@@ -1,0 +1,311 @@
+{
+  "id": "MAT-06",
+  "title": "Mathematical Physics I",
+  "level": "02",
+  "area": "mathematics",
+  "version": 1,
+  "status": "draft",
+  "prerequisites": {
+    "required": [
+      "MAT-02",
+      "MAT-04",
+      "MAT-05"
+    ],
+    "recommended": [
+      "MAT-03",
+      "MAT-07"
+    ]
+  },
+  "blocks": [
+    {
+      "id": "MAT-06-B001",
+      "title": "Complex Analysis",
+      "units": [
+        {
+          "id": "MAT-06-U001",
+          "title": "Complex functions",
+          "topics": [
+            {
+              "id": "MAT-06-T001",
+              "title": "Complex limits and continuity"
+            },
+            {
+              "id": "MAT-06-T002",
+              "title": "Complex differentiability"
+            },
+            {
+              "id": "MAT-06-T003",
+              "title": "Cauchy-Riemann equations"
+            },
+            {
+              "id": "MAT-06-T004",
+              "title": "Harmonic conjugates"
+            },
+            {
+              "id": "MAT-06-T005",
+              "title": "Complex exponential and logarithm branches"
+            },
+            {
+              "id": "MAT-06-T006",
+              "title": "Branch cuts"
+            }
+          ]
+        },
+        {
+          "id": "MAT-06-U002",
+          "title": "Contour integration",
+          "topics": [
+            {
+              "id": "MAT-06-T007",
+              "title": "Parametrized complex contours"
+            },
+            {
+              "id": "MAT-06-T008",
+              "title": "Cauchy integral theorem"
+            },
+            {
+              "id": "MAT-06-T009",
+              "title": "Cauchy integral formula"
+            },
+            {
+              "id": "MAT-06-T010",
+              "title": "Derivative formulas"
+            },
+            {
+              "id": "MAT-06-T011",
+              "title": "Deformation of contours"
+            }
+          ]
+        },
+        {
+          "id": "MAT-06-U003",
+          "title": "Series and residues",
+          "topics": [
+            {
+              "id": "MAT-06-T012",
+              "title": "Complex Taylor series"
+            },
+            {
+              "id": "MAT-06-T013",
+              "title": "Laurent expansions and annuli"
+            },
+            {
+              "id": "MAT-06-T014",
+              "title": "Isolated singularities"
+            },
+            {
+              "id": "MAT-06-T015",
+              "title": "Residues at poles"
+            },
+            {
+              "id": "MAT-06-T016",
+              "title": "Residue theorem"
+            },
+            {
+              "id": "MAT-06-T017",
+              "title": "Real integrals using contours"
+            },
+            {
+              "id": "MAT-06-T018",
+              "title": "Jordan-type large-arc estimates"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "MAT-06-B002",
+      "title": "Fourier Analysis",
+      "units": [
+        {
+          "id": "MAT-06-U004",
+          "title": "Periodic expansions",
+          "topics": [
+            {
+              "id": "MAT-06-T019",
+              "title": "Orthogonal trigonometric bases"
+            },
+            {
+              "id": "MAT-06-T020",
+              "title": "Fourier coefficients"
+            },
+            {
+              "id": "MAT-06-T021",
+              "title": "Even and odd expansions"
+            },
+            {
+              "id": "MAT-06-T022",
+              "title": "Complex Fourier series"
+            },
+            {
+              "id": "MAT-06-T023",
+              "title": "Convergence at discontinuities"
+            },
+            {
+              "id": "MAT-06-T024",
+              "title": "Gibbs phenomenon"
+            },
+            {
+              "id": "MAT-06-T025",
+              "title": "Parseval identity for series"
+            }
+          ]
+        },
+        {
+          "id": "MAT-06-U005",
+          "title": "Fourier transforms",
+          "topics": [
+            {
+              "id": "MAT-06-T026",
+              "title": "Transform conventions and inverse transform"
+            },
+            {
+              "id": "MAT-06-T027",
+              "title": "Translation and modulation"
+            },
+            {
+              "id": "MAT-06-T028",
+              "title": "Scaling and differentiation properties"
+            },
+            {
+              "id": "MAT-06-T029",
+              "title": "Convolution theorem"
+            },
+            {
+              "id": "MAT-06-T030",
+              "title": "Plancherel identity"
+            },
+            {
+              "id": "MAT-06-T031",
+              "title": "Gaussian transforms"
+            },
+            {
+              "id": "MAT-06-T032",
+              "title": "Frequency interpretation of signals"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "MAT-06-B003",
+      "title": "Laplace Transforms and Generalized Functions",
+      "units": [
+        {
+          "id": "MAT-06-U006",
+          "title": "Laplace methods",
+          "topics": [
+            {
+              "id": "MAT-06-T033",
+              "title": "One-sided transform and convergence"
+            },
+            {
+              "id": "MAT-06-T034",
+              "title": "Transforms of derivatives"
+            },
+            {
+              "id": "MAT-06-T035",
+              "title": "Time shifts and step functions"
+            },
+            {
+              "id": "MAT-06-T036",
+              "title": "Partial fractions and inverse transforms"
+            },
+            {
+              "id": "MAT-06-T037",
+              "title": "Initial-value solutions using transforms"
+            },
+            {
+              "id": "MAT-06-T038",
+              "title": "Transfer functions and poles"
+            }
+          ]
+        },
+        {
+          "id": "MAT-06-U007",
+          "title": "Distributions",
+          "topics": [
+            {
+              "id": "MAT-06-T039",
+              "title": "Dirac delta under integration"
+            },
+            {
+              "id": "MAT-06-T040",
+              "title": "Scaling and translation of delta distributions"
+            },
+            {
+              "id": "MAT-06-T041",
+              "title": "Delta derivatives"
+            },
+            {
+              "id": "MAT-06-T042",
+              "title": "Heaviside distributional derivative"
+            },
+            {
+              "id": "MAT-06-T043",
+              "title": "Impulse response in linear systems"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "MAT-06-B004",
+      "title": "Special Functions and Physical Expansions",
+      "units": [
+        {
+          "id": "MAT-06-U008",
+          "title": "Special-function tools",
+          "topics": [
+            {
+              "id": "MAT-06-T044",
+              "title": "Gamma function and recurrence"
+            },
+            {
+              "id": "MAT-06-T045",
+              "title": "Beta function and integral representation"
+            },
+            {
+              "id": "MAT-06-T046",
+              "title": "Legendre polynomials as an orthogonal basis"
+            },
+            {
+              "id": "MAT-06-T047",
+              "title": "Bessel functions and radial equations"
+            },
+            {
+              "id": "MAT-06-T048",
+              "title": "Hermite polynomial recurrence"
+            },
+            {
+              "id": "MAT-06-T049",
+              "title": "Normalization of orthogonal expansions"
+            }
+          ]
+        },
+        {
+          "id": "MAT-06-U009",
+          "title": "Applied transforms",
+          "topics": [
+            {
+              "id": "MAT-06-T050",
+              "title": "Frequency response of damped oscillators"
+            },
+            {
+              "id": "MAT-06-T051",
+              "title": "Fourier filtering of measured signals"
+            },
+            {
+              "id": "MAT-06-T052",
+              "title": "Spectral treatment of linear constant-coefficient equations"
+            },
+            {
+              "id": "MAT-06-T053",
+              "title": "Transform conventions and dimensional consistency"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
