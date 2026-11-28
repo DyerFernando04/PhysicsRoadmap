@@ -45,5 +45,10 @@
 - [x] Level 01 draft curricula (v0.7.0)
 - [x] Level 02 draft curricula (v0.8.0)
 - [x] Level 03 draft curricula (v0.9.0)
-- [ ] Academic review of Levels 00–03
-- [ ] Levels 04–05 and release review
+- [x] Level 04 graduate course drafts (v0.10.0)
+- [ ] Academic review of Levels 00–04
+- [ ] Release review, responsive/accessibility checks, GitHub Pages deployment and feedback channel
+
+## Post-launch — Specializations & Research
+- [ ] Prioritize Level 05 based on community feedback; no specialization topics are required for the first release.
+- [ ] Review educational content, exercises, references and optional synchronization separately.

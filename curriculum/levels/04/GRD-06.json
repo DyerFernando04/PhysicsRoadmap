@@ -1,0 +1,286 @@
+{
+  "id": "GRD-06",
+  "title": "General Relativity",
+  "level": "04",
+  "area": "physics",
+  "version": 1,
+  "status": "draft",
+  "prerequisites": {
+    "required": [
+      "PHY-08",
+      "MAT-08",
+      "PHY-11"
+    ],
+    "recommended": [
+      "GRD-09",
+      "GRD-03",
+      "PHY-12"
+    ]
+  },
+  "blocks": [
+    {
+      "id": "GRD-06-B001",
+      "title": "Geometry of Spacetime",
+      "units": [
+        {
+          "id": "GRD-06-U001",
+          "title": "Differential geometry",
+          "topics": [
+            {
+              "id": "GRD-06-T001",
+              "title": "Smooth manifolds and coordinate charts"
+            },
+            {
+              "id": "GRD-06-T002",
+              "title": "Tangent and cotangent spaces"
+            },
+            {
+              "id": "GRD-06-T003",
+              "title": "Lorentzian metrics"
+            },
+            {
+              "id": "GRD-06-T004",
+              "title": "Covariant derivatives and connections"
+            },
+            {
+              "id": "GRD-06-T005",
+              "title": "Christoffel symbols"
+            },
+            {
+              "id": "GRD-06-T006",
+              "title": "Geodesic equation and affine parameters"
+            }
+          ]
+        },
+        {
+          "id": "GRD-06-U002",
+          "title": "Curvature",
+          "topics": [
+            {
+              "id": "GRD-06-T007",
+              "title": "Parallel transport and holonomy"
+            },
+            {
+              "id": "GRD-06-T008",
+              "title": "Riemann curvature tensor"
+            },
+            {
+              "id": "GRD-06-T009",
+              "title": "Geodesic deviation"
+            },
+            {
+              "id": "GRD-06-T010",
+              "title": "Ricci tensor and scalar curvature"
+            },
+            {
+              "id": "GRD-06-T011",
+              "title": "Bianchi identities"
+            },
+            {
+              "id": "GRD-06-T012",
+              "title": "Differential forms and tetrads"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "GRD-06-B002",
+      "title": "Einstein Gravity",
+      "units": [
+        {
+          "id": "GRD-06-U003",
+          "title": "Field equations",
+          "topics": [
+            {
+              "id": "GRD-06-T013",
+              "title": "Equivalence principle and local inertial frames"
+            },
+            {
+              "id": "GRD-06-T014",
+              "title": "Einstein-Hilbert action"
+            },
+            {
+              "id": "GRD-06-T015",
+              "title": "Metric variation and boundary terms"
+            },
+            {
+              "id": "GRD-06-T016",
+              "title": "Einstein tensor"
+            },
+            {
+              "id": "GRD-06-T017",
+              "title": "Stress-energy conservation"
+            },
+            {
+              "id": "GRD-06-T018",
+              "title": "Cosmological constant"
+            }
+          ]
+        },
+        {
+          "id": "GRD-06-U004",
+          "title": "Weak-field gravity",
+          "topics": [
+            {
+              "id": "GRD-06-T019",
+              "title": "Linearized Einstein equations"
+            },
+            {
+              "id": "GRD-06-T020",
+              "title": "Newtonian limit"
+            },
+            {
+              "id": "GRD-06-T021",
+              "title": "Gauge freedom in linearized gravity"
+            },
+            {
+              "id": "GRD-06-T022",
+              "title": "Gravitational waves and polarizations"
+            },
+            {
+              "id": "GRD-06-T023",
+              "title": "Quadrupole radiation"
+            },
+            {
+              "id": "GRD-06-T024",
+              "title": "Gravitational-wave energy flux"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "GRD-06-B003",
+      "title": "Exact Solutions and Causal Structure",
+      "units": [
+        {
+          "id": "GRD-06-U005",
+          "title": "Spherical and rotating spacetimes",
+          "topics": [
+            {
+              "id": "GRD-06-T025",
+              "title": "Schwarzschild solution"
+            },
+            {
+              "id": "GRD-06-T026",
+              "title": "Gravitational redshift and time dilation"
+            },
+            {
+              "id": "GRD-06-T027",
+              "title": "Timelike and null geodesics"
+            },
+            {
+              "id": "GRD-06-T028",
+              "title": "Event horizons and coordinate extensions"
+            },
+            {
+              "id": "GRD-06-T029",
+              "title": "Kerr metric and frame dragging"
+            },
+            {
+              "id": "GRD-06-T030",
+              "title": "Black-hole thermodynamics overview"
+            }
+          ]
+        },
+        {
+          "id": "GRD-06-U006",
+          "title": "Global causal geometry",
+          "topics": [
+            {
+              "id": "GRD-06-T031",
+              "title": "Light cones and causal curves"
+            },
+            {
+              "id": "GRD-06-T032",
+              "title": "Penrose diagrams"
+            },
+            {
+              "id": "GRD-06-T033",
+              "title": "Trapped surfaces"
+            },
+            {
+              "id": "GRD-06-T034",
+              "title": "Singularity theorem assumptions"
+            },
+            {
+              "id": "GRD-06-T035",
+              "title": "Energy conditions"
+            },
+            {
+              "id": "GRD-06-T036",
+              "title": "Global hyperbolicity and Cauchy surfaces"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "GRD-06-B004",
+      "title": "Cosmology and Tests",
+      "units": [
+        {
+          "id": "GRD-06-U007",
+          "title": "Relativistic cosmology",
+          "topics": [
+            {
+              "id": "GRD-06-T037",
+              "title": "Cosmological principle and FLRW metric"
+            },
+            {
+              "id": "GRD-06-T038",
+              "title": "Friedmann equations"
+            },
+            {
+              "id": "GRD-06-T039",
+              "title": "Fluid conservation and equations of state"
+            },
+            {
+              "id": "GRD-06-T040",
+              "title": "Redshift-distance relations"
+            },
+            {
+              "id": "GRD-06-T041",
+              "title": "Radiation and matter eras"
+            },
+            {
+              "id": "GRD-06-T042",
+              "title": "Accelerated expansion"
+            }
+          ]
+        },
+        {
+          "id": "GRD-06-U008",
+          "title": "Observational and numerical gravity",
+          "topics": [
+            {
+              "id": "GRD-06-T043",
+              "title": "Perihelion precession"
+            },
+            {
+              "id": "GRD-06-T044",
+              "title": "Gravitational lensing"
+            },
+            {
+              "id": "GRD-06-T045",
+              "title": "Shapiro delay"
+            },
+            {
+              "id": "GRD-06-T046",
+              "title": "Binary pulsars and gravitational radiation"
+            },
+            {
+              "id": "GRD-06-T047",
+              "title": "ADM decomposition overview"
+            },
+            {
+              "id": "GRD-06-T048",
+              "title": "Initial constraints in numerical relativity"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -2,7 +2,7 @@
   {
     "id": "physics-from-zero",
     "title": "Physics from Zero",
-    "description": "Build foundations and progress through the available advanced undergraduate physics courses.",
+    "description": "Build foundations and progress through the available graduate physics curriculum.",
     "courseIds": [
       "FND-01",
       "FND-02",
@@ -48,13 +48,24 @@
       "CMP-03",
       "STA-02",
       "EXP-04",
-      "RES-01"
+      "RES-01",
+      "GRD-01",
+      "GRD-02",
+      "GRD-03",
+      "GRD-04",
+      "GRD-05",
+      "GRD-06",
+      "GRD-07",
+      "GRD-08",
+      "GRD-09",
+      "GRD-10",
+      "GRD-11"
     ]
   },
   {
     "id": "undergraduate-review",
     "title": "Undergraduate Review",
-    "description": "Review all available undergraduate courses; assumes Level 00 foundations.",
+    "description": "Review all undergraduate courses; assumes Level 00 foundations.",
     "courseIds": [
       "MAT-01",
       "MAT-02",
@@ -101,7 +112,7 @@
   {
     "id": "particle-astroparticle",
     "title": "Particle & Astroparticle Physics",
-    "description": "Build the mathematical, physical, computational and experimental foundations for particle and astroparticle physics.",
+    "description": "Build the mathematical, physical, computational and experimental foundations for particle and astroparticle research, including graduate field theory and inference.",
     "courseIds": [
       "FND-01",
       "FND-02",
@@ -142,13 +153,23 @@
       "CMP-03",
       "STA-02",
       "EXP-04",
-      "RES-01"
+      "RES-01",
+      "GRD-01",
+      "GRD-02",
+      "GRD-03",
+      "GRD-04",
+      "GRD-05",
+      "GRD-06",
+      "GRD-07",
+      "GRD-09",
+      "GRD-10",
+      "GRD-11"
     ]
   },
   {
     "id": "computational-physics",
     "title": "Computational Physics",
-    "description": "Develop scientific programming, numerical analysis, probability and the physical models needed for computational physics.",
+    "description": "Develop numerical, statistical and physical modeling skills through advanced computational physics and inference.",
     "courseIds": [
       "FND-01",
       "FND-03",
@@ -183,7 +204,12 @@
       "CMP-03",
       "STA-02",
       "EXP-01",
-      "RES-01"
+      "RES-01",
+      "GRD-01",
+      "GRD-07",
+      "GRD-09",
+      "GRD-10",
+      "GRD-11"
     ]
   }
 ]

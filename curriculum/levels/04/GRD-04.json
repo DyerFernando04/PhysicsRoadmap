@@ -1,0 +1,286 @@
+{
+  "id": "GRD-04",
+  "title": "Quantum Field Theory I",
+  "level": "04",
+  "area": "physics",
+  "version": 1,
+  "status": "draft",
+  "prerequisites": {
+    "required": [
+      "GRD-02",
+      "GRD-03",
+      "PHY-14"
+    ],
+    "recommended": [
+      "GRD-01",
+      "MAT-09",
+      "GRD-09"
+    ]
+  },
+  "blocks": [
+    {
+      "id": "GRD-04-B001",
+      "title": "Free Quantum Fields",
+      "units": [
+        {
+          "id": "GRD-04-U001",
+          "title": "Scalar quantization",
+          "topics": [
+            {
+              "id": "GRD-04-T001",
+              "title": "Harmonic oscillator field modes"
+            },
+            {
+              "id": "GRD-04-T002",
+              "title": "Canonical commutation relations"
+            },
+            {
+              "id": "GRD-04-T003",
+              "title": "Fock space and vacuum"
+            },
+            {
+              "id": "GRD-04-T004",
+              "title": "Lorentz-invariant mode expansion"
+            },
+            {
+              "id": "GRD-04-T005",
+              "title": "Microcausality and field commutators"
+            },
+            {
+              "id": "GRD-04-T006",
+              "title": "Scalar propagators"
+            }
+          ]
+        },
+        {
+          "id": "GRD-04-U002",
+          "title": "Spinor and vector quantization",
+          "topics": [
+            {
+              "id": "GRD-04-T007",
+              "title": "Fermionic anticommutation relations"
+            },
+            {
+              "id": "GRD-04-T008",
+              "title": "Particle and antiparticle operators"
+            },
+            {
+              "id": "GRD-04-T009",
+              "title": "Spin-statistics connection"
+            },
+            {
+              "id": "GRD-04-T010",
+              "title": "Free Dirac propagator"
+            },
+            {
+              "id": "GRD-04-T011",
+              "title": "Photon polarization and gauge constraints"
+            },
+            {
+              "id": "GRD-04-T012",
+              "title": "Covariant photon propagator"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "GRD-04-B002",
+      "title": "Interacting Fields and Correlation Functions",
+      "units": [
+        {
+          "id": "GRD-04-U003",
+          "title": "Perturbation theory",
+          "topics": [
+            {
+              "id": "GRD-04-T013",
+              "title": "Interaction picture in field theory"
+            },
+            {
+              "id": "GRD-04-T014",
+              "title": "Dyson series and time ordering"
+            },
+            {
+              "id": "GRD-04-T015",
+              "title": "Wick theorem"
+            },
+            {
+              "id": "GRD-04-T016",
+              "title": "Normal ordering and contractions"
+            },
+            {
+              "id": "GRD-04-T017",
+              "title": "Connected and disconnected diagrams"
+            },
+            {
+              "id": "GRD-04-T018",
+              "title": "Vacuum bubbles"
+            }
+          ]
+        },
+        {
+          "id": "GRD-04-U004",
+          "title": "Path-integral formulation",
+          "topics": [
+            {
+              "id": "GRD-04-T019",
+              "title": "Generating functionals and sources"
+            },
+            {
+              "id": "GRD-04-T020",
+              "title": "Gaussian functional integrals"
+            },
+            {
+              "id": "GRD-04-T021",
+              "title": "Functional derivatives and correlation functions"
+            },
+            {
+              "id": "GRD-04-T022",
+              "title": "Fermionic Grassmann integration"
+            },
+            {
+              "id": "GRD-04-T023",
+              "title": "Time-ordering prescription"
+            },
+            {
+              "id": "GRD-04-T024",
+              "title": "Stationary-phase expansion"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "GRD-04-B003",
+      "title": "Scattering Amplitudes and Observables",
+      "units": [
+        {
+          "id": "GRD-04-U005",
+          "title": "S-matrix methods",
+          "topics": [
+            {
+              "id": "GRD-04-T025",
+              "title": "Asymptotic states and LSZ reduction"
+            },
+            {
+              "id": "GRD-04-T026",
+              "title": "External-leg amputation"
+            },
+            {
+              "id": "GRD-04-T027",
+              "title": "Momentum-space Feynman rules"
+            },
+            {
+              "id": "GRD-04-T028",
+              "title": "Symmetry factors"
+            },
+            {
+              "id": "GRD-04-T029",
+              "title": "Mandelstam variables in scattering"
+            },
+            {
+              "id": "GRD-04-T030",
+              "title": "Crossing symmetry"
+            }
+          ]
+        },
+        {
+          "id": "GRD-04-U006",
+          "title": "From amplitudes to rates",
+          "topics": [
+            {
+              "id": "GRD-04-T031",
+              "title": "Lorentz-invariant phase space"
+            },
+            {
+              "id": "GRD-04-T032",
+              "title": "Flux factors and cross sections"
+            },
+            {
+              "id": "GRD-04-T033",
+              "title": "Decay widths"
+            },
+            {
+              "id": "GRD-04-T034",
+              "title": "Spin sums and averaging"
+            },
+            {
+              "id": "GRD-04-T035",
+              "title": "Trace techniques"
+            },
+            {
+              "id": "GRD-04-T036",
+              "title": "Identical final-state counting"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "GRD-04-B004",
+      "title": "Quantum Electrodynamics and Loop Foundations",
+      "units": [
+        {
+          "id": "GRD-04-U007",
+          "title": "Tree-level QED",
+          "topics": [
+            {
+              "id": "GRD-04-T037",
+              "title": "QED interaction vertex"
+            },
+            {
+              "id": "GRD-04-T038",
+              "title": "Electron-muon scattering"
+            },
+            {
+              "id": "GRD-04-T039",
+              "title": "Electron-positron annihilation"
+            },
+            {
+              "id": "GRD-04-T040",
+              "title": "Compton scattering"
+            },
+            {
+              "id": "GRD-04-T041",
+              "title": "Ward identity at tree level"
+            },
+            {
+              "id": "GRD-04-T042",
+              "title": "Gauge independence of physical amplitudes"
+            }
+          ]
+        },
+        {
+          "id": "GRD-04-U008",
+          "title": "First radiative corrections",
+          "topics": [
+            {
+              "id": "GRD-04-T043",
+              "title": "Loop momentum integration"
+            },
+            {
+              "id": "GRD-04-T044",
+              "title": "Superficial degree of divergence"
+            },
+            {
+              "id": "GRD-04-T045",
+              "title": "Self-energy diagrams"
+            },
+            {
+              "id": "GRD-04-T046",
+              "title": "Vacuum polarization"
+            },
+            {
+              "id": "GRD-04-T047",
+              "title": "Vertex correction structure"
+            },
+            {
+              "id": "GRD-04-T048",
+              "title": "Regularization and counterterm motivation"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

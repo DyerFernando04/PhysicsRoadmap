@@ -1,0 +1,264 @@
+{
+  "id": "GRD-01",
+  "title": "Advanced Quantum Mechanics",
+  "level": "04",
+  "area": "physics",
+  "version": 1,
+  "status": "draft",
+  "prerequisites": {
+    "required": [
+      "PHY-14",
+      "MAT-09"
+    ],
+    "recommended": [
+      "MAT-08",
+      "PHY-11"
+    ]
+  },
+  "blocks": [
+    {
+      "id": "GRD-01-B001",
+      "title": "Operator Methods and Quantum Dynamics",
+      "units": [
+        {
+          "id": "GRD-01-U001",
+          "title": "Spectral methods",
+          "topics": [
+            {
+              "id": "GRD-01-T001",
+              "title": "Spectral measures and continuous spectra"
+            },
+            {
+              "id": "GRD-01-T002",
+              "title": "Self-adjoint extensions and boundary conditions"
+            },
+            {
+              "id": "GRD-01-T003",
+              "title": "Resolvent operators"
+            },
+            {
+              "id": "GRD-01-T004",
+              "title": "Rigged Hilbert spaces"
+            },
+            {
+              "id": "GRD-01-T005",
+              "title": "Unitary groups and generators"
+            }
+          ]
+        },
+        {
+          "id": "GRD-01-U002",
+          "title": "Quantum dynamics",
+          "topics": [
+            {
+              "id": "GRD-01-T006",
+              "title": "Interaction picture and Dyson expansion"
+            },
+            {
+              "id": "GRD-01-T007",
+              "title": "Time-ordering and Magnus expansion"
+            },
+            {
+              "id": "GRD-01-T008",
+              "title": "Quantum propagators and composition"
+            },
+            {
+              "id": "GRD-01-T009",
+              "title": "Adiabatic theorem and geometric phases"
+            },
+            {
+              "id": "GRD-01-T010",
+              "title": "Quantum speed limits"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "GRD-01-B002",
+      "title": "Symmetries and Approximation Theory",
+      "units": [
+        {
+          "id": "GRD-01-U003",
+          "title": "Symmetry representations",
+          "topics": [
+            {
+              "id": "GRD-01-T011",
+              "title": "Wigner's theorem"
+            },
+            {
+              "id": "GRD-01-T012",
+              "title": "Projective unitary representations"
+            },
+            {
+              "id": "GRD-01-T013",
+              "title": "Rotation group representations"
+            },
+            {
+              "id": "GRD-01-T014",
+              "title": "Wigner-Eckart theorem and selection rules"
+            },
+            {
+              "id": "GRD-01-T015",
+              "title": "Antiunitary time reversal"
+            },
+            {
+              "id": "GRD-01-T016",
+              "title": "Kramers degeneracy"
+            }
+          ]
+        },
+        {
+          "id": "GRD-01-U004",
+          "title": "Advanced approximations",
+          "topics": [
+            {
+              "id": "GRD-01-T017",
+              "title": "Degenerate perturbation theory at higher orders"
+            },
+            {
+              "id": "GRD-01-T018",
+              "title": "Effective Hamiltonians"
+            },
+            {
+              "id": "GRD-01-T019",
+              "title": "Schrieffer-Wolff transformation"
+            },
+            {
+              "id": "GRD-01-T020",
+              "title": "Semiclassical propagators"
+            },
+            {
+              "id": "GRD-01-T021",
+              "title": "Instanton and tunneling approximations"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "GRD-01-B003",
+      "title": "Scattering and Many-Body Foundations",
+      "units": [
+        {
+          "id": "GRD-01-U005",
+          "title": "Scattering operators",
+          "topics": [
+            {
+              "id": "GRD-01-T022",
+              "title": "Møller wave operators"
+            },
+            {
+              "id": "GRD-01-T023",
+              "title": "Lippmann-Schwinger equation"
+            },
+            {
+              "id": "GRD-01-T024",
+              "title": "Scattering matrix unitarity"
+            },
+            {
+              "id": "GRD-01-T025",
+              "title": "Optical theorem from unitarity"
+            },
+            {
+              "id": "GRD-01-T026",
+              "title": "Bound states and resonances as poles"
+            },
+            {
+              "id": "GRD-01-T027",
+              "title": "Coupled-channel scattering"
+            }
+          ]
+        },
+        {
+          "id": "GRD-01-U006",
+          "title": "Many-particle methods",
+          "topics": [
+            {
+              "id": "GRD-01-T028",
+              "title": "Occupation-number representation"
+            },
+            {
+              "id": "GRD-01-T029",
+              "title": "Creation and annihilation operators"
+            },
+            {
+              "id": "GRD-01-T030",
+              "title": "Hartree-Fock approximation"
+            },
+            {
+              "id": "GRD-01-T031",
+              "title": "Reduced density operators"
+            },
+            {
+              "id": "GRD-01-T032",
+              "title": "Correlation functions and Wick factorization"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "GRD-01-B004",
+      "title": "Open Quantum Systems and Measurement",
+      "units": [
+        {
+          "id": "GRD-01-U007",
+          "title": "Quantum information structures",
+          "topics": [
+            {
+              "id": "GRD-01-T033",
+              "title": "Schmidt decomposition and entanglement entropy"
+            },
+            {
+              "id": "GRD-01-T034",
+              "title": "Generalized measurements and POVMs"
+            },
+            {
+              "id": "GRD-01-T035",
+              "title": "Quantum channels and Kraus operators"
+            },
+            {
+              "id": "GRD-01-T036",
+              "title": "Purification and partial traces"
+            },
+            {
+              "id": "GRD-01-T037",
+              "title": "Quantum state tomography"
+            }
+          ]
+        },
+        {
+          "id": "GRD-01-U008",
+          "title": "Open dynamics",
+          "topics": [
+            {
+              "id": "GRD-01-T038",
+              "title": "System-bath models"
+            },
+            {
+              "id": "GRD-01-T039",
+              "title": "Born-Markov approximation"
+            },
+            {
+              "id": "GRD-01-T040",
+              "title": "Lindblad master equation"
+            },
+            {
+              "id": "GRD-01-T041",
+              "title": "Decoherence and dissipation"
+            },
+            {
+              "id": "GRD-01-T042",
+              "title": "Quantum trajectories"
+            },
+            {
+              "id": "GRD-01-T043",
+              "title": "Detailed balance and stationary states"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

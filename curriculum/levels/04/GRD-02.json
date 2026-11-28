@@ -1,0 +1,261 @@
+{
+  "id": "GRD-02",
+  "title": "Relativistic Quantum Mechanics",
+  "level": "04",
+  "area": "physics",
+  "version": 1,
+  "status": "draft",
+  "prerequisites": {
+    "required": [
+      "PHY-14",
+      "PHY-08",
+      "MAT-09"
+    ],
+    "recommended": [
+      "PHY-12",
+      "GRD-01"
+    ]
+  },
+  "blocks": [
+    {
+      "id": "GRD-02-B001",
+      "title": "Relativistic Wave Equations",
+      "units": [
+        {
+          "id": "GRD-02-U001",
+          "title": "Scalar fields as wave functions",
+          "topics": [
+            {
+              "id": "GRD-02-T001",
+              "title": "Klein-Gordon equation from the mass shell"
+            },
+            {
+              "id": "GRD-02-T002",
+              "title": "Conserved Klein-Gordon current"
+            },
+            {
+              "id": "GRD-02-T003",
+              "title": "Positive and negative frequency solutions"
+            },
+            {
+              "id": "GRD-02-T004",
+              "title": "Plane-wave normalization"
+            },
+            {
+              "id": "GRD-02-T005",
+              "title": "Limits of probability-density interpretation"
+            }
+          ]
+        },
+        {
+          "id": "GRD-02-U002",
+          "title": "Dirac equation",
+          "topics": [
+            {
+              "id": "GRD-02-T006",
+              "title": "Linearization of relativistic dispersion"
+            },
+            {
+              "id": "GRD-02-T007",
+              "title": "Clifford algebra and gamma matrices"
+            },
+            {
+              "id": "GRD-02-T008",
+              "title": "Dirac adjoint and conserved current"
+            },
+            {
+              "id": "GRD-02-T009",
+              "title": "Free spinor solutions"
+            },
+            {
+              "id": "GRD-02-T010",
+              "title": "Spin sums and completeness"
+            },
+            {
+              "id": "GRD-02-T011",
+              "title": "Nonrelativistic limit"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "GRD-02-B002",
+      "title": "Lorentz Symmetry and Spinors",
+      "units": [
+        {
+          "id": "GRD-02-U003",
+          "title": "Representations",
+          "topics": [
+            {
+              "id": "GRD-02-T012",
+              "title": "Lorentz algebra and generators"
+            },
+            {
+              "id": "GRD-02-T013",
+              "title": "Weyl spinors and chirality"
+            },
+            {
+              "id": "GRD-02-T014",
+              "title": "Dirac spinor transformations"
+            },
+            {
+              "id": "GRD-02-T015",
+              "title": "Lorentz covariant bilinears"
+            },
+            {
+              "id": "GRD-02-T016",
+              "title": "Parity and charge conjugation"
+            },
+            {
+              "id": "GRD-02-T017",
+              "title": "Helicity versus chirality"
+            }
+          ]
+        },
+        {
+          "id": "GRD-02-U004",
+          "title": "Discrete and internal symmetries",
+          "topics": [
+            {
+              "id": "GRD-02-T018",
+              "title": "Time reversal of spinor states"
+            },
+            {
+              "id": "GRD-02-T019",
+              "title": "Majorana condition"
+            },
+            {
+              "id": "GRD-02-T020",
+              "title": "Charge conjugate spinors"
+            },
+            {
+              "id": "GRD-02-T021",
+              "title": "Chiral projectors"
+            },
+            {
+              "id": "GRD-02-T022",
+              "title": "Mass terms for Weyl and Dirac spinors"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "GRD-02-B003",
+      "title": "Interactions with External Fields",
+      "units": [
+        {
+          "id": "GRD-02-U005",
+          "title": "Electromagnetic coupling",
+          "topics": [
+            {
+              "id": "GRD-02-T023",
+              "title": "Minimal coupling and gauge covariance"
+            },
+            {
+              "id": "GRD-02-T024",
+              "title": "Relativistic current in external fields"
+            },
+            {
+              "id": "GRD-02-T025",
+              "title": "Foldy-Wouthuysen transformation"
+            },
+            {
+              "id": "GRD-02-T026",
+              "title": "Pauli Hamiltonian"
+            },
+            {
+              "id": "GRD-02-T027",
+              "title": "Spin-orbit and Darwin terms"
+            }
+          ]
+        },
+        {
+          "id": "GRD-02-U006",
+          "title": "Relativistic bound and scattering states",
+          "topics": [
+            {
+              "id": "GRD-02-T028",
+              "title": "Dirac equation in central potentials"
+            },
+            {
+              "id": "GRD-02-T029",
+              "title": "Relativistic hydrogen spectrum"
+            },
+            {
+              "id": "GRD-02-T030",
+              "title": "Coulomb scattering and spin effects"
+            },
+            {
+              "id": "GRD-02-T031",
+              "title": "Klein paradox"
+            },
+            {
+              "id": "GRD-02-T032",
+              "title": "Pair-creation threshold and interpretation"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "GRD-02-B004",
+      "title": "From Particles to Fields",
+      "units": [
+        {
+          "id": "GRD-02-U007",
+          "title": "Relativistic one-particle states",
+          "topics": [
+            {
+              "id": "GRD-02-T033",
+              "title": "Poincaré group and Casimir operators"
+            },
+            {
+              "id": "GRD-02-T034",
+              "title": "Little groups and particle spin"
+            },
+            {
+              "id": "GRD-02-T035",
+              "title": "Relativistic state normalization"
+            },
+            {
+              "id": "GRD-02-T036",
+              "title": "Causality and localization"
+            },
+            {
+              "id": "GRD-02-T037",
+              "title": "Particle-antiparticle interpretation"
+            }
+          ]
+        },
+        {
+          "id": "GRD-02-U008",
+          "title": "Limits of single-particle theory",
+          "topics": [
+            {
+              "id": "GRD-02-T038",
+              "title": "Variable particle number"
+            },
+            {
+              "id": "GRD-02-T039",
+              "title": "Vacuum and negative-energy states"
+            },
+            {
+              "id": "GRD-02-T040",
+              "title": "Spin-statistics motivation"
+            },
+            {
+              "id": "GRD-02-T041",
+              "title": "Locality and microcausality motivation"
+            },
+            {
+              "id": "GRD-02-T042",
+              "title": "Transition to quantized fields"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

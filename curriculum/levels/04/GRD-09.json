@@ -1,0 +1,273 @@
+{
+  "id": "GRD-09",
+  "title": "Advanced Mathematical Physics",
+  "level": "04",
+  "area": "mathematics",
+  "version": 1,
+  "status": "draft",
+  "prerequisites": {
+    "required": [
+      "MAT-08",
+      "MAT-09",
+      "MAT-07"
+    ],
+    "recommended": [
+      "PHY-11",
+      "PHY-13"
+    ]
+  },
+  "blocks": [
+    {
+      "id": "GRD-09-B001",
+      "title": "Functional Analysis and Distributions",
+      "units": [
+        {
+          "id": "GRD-09-U001",
+          "title": "Hilbert and Banach spaces",
+          "topics": [
+            {
+              "id": "GRD-09-T001",
+              "title": "Normed spaces and completeness"
+            },
+            {
+              "id": "GRD-09-T002",
+              "title": "Bounded operators and dual spaces"
+            },
+            {
+              "id": "GRD-09-T003",
+              "title": "Weak convergence"
+            },
+            {
+              "id": "GRD-09-T004",
+              "title": "Compact operators"
+            },
+            {
+              "id": "GRD-09-T005",
+              "title": "Spectral theorem for self-adjoint operators"
+            },
+            {
+              "id": "GRD-09-T006",
+              "title": "Fredholm alternative"
+            }
+          ]
+        },
+        {
+          "id": "GRD-09-U002",
+          "title": "Generalized functions",
+          "topics": [
+            {
+              "id": "GRD-09-T007",
+              "title": "Test-function spaces"
+            },
+            {
+              "id": "GRD-09-T008",
+              "title": "Tempered distributions"
+            },
+            {
+              "id": "GRD-09-T009",
+              "title": "Distributional derivatives"
+            },
+            {
+              "id": "GRD-09-T010",
+              "title": "Sobolev spaces"
+            },
+            {
+              "id": "GRD-09-T011",
+              "title": "Weak solutions and regularity"
+            },
+            {
+              "id": "GRD-09-T012",
+              "title": "Distributional Green functions"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "GRD-09-B002",
+      "title": "Differential Geometry and Topology",
+      "units": [
+        {
+          "id": "GRD-09-U003",
+          "title": "Geometric foundations",
+          "topics": [
+            {
+              "id": "GRD-09-T013",
+              "title": "Smooth manifolds and atlases"
+            },
+            {
+              "id": "GRD-09-T014",
+              "title": "Pushforward and pullback"
+            },
+            {
+              "id": "GRD-09-T015",
+              "title": "Differential forms and exterior derivative"
+            },
+            {
+              "id": "GRD-09-T016",
+              "title": "Integration on manifolds and Stokes theorem"
+            },
+            {
+              "id": "GRD-09-T017",
+              "title": "Connections and curvature"
+            },
+            {
+              "id": "GRD-09-T018",
+              "title": "Geodesics and metric geometry"
+            }
+          ]
+        },
+        {
+          "id": "GRD-09-U004",
+          "title": "Topology and bundles",
+          "topics": [
+            {
+              "id": "GRD-09-T019",
+              "title": "Homotopy and fundamental groups"
+            },
+            {
+              "id": "GRD-09-T020",
+              "title": "Homology and cohomology intuition"
+            },
+            {
+              "id": "GRD-09-T021",
+              "title": "Fiber bundles and transition functions"
+            },
+            {
+              "id": "GRD-09-T022",
+              "title": "Principal and associated bundles"
+            },
+            {
+              "id": "GRD-09-T023",
+              "title": "Gauge connections and holonomy"
+            },
+            {
+              "id": "GRD-09-T024",
+              "title": "Characteristic classes overview"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "GRD-09-B003",
+      "title": "Advanced Symmetry Methods",
+      "units": [
+        {
+          "id": "GRD-09-U005",
+          "title": "Lie theory",
+          "topics": [
+            {
+              "id": "GRD-09-T025",
+              "title": "Lie algebra roots and weights"
+            },
+            {
+              "id": "GRD-09-T026",
+              "title": "Cartan subalgebras and root systems"
+            },
+            {
+              "id": "GRD-09-T027",
+              "title": "Highest-weight representations"
+            },
+            {
+              "id": "GRD-09-T028",
+              "title": "Tensor products and branching"
+            },
+            {
+              "id": "GRD-09-T029",
+              "title": "Casimir operators"
+            },
+            {
+              "id": "GRD-09-T030",
+              "title": "Representation characters"
+            }
+          ]
+        },
+        {
+          "id": "GRD-09-U006",
+          "title": "Geometric and algebraic methods",
+          "topics": [
+            {
+              "id": "GRD-09-T031",
+              "title": "Symplectic manifolds and Hamiltonian vector fields"
+            },
+            {
+              "id": "GRD-09-T032",
+              "title": "Momentum maps"
+            },
+            {
+              "id": "GRD-09-T033",
+              "title": "Poisson structures"
+            },
+            {
+              "id": "GRD-09-T034",
+              "title": "Clifford algebras and spin representations"
+            },
+            {
+              "id": "GRD-09-T035",
+              "title": "Differential operators on homogeneous spaces"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "GRD-09-B004",
+      "title": "Analysis and Approximation",
+      "units": [
+        {
+          "id": "GRD-09-U007",
+          "title": "Asymptotic analysis",
+          "topics": [
+            {
+              "id": "GRD-09-T036",
+              "title": "Stationary phase and steepest descent"
+            },
+            {
+              "id": "GRD-09-T037",
+              "title": "Matched asymptotic expansions"
+            },
+            {
+              "id": "GRD-09-T038",
+              "title": "Multiple-scale analysis"
+            },
+            {
+              "id": "GRD-09-T039",
+              "title": "WKB and turning points"
+            },
+            {
+              "id": "GRD-09-T040",
+              "title": "Singular perturbation theory"
+            }
+          ]
+        },
+        {
+          "id": "GRD-09-U008",
+          "title": "Advanced spectral and PDE methods",
+          "topics": [
+            {
+              "id": "GRD-09-T041",
+              "title": "Elliptic boundary-value problems"
+            },
+            {
+              "id": "GRD-09-T042",
+              "title": "Variational formulations and energy estimates"
+            },
+            {
+              "id": "GRD-09-T043",
+              "title": "Hyperbolic evolution and characteristics"
+            },
+            {
+              "id": "GRD-09-T044",
+              "title": "Spectral decompositions and semigroups"
+            },
+            {
+              "id": "GRD-09-T045",
+              "title": "Integral transforms on generalized spaces"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

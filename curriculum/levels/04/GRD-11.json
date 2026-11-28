@@ -1,0 +1,286 @@
+{
+  "id": "GRD-11",
+  "title": "Advanced Statistical Inference",
+  "level": "04",
+  "area": "statistics",
+  "version": 1,
+  "status": "draft",
+  "prerequisites": {
+    "required": [
+      "STA-02",
+      "CMP-02",
+      "MAT-07"
+    ],
+    "recommended": [
+      "CMP-03",
+      "MAT-09",
+      "PHY-17"
+    ]
+  },
+  "blocks": [
+    {
+      "id": "GRD-11-B001",
+      "title": "Statistical Models and Asymptotics",
+      "units": [
+        {
+          "id": "GRD-11-U001",
+          "title": "Likelihood geometry",
+          "topics": [
+            {
+              "id": "GRD-11-T001",
+              "title": "Identifiability and parameter degeneracy"
+            },
+            {
+              "id": "GRD-11-T002",
+              "title": "Score functions and Fisher information"
+            },
+            {
+              "id": "GRD-11-T003",
+              "title": "Local asymptotic normality"
+            },
+            {
+              "id": "GRD-11-T004",
+              "title": "Information matrix identities and misspecification"
+            },
+            {
+              "id": "GRD-11-T005",
+              "title": "Profile likelihood with constraints"
+            },
+            {
+              "id": "GRD-11-T006",
+              "title": "Nonregular parameter spaces"
+            }
+          ]
+        },
+        {
+          "id": "GRD-11-U002",
+          "title": "Hierarchical and latent models",
+          "topics": [
+            {
+              "id": "GRD-11-T007",
+              "title": "Hierarchical likelihood construction"
+            },
+            {
+              "id": "GRD-11-T008",
+              "title": "Latent variables and mixture models"
+            },
+            {
+              "id": "GRD-11-T009",
+              "title": "Conditional independence and graphical models"
+            },
+            {
+              "id": "GRD-11-T010",
+              "title": "Extended likelihood and point processes"
+            },
+            {
+              "id": "GRD-11-T011",
+              "title": "Response matrices and forward-folding"
+            },
+            {
+              "id": "GRD-11-T012",
+              "title": "Selection and truncation effects"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "GRD-11-B002",
+      "title": "Advanced Frequentist Inference",
+      "units": [
+        {
+          "id": "GRD-11-U003",
+          "title": "Tests and confidence regions",
+          "topics": [
+            {
+              "id": "GRD-11-T013",
+              "title": "Likelihood ratio asymptotics and regularity"
+            },
+            {
+              "id": "GRD-11-T014",
+              "title": "Boundary and unidentified-nuisance cases"
+            },
+            {
+              "id": "GRD-11-T015",
+              "title": "Neyman construction in multiple dimensions"
+            },
+            {
+              "id": "GRD-11-T016",
+              "title": "Feldman-Cousins ordering and coverage"
+            },
+            {
+              "id": "GRD-11-T017",
+              "title": "CLs exclusion method"
+            },
+            {
+              "id": "GRD-11-T018",
+              "title": "Multiple testing and look-elsewhere effects"
+            }
+          ]
+        },
+        {
+          "id": "GRD-11-U004",
+          "title": "Systematics and sensitivity",
+          "topics": [
+            {
+              "id": "GRD-11-T019",
+              "title": "Correlated nuisance constraints"
+            },
+            {
+              "id": "GRD-11-T020",
+              "title": "Auxiliary data and joint likelihoods"
+            },
+            {
+              "id": "GRD-11-T021",
+              "title": "Discrete model uncertainty"
+            },
+            {
+              "id": "GRD-11-T022",
+              "title": "Asimov data and median expected limits"
+            },
+            {
+              "id": "GRD-11-T023",
+              "title": "Power and sensitivity under alternatives"
+            },
+            {
+              "id": "GRD-11-T024",
+              "title": "Pseudoexperiment calibration and coverage uncertainty"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "GRD-11-B003",
+      "title": "Bayesian and Computational Inference",
+      "units": [
+        {
+          "id": "GRD-11-U005",
+          "title": "Bayesian modeling",
+          "topics": [
+            {
+              "id": "GRD-11-T025",
+              "title": "Prior predictive checking"
+            },
+            {
+              "id": "GRD-11-T026",
+              "title": "Weakly informative and hierarchical priors"
+            },
+            {
+              "id": "GRD-11-T027",
+              "title": "Posterior predictive checks"
+            },
+            {
+              "id": "GRD-11-T028",
+              "title": "Marginal likelihood and Bayes factors"
+            },
+            {
+              "id": "GRD-11-T029",
+              "title": "Prior sensitivity and model averaging"
+            },
+            {
+              "id": "GRD-11-T030",
+              "title": "Decision theory and loss functions"
+            }
+          ]
+        },
+        {
+          "id": "GRD-11-U006",
+          "title": "Sampling and approximation",
+          "topics": [
+            {
+              "id": "GRD-11-T031",
+              "title": "Hamiltonian Monte Carlo and NUTS"
+            },
+            {
+              "id": "GRD-11-T032",
+              "title": "Nested sampling and evidence uncertainty"
+            },
+            {
+              "id": "GRD-11-T033",
+              "title": "Sequential Monte Carlo inference"
+            },
+            {
+              "id": "GRD-11-T034",
+              "title": "Variational inference"
+            },
+            {
+              "id": "GRD-11-T035",
+              "title": "Effective sample size and R-hat diagnostics"
+            },
+            {
+              "id": "GRD-11-T036",
+              "title": "Simulation-based calibration"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "GRD-11-B004",
+      "title": "Inverse Problems and Research Validation",
+      "units": [
+        {
+          "id": "GRD-11-U007",
+          "title": "Advanced inference tools",
+          "topics": [
+            {
+              "id": "GRD-11-T037",
+              "title": "Unfolding and regularization bias"
+            },
+            {
+              "id": "GRD-11-T038",
+              "title": "Gaussian process regression"
+            },
+            {
+              "id": "GRD-11-T039",
+              "title": "Emulation with uncertainty"
+            },
+            {
+              "id": "GRD-11-T040",
+              "title": "Approximate Bayesian computation"
+            },
+            {
+              "id": "GRD-11-T041",
+              "title": "Likelihood-free and simulation-based inference"
+            },
+            {
+              "id": "GRD-11-T042",
+              "title": "Domain shift and calibration"
+            }
+          ]
+        },
+        {
+          "id": "GRD-11-U008",
+          "title": "End-to-end validation",
+          "topics": [
+            {
+              "id": "GRD-11-T043",
+              "title": "Blind analysis and preregistered choices"
+            },
+            {
+              "id": "GRD-11-T044",
+              "title": "Goodness-of-fit with fitted parameters"
+            },
+            {
+              "id": "GRD-11-T045",
+              "title": "Cross-validation and predictive scoring"
+            },
+            {
+              "id": "GRD-11-T046",
+              "title": "Robust inference under misspecification"
+            },
+            {
+              "id": "GRD-11-T047",
+              "title": "Reproducible pseudoexperiment campaigns"
+            },
+            {
+              "id": "GRD-11-T048",
+              "title": "Reporting limits and uncertainty transparently"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

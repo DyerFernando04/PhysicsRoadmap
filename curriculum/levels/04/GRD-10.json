@@ -1,0 +1,285 @@
+{
+  "id": "GRD-10",
+  "title": "Advanced Computational Physics",
+  "level": "04",
+  "area": "computational",
+  "version": 1,
+  "status": "draft",
+  "prerequisites": {
+    "required": [
+      "CMP-03",
+      "MAT-08",
+      "STA-02"
+    ],
+    "recommended": [
+      "GRD-09",
+      "PHY-15"
+    ]
+  },
+  "blocks": [
+    {
+      "id": "GRD-10-B001",
+      "title": "Advanced Numerical Algorithms",
+      "units": [
+        {
+          "id": "GRD-10-U001",
+          "title": "Stiff and multiscale systems",
+          "topics": [
+            {
+              "id": "GRD-10-T001",
+              "title": "Implicit and IMEX time integration"
+            },
+            {
+              "id": "GRD-10-T002",
+              "title": "Differential-algebraic equations"
+            },
+            {
+              "id": "GRD-10-T003",
+              "title": "Adaptive error control and stiffness detection"
+            },
+            {
+              "id": "GRD-10-T004",
+              "title": "Operator splitting"
+            },
+            {
+              "id": "GRD-10-T005",
+              "title": "Structure-preserving and geometric integrators"
+            },
+            {
+              "id": "GRD-10-T006",
+              "title": "Multiscale modeling strategies"
+            }
+          ]
+        },
+        {
+          "id": "GRD-10-U002",
+          "title": "High-dimensional approximation",
+          "topics": [
+            {
+              "id": "GRD-10-T007",
+              "title": "Sparse grids and tensor methods"
+            },
+            {
+              "id": "GRD-10-T008",
+              "title": "Spectral element methods"
+            },
+            {
+              "id": "GRD-10-T009",
+              "title": "Adaptive mesh refinement"
+            },
+            {
+              "id": "GRD-10-T010",
+              "title": "Multigrid preconditioning"
+            },
+            {
+              "id": "GRD-10-T011",
+              "title": "Krylov methods for large systems"
+            },
+            {
+              "id": "GRD-10-T012",
+              "title": "Matrix-free algorithms"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "GRD-10-B002",
+      "title": "Scientific Computing at Scale",
+      "units": [
+        {
+          "id": "GRD-10-U003",
+          "title": "Parallel computing",
+          "topics": [
+            {
+              "id": "GRD-10-T013",
+              "title": "Shared-memory threading and reductions"
+            },
+            {
+              "id": "GRD-10-T014",
+              "title": "Distributed-memory domain decomposition"
+            },
+            {
+              "id": "GRD-10-T015",
+              "title": "MPI collective operations"
+            },
+            {
+              "id": "GRD-10-T016",
+              "title": "GPU kernels and memory hierarchy"
+            },
+            {
+              "id": "GRD-10-T017",
+              "title": "Load balancing and communication overhead"
+            },
+            {
+              "id": "GRD-10-T018",
+              "title": "Parallel reproducibility"
+            }
+          ]
+        },
+        {
+          "id": "GRD-10-U004",
+          "title": "Numerical performance",
+          "topics": [
+            {
+              "id": "GRD-10-T019",
+              "title": "Roofline performance model"
+            },
+            {
+              "id": "GRD-10-T020",
+              "title": "Profiling and bottleneck analysis"
+            },
+            {
+              "id": "GRD-10-T021",
+              "title": "Cache locality and vectorization"
+            },
+            {
+              "id": "GRD-10-T022",
+              "title": "Mixed-precision computation"
+            },
+            {
+              "id": "GRD-10-T023",
+              "title": "Numerical reproducibility under reductions"
+            },
+            {
+              "id": "GRD-10-T024",
+              "title": "Strong and weak scaling benchmarks"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "GRD-10-B003",
+      "title": "Simulation and Inverse Problems",
+      "units": [
+        {
+          "id": "GRD-10-U005",
+          "title": "Stochastic simulation",
+          "topics": [
+            {
+              "id": "GRD-10-T025",
+              "title": "Sequential Monte Carlo"
+            },
+            {
+              "id": "GRD-10-T026",
+              "title": "Hamiltonian Monte Carlo implementation"
+            },
+            {
+              "id": "GRD-10-T027",
+              "title": "Rare-event sampling and splitting"
+            },
+            {
+              "id": "GRD-10-T028",
+              "title": "Multilevel Monte Carlo"
+            },
+            {
+              "id": "GRD-10-T029",
+              "title": "Variance reduction and control variates"
+            },
+            {
+              "id": "GRD-10-T030",
+              "title": "Sampling convergence diagnostics"
+            }
+          ]
+        },
+        {
+          "id": "GRD-10-U006",
+          "title": "Inverse and differentiable models",
+          "topics": [
+            {
+              "id": "GRD-10-T031",
+              "title": "Regularized inverse problems"
+            },
+            {
+              "id": "GRD-10-T032",
+              "title": "Adjoint sensitivity methods"
+            },
+            {
+              "id": "GRD-10-T033",
+              "title": "Automatic differentiation"
+            },
+            {
+              "id": "GRD-10-T034",
+              "title": "Gradient-based parameter estimation"
+            },
+            {
+              "id": "GRD-10-T035",
+              "title": "Surrogate models and reduced-order modeling"
+            },
+            {
+              "id": "GRD-10-T036",
+              "title": "Uncertainty propagation"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "GRD-10-B004",
+      "title": "Research-Grade Numerical Workflows",
+      "units": [
+        {
+          "id": "GRD-10-U007",
+          "title": "Verification and validation",
+          "topics": [
+            {
+              "id": "GRD-10-T037",
+              "title": "Manufactured solutions and convergence studies"
+            },
+            {
+              "id": "GRD-10-T038",
+              "title": "Numerical versus model error"
+            },
+            {
+              "id": "GRD-10-T039",
+              "title": "Reference-solver cross-checks"
+            },
+            {
+              "id": "GRD-10-T040",
+              "title": "Sensitivity analysis"
+            },
+            {
+              "id": "GRD-10-T041",
+              "title": "Quantifying discretization bias"
+            },
+            {
+              "id": "GRD-10-T042",
+              "title": "Benchmark uncertainty and fair comparisons"
+            }
+          ]
+        },
+        {
+          "id": "GRD-10-U008",
+          "title": "Reproducible HPC workflows",
+          "topics": [
+            {
+              "id": "GRD-10-T043",
+              "title": "Versioned inputs and provenance"
+            },
+            {
+              "id": "GRD-10-T044",
+              "title": "Containerized scientific environments"
+            },
+            {
+              "id": "GRD-10-T045",
+              "title": "Checkpointing and restart"
+            },
+            {
+              "id": "GRD-10-T046",
+              "title": "Batch scheduling and resource selection"
+            },
+            {
+              "id": "GRD-10-T047",
+              "title": "Regression tests for numerical software"
+            },
+            {
+              "id": "GRD-10-T048",
+              "title": "Portable scientific data formats"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

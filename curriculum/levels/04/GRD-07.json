@@ -1,0 +1,261 @@
+{
+  "id": "GRD-07",
+  "title": "Advanced Statistical Mechanics",
+  "level": "04",
+  "area": "physics",
+  "version": 1,
+  "status": "draft",
+  "prerequisites": {
+    "required": [
+      "PHY-15",
+      "MAT-08"
+    ],
+    "recommended": [
+      "GRD-01",
+      "MAT-09",
+      "CMP-03"
+    ]
+  },
+  "blocks": [
+    {
+      "id": "GRD-07-B001",
+      "title": "Interacting Equilibrium Systems",
+      "units": [
+        {
+          "id": "GRD-07-U001",
+          "title": "Many-body ensembles",
+          "topics": [
+            {
+              "id": "GRD-07-T001",
+              "title": "Cluster expansions and virial coefficients"
+            },
+            {
+              "id": "GRD-07-T002",
+              "title": "Correlation functions and structure factors"
+            },
+            {
+              "id": "GRD-07-T003",
+              "title": "Response functions and susceptibilities"
+            },
+            {
+              "id": "GRD-07-T004",
+              "title": "Fluctuation-dissipation relations"
+            },
+            {
+              "id": "GRD-07-T005",
+              "title": "Thermodynamic limit and ensemble equivalence"
+            }
+          ]
+        },
+        {
+          "id": "GRD-07-U002",
+          "title": "Mean-field and exactly solvable models",
+          "topics": [
+            {
+              "id": "GRD-07-T006",
+              "title": "Ising model and transfer matrices"
+            },
+            {
+              "id": "GRD-07-T007",
+              "title": "Mean-field self-consistency"
+            },
+            {
+              "id": "GRD-07-T008",
+              "title": "Landau free-energy functional"
+            },
+            {
+              "id": "GRD-07-T009",
+              "title": "Continuous symmetry and order parameters"
+            },
+            {
+              "id": "GRD-07-T010",
+              "title": "Low-dimensional ordering constraints"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "GRD-07-B002",
+      "title": "Critical Phenomena and Renormalization",
+      "units": [
+        {
+          "id": "GRD-07-U003",
+          "title": "Scaling",
+          "topics": [
+            {
+              "id": "GRD-07-T011",
+              "title": "Critical exponents and scaling relations"
+            },
+            {
+              "id": "GRD-07-T012",
+              "title": "Correlation length divergence"
+            },
+            {
+              "id": "GRD-07-T013",
+              "title": "Universality and relevant operators"
+            },
+            {
+              "id": "GRD-07-T014",
+              "title": "Finite-size scaling"
+            },
+            {
+              "id": "GRD-07-T015",
+              "title": "Upper critical dimension"
+            }
+          ]
+        },
+        {
+          "id": "GRD-07-U004",
+          "title": "Renormalization group",
+          "topics": [
+            {
+              "id": "GRD-07-T016",
+              "title": "Coarse graining and fixed points"
+            },
+            {
+              "id": "GRD-07-T017",
+              "title": "Real-space renormalization"
+            },
+            {
+              "id": "GRD-07-T018",
+              "title": "Momentum-shell RG"
+            },
+            {
+              "id": "GRD-07-T019",
+              "title": "Epsilon expansion"
+            },
+            {
+              "id": "GRD-07-T020",
+              "title": "Ginzburg criterion"
+            },
+            {
+              "id": "GRD-07-T021",
+              "title": "RG flows and crossover phenomena"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "GRD-07-B003",
+      "title": "Nonequilibrium Statistical Mechanics",
+      "units": [
+        {
+          "id": "GRD-07-U005",
+          "title": "Stochastic dynamics",
+          "topics": [
+            {
+              "id": "GRD-07-T022",
+              "title": "Master equations and detailed balance"
+            },
+            {
+              "id": "GRD-07-T023",
+              "title": "Markov processes and transition kernels"
+            },
+            {
+              "id": "GRD-07-T024",
+              "title": "Fokker-Planck equation"
+            },
+            {
+              "id": "GRD-07-T025",
+              "title": "Langevin equations and noise correlations"
+            },
+            {
+              "id": "GRD-07-T026",
+              "title": "Fluctuation theorems and entropy production"
+            }
+          ]
+        },
+        {
+          "id": "GRD-07-U006",
+          "title": "Kinetic theory and transport",
+          "topics": [
+            {
+              "id": "GRD-07-T027",
+              "title": "Boltzmann equation and collision invariants"
+            },
+            {
+              "id": "GRD-07-T028",
+              "title": "H-theorem and molecular chaos"
+            },
+            {
+              "id": "GRD-07-T029",
+              "title": "Relaxation-time approximation"
+            },
+            {
+              "id": "GRD-07-T030",
+              "title": "Hydrodynamic limits"
+            },
+            {
+              "id": "GRD-07-T031",
+              "title": "Green-Kubo transport coefficients"
+            },
+            {
+              "id": "GRD-07-T032",
+              "title": "Linear response and Onsager reciprocity"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "GRD-07-B004",
+      "title": "Quantum and Computational Statistical Physics",
+      "units": [
+        {
+          "id": "GRD-07-U007",
+          "title": "Quantum many-body thermodynamics",
+          "topics": [
+            {
+              "id": "GRD-07-T033",
+              "title": "Imaginary-time evolution"
+            },
+            {
+              "id": "GRD-07-T034",
+              "title": "Matsubara correlation functions"
+            },
+            {
+              "id": "GRD-07-T035",
+              "title": "Quantum partition functions as path integrals"
+            },
+            {
+              "id": "GRD-07-T036",
+              "title": "Bose condensation with interactions"
+            },
+            {
+              "id": "GRD-07-T037",
+              "title": "Quantum phase transitions"
+            }
+          ]
+        },
+        {
+          "id": "GRD-07-U008",
+          "title": "Computational methods",
+          "topics": [
+            {
+              "id": "GRD-07-T038",
+              "title": "Metropolis and cluster algorithms"
+            },
+            {
+              "id": "GRD-07-T039",
+              "title": "Autocorrelation and critical slowing down"
+            },
+            {
+              "id": "GRD-07-T040",
+              "title": "Reweighting and histogram methods"
+            },
+            {
+              "id": "GRD-07-T041",
+              "title": "Finite-size extrapolation"
+            },
+            {
+              "id": "GRD-07-T042",
+              "title": "Monte Carlo uncertainty estimation"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,274 @@
+{
+  "id": "GRD-08",
+  "title": "Advanced Condensed Matter Physics",
+  "level": "04",
+  "area": "physics",
+  "version": 1,
+  "status": "draft",
+  "prerequisites": {
+    "required": [
+      "PHY-18",
+      "PHY-14",
+      "PHY-15"
+    ],
+    "recommended": [
+      "GRD-07",
+      "GRD-01",
+      "MAT-09"
+    ]
+  },
+  "blocks": [
+    {
+      "id": "GRD-08-B001",
+      "title": "Electronic Structure and Correlations",
+      "units": [
+        {
+          "id": "GRD-08-U001",
+          "title": "Band and quasiparticle methods",
+          "topics": [
+            {
+              "id": "GRD-08-T001",
+              "title": "Bloch states and Wannier functions"
+            },
+            {
+              "id": "GRD-08-T002",
+              "title": "Tight-binding and effective models"
+            },
+            {
+              "id": "GRD-08-T003",
+              "title": "Fermi surfaces and density of states"
+            },
+            {
+              "id": "GRD-08-T004",
+              "title": "Landau Fermi-liquid theory"
+            },
+            {
+              "id": "GRD-08-T005",
+              "title": "Screening and random-phase approximation"
+            }
+          ]
+        },
+        {
+          "id": "GRD-08-U002",
+          "title": "Electronic interactions",
+          "topics": [
+            {
+              "id": "GRD-08-T006",
+              "title": "Hubbard model and Mott transition"
+            },
+            {
+              "id": "GRD-08-T007",
+              "title": "Hartree-Fock in solids"
+            },
+            {
+              "id": "GRD-08-T008",
+              "title": "Density functional theory foundations"
+            },
+            {
+              "id": "GRD-08-T009",
+              "title": "Exchange-correlation approximations"
+            },
+            {
+              "id": "GRD-08-T010",
+              "title": "Spectral functions and self-energy"
+            },
+            {
+              "id": "GRD-08-T011",
+              "title": "Strongly correlated regimes"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "GRD-08-B002",
+      "title": "Collective Ordering and Superconductivity",
+      "units": [
+        {
+          "id": "GRD-08-U003",
+          "title": "Magnetic order",
+          "topics": [
+            {
+              "id": "GRD-08-T012",
+              "title": "Exchange interactions and spin Hamiltonians"
+            },
+            {
+              "id": "GRD-08-T013",
+              "title": "Spin waves and magnons"
+            },
+            {
+              "id": "GRD-08-T014",
+              "title": "Antiferromagnetism and frustration"
+            },
+            {
+              "id": "GRD-08-T015",
+              "title": "Quantum spin models"
+            },
+            {
+              "id": "GRD-08-T016",
+              "title": "Magnetic correlation functions"
+            }
+          ]
+        },
+        {
+          "id": "GRD-08-U004",
+          "title": "Superconductivity",
+          "topics": [
+            {
+              "id": "GRD-08-T017",
+              "title": "Cooper pairing"
+            },
+            {
+              "id": "GRD-08-T018",
+              "title": "BCS variational ground state"
+            },
+            {
+              "id": "GRD-08-T019",
+              "title": "Bogoliubov quasiparticles"
+            },
+            {
+              "id": "GRD-08-T020",
+              "title": "Gap equation and critical temperature"
+            },
+            {
+              "id": "GRD-08-T021",
+              "title": "Ginzburg-Landau theory"
+            },
+            {
+              "id": "GRD-08-T022",
+              "title": "Josephson effect and vortices"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "GRD-08-B003",
+      "title": "Topology and Low-Dimensional Matter",
+      "units": [
+        {
+          "id": "GRD-08-U005",
+          "title": "Topological electronic phases",
+          "topics": [
+            {
+              "id": "GRD-08-T023",
+              "title": "Berry connection and Berry curvature"
+            },
+            {
+              "id": "GRD-08-T024",
+              "title": "Chern numbers"
+            },
+            {
+              "id": "GRD-08-T025",
+              "title": "Integer quantum Hall effect"
+            },
+            {
+              "id": "GRD-08-T026",
+              "title": "Bulk-boundary correspondence"
+            },
+            {
+              "id": "GRD-08-T027",
+              "title": "Topological insulators and symmetry protection"
+            },
+            {
+              "id": "GRD-08-T028",
+              "title": "Topological superconductivity overview"
+            }
+          ]
+        },
+        {
+          "id": "GRD-08-U006",
+          "title": "Low-dimensional systems",
+          "topics": [
+            {
+              "id": "GRD-08-T029",
+              "title": "Two-dimensional electron gases"
+            },
+            {
+              "id": "GRD-08-T030",
+              "title": "Luttinger liquids"
+            },
+            {
+              "id": "GRD-08-T031",
+              "title": "Quantum confinement and nanostructures"
+            },
+            {
+              "id": "GRD-08-T032",
+              "title": "Graphene and Dirac materials"
+            },
+            {
+              "id": "GRD-08-T033",
+              "title": "Localization and disorder"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "GRD-08-B004",
+      "title": "Many-Body Methods and Experiments",
+      "units": [
+        {
+          "id": "GRD-08-U007",
+          "title": "Quantum many-body techniques",
+          "topics": [
+            {
+              "id": "GRD-08-T034",
+              "title": "Second quantization in lattice models"
+            },
+            {
+              "id": "GRD-08-T035",
+              "title": "Time-ordered Green functions"
+            },
+            {
+              "id": "GRD-08-T036",
+              "title": "Dyson equation and self-energy"
+            },
+            {
+              "id": "GRD-08-T037",
+              "title": "Matsubara summation"
+            },
+            {
+              "id": "GRD-08-T038",
+              "title": "Diagrammatic response and Kubo formula"
+            },
+            {
+              "id": "GRD-08-T039",
+              "title": "Numerical many-body methods overview"
+            }
+          ]
+        },
+        {
+          "id": "GRD-08-U008",
+          "title": "Connecting models to measurements",
+          "topics": [
+            {
+              "id": "GRD-08-T040",
+              "title": "Angle-resolved photoemission"
+            },
+            {
+              "id": "GRD-08-T041",
+              "title": "Scanning tunneling spectroscopy"
+            },
+            {
+              "id": "GRD-08-T042",
+              "title": "Neutron scattering and spin response"
+            },
+            {
+              "id": "GRD-08-T043",
+              "title": "Transport and Hall measurements"
+            },
+            {
+              "id": "GRD-08-T044",
+              "title": "Optical conductivity"
+            },
+            {
+              "id": "GRD-08-T045",
+              "title": "Finite-size and material-model limitations"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

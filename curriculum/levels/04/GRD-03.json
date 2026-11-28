@@ -1,0 +1,257 @@
+{
+  "id": "GRD-03",
+  "title": "Classical Field Theory",
+  "level": "04",
+  "area": "physics",
+  "version": 1,
+  "status": "draft",
+  "prerequisites": {
+    "required": [
+      "PHY-11",
+      "PHY-12",
+      "MAT-08"
+    ],
+    "recommended": [
+      "MAT-09",
+      "GRD-02"
+    ]
+  },
+  "blocks": [
+    {
+      "id": "GRD-03-B001",
+      "title": "Action Principles for Fields",
+      "units": [
+        {
+          "id": "GRD-03-U001",
+          "title": "Field variational calculus",
+          "topics": [
+            {
+              "id": "GRD-03-T001",
+              "title": "Fields as dynamical variables"
+            },
+            {
+              "id": "GRD-03-T002",
+              "title": "Lagrangian density and action"
+            },
+            {
+              "id": "GRD-03-T003",
+              "title": "Euler-Lagrange field equations"
+            },
+            {
+              "id": "GRD-03-T004",
+              "title": "Boundary terms and functional derivatives"
+            },
+            {
+              "id": "GRD-03-T005",
+              "title": "Higher-derivative actions"
+            }
+          ]
+        },
+        {
+          "id": "GRD-03-U002",
+          "title": "Canonical field theory",
+          "topics": [
+            {
+              "id": "GRD-03-T006",
+              "title": "Canonical momenta and Hamiltonian density"
+            },
+            {
+              "id": "GRD-03-T007",
+              "title": "Equal-time Poisson brackets"
+            },
+            {
+              "id": "GRD-03-T008",
+              "title": "Field initial-value problem"
+            },
+            {
+              "id": "GRD-03-T009",
+              "title": "Constraints in Hamiltonian field systems"
+            },
+            {
+              "id": "GRD-03-T010",
+              "title": "Energy and momentum of fields"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "GRD-03-B002",
+      "title": "Symmetries and Conservation",
+      "units": [
+        {
+          "id": "GRD-03-U003",
+          "title": "Spacetime symmetries",
+          "topics": [
+            {
+              "id": "GRD-03-T011",
+              "title": "Translations and stress-energy tensor"
+            },
+            {
+              "id": "GRD-03-T012",
+              "title": "Angular momentum currents"
+            },
+            {
+              "id": "GRD-03-T013",
+              "title": "Lorentz covariance of actions"
+            },
+            {
+              "id": "GRD-03-T014",
+              "title": "Improved stress-energy tensors"
+            },
+            {
+              "id": "GRD-03-T015",
+              "title": "Scale transformations"
+            }
+          ]
+        },
+        {
+          "id": "GRD-03-U004",
+          "title": "Internal symmetries",
+          "topics": [
+            {
+              "id": "GRD-03-T016",
+              "title": "Global continuous transformations"
+            },
+            {
+              "id": "GRD-03-T017",
+              "title": "Noether current and conserved charge"
+            },
+            {
+              "id": "GRD-03-T018",
+              "title": "Discrete symmetries of field actions"
+            },
+            {
+              "id": "GRD-03-T019",
+              "title": "Spontaneous symmetry breaking"
+            },
+            {
+              "id": "GRD-03-T020",
+              "title": "Classical Goldstone modes"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "GRD-03-B003",
+      "title": "Representative Relativistic Fields",
+      "units": [
+        {
+          "id": "GRD-03-U005",
+          "title": "Scalar and spinor fields",
+          "topics": [
+            {
+              "id": "GRD-03-T021",
+              "title": "Real and complex scalar actions"
+            },
+            {
+              "id": "GRD-03-T022",
+              "title": "Klein-Gordon field dynamics"
+            },
+            {
+              "id": "GRD-03-T023",
+              "title": "Interacting scalar potentials"
+            },
+            {
+              "id": "GRD-03-T024",
+              "title": "Classical Dirac action with Grassmann variables"
+            },
+            {
+              "id": "GRD-03-T025",
+              "title": "First-order field equations"
+            }
+          ]
+        },
+        {
+          "id": "GRD-03-U006",
+          "title": "Gauge fields",
+          "topics": [
+            {
+              "id": "GRD-03-T026",
+              "title": "Electromagnetic gauge redundancy"
+            },
+            {
+              "id": "GRD-03-T027",
+              "title": "Gauge-covariant derivatives"
+            },
+            {
+              "id": "GRD-03-T028",
+              "title": "Abelian field strength"
+            },
+            {
+              "id": "GRD-03-T029",
+              "title": "Yang-Mills field strength"
+            },
+            {
+              "id": "GRD-03-T030",
+              "title": "Non-Abelian gauge transformations"
+            },
+            {
+              "id": "GRD-03-T031",
+              "title": "Gauge-field equations with sources"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "GRD-03-B004",
+      "title": "Field Solutions and Effective Descriptions",
+      "units": [
+        {
+          "id": "GRD-03-U007",
+          "title": "Field solutions",
+          "topics": [
+            {
+              "id": "GRD-03-T032",
+              "title": "Retarded and advanced Green functions"
+            },
+            {
+              "id": "GRD-03-T033",
+              "title": "Classical radiation from localized sources"
+            },
+            {
+              "id": "GRD-03-T034",
+              "title": "Solitons and topological sectors"
+            },
+            {
+              "id": "GRD-03-T035",
+              "title": "Kinks and domain walls"
+            },
+            {
+              "id": "GRD-03-T036",
+              "title": "Linear stability of field backgrounds"
+            }
+          ]
+        },
+        {
+          "id": "GRD-03-U008",
+          "title": "Effective classical theories",
+          "topics": [
+            {
+              "id": "GRD-03-T037",
+              "title": "Dimensional analysis and operator dimensions"
+            },
+            {
+              "id": "GRD-03-T038",
+              "title": "Low-energy derivative expansion"
+            },
+            {
+              "id": "GRD-03-T039",
+              "title": "Integrating out heavy classical fields"
+            },
+            {
+              "id": "GRD-03-T040",
+              "title": "Background-field expansion"
+            },
+            {
+              "id": "GRD-03-T041",
+              "title": "Gauge fixing and residual symmetries"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

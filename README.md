@@ -1,6 +1,6 @@
 # Physics Roadmap
 
-From fundamentals to research. An open-learning tracker for physics, starting with a development preview (v0.9.0).
+From fundamentals to research. An open-learning tracker for physics, starting with a development preview (v0.10.0).
 
 ## Run locally
 
@@ -26,9 +26,9 @@ The first installation generates `package-lock.json`; commit it after validating
 
 - Responsive desktop sidebar and mobile navigation; seven routes using HashRouter.
 - Light, dark and system appearance, saved locally.
-- Five expanded foundation courses and three introductory sample courses; search, expandable blocks, checkboxes, progress and basic prerequisites.
+- 56 draft courses across Levels 00–04; search, expandable blocks, checkboxes, progress and basic prerequisites.
 - LocalStorage preview for topic completion and appearance; real progress displayed on Overview and Statistics. No fabricated history.
-- Habit tracking, period statistics and derived achievements are functional; backup tools are available; the full curriculum remains planned.
+- Habit tracking, period statistics and derived achievements are functional; backup tools are available; specialization roadmaps are deferred until after initial community feedback.
 
 This is a development preview. Export JSON backups regularly, especially before changing browser, origin or versions. Clearing browser data removes local progress and recovery snapshots. Conflicting snapshots from another tab are detected on write (this is not transactional multi-tab synchronization). The source repository is public; this archive does not deploy a site.
 
@@ -78,3 +78,7 @@ Twelve new Level 02 draft syllabi cover differential equations, mathematical phy
 ## v0.9.0 — Advanced Undergraduate Physics
 
 Sixteen new Level 03 draft courses extend the curriculum to advanced mathematical methods, classical and quantum mechanics, electrodynamics, statistical mechanics, nuclear and particle physics, condensed matter, photonics, atomic and molecular physics, computation, inference, experiments and research methods. All earlier course files are unchanged. The four predefined paths are expanded; personal paths and learning data are unchanged. See [curriculum design notes](docs/CURRICULUM.md).
+
+## v0.10.0 — Graduate Physics
+
+Eleven original graduate course drafts complete the planned 56-course core. Level 05 remains a planned expansion with no trackable courses or topics until the community has had a chance to use the core roadmap. All previous courses and personal data are unchanged; undergraduate review deliberately excludes graduate courses. The next milestone is release review and a public GitHub Pages launch, not additional specialization content.

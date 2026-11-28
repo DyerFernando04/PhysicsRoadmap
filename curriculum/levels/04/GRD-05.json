@@ -1,0 +1,285 @@
+{
+  "id": "GRD-05",
+  "title": "Quantum Field Theory II",
+  "level": "04",
+  "area": "physics",
+  "version": 1,
+  "status": "draft",
+  "prerequisites": {
+    "required": [
+      "GRD-04",
+      "MAT-09"
+    ],
+    "recommended": [
+      "GRD-09",
+      "PHY-17",
+      "GRD-07"
+    ]
+  },
+  "blocks": [
+    {
+      "id": "GRD-05-B001",
+      "title": "Renormalization",
+      "units": [
+        {
+          "id": "GRD-05-U001",
+          "title": "Loop calculations",
+          "topics": [
+            {
+              "id": "GRD-05-T001",
+              "title": "Feynman parametrization"
+            },
+            {
+              "id": "GRD-05-T002",
+              "title": "Wick rotation and analytic continuation"
+            },
+            {
+              "id": "GRD-05-T003",
+              "title": "Dimensional regularization"
+            },
+            {
+              "id": "GRD-05-T004",
+              "title": "Scalar one-loop integrals"
+            },
+            {
+              "id": "GRD-05-T005",
+              "title": "Ultraviolet and infrared divergences"
+            },
+            {
+              "id": "GRD-05-T006",
+              "title": "Renormalization conditions"
+            }
+          ]
+        },
+        {
+          "id": "GRD-05-U002",
+          "title": "Renormalization group",
+          "topics": [
+            {
+              "id": "GRD-05-T007",
+              "title": "Bare and renormalized parameters"
+            },
+            {
+              "id": "GRD-05-T008",
+              "title": "Field-strength and coupling counterterms"
+            },
+            {
+              "id": "GRD-05-T009",
+              "title": "Minimal subtraction and on-shell schemes"
+            },
+            {
+              "id": "GRD-05-T010",
+              "title": "Beta functions and anomalous dimensions"
+            },
+            {
+              "id": "GRD-05-T011",
+              "title": "Callan-Symanzik equation"
+            },
+            {
+              "id": "GRD-05-T012",
+              "title": "Running couplings and fixed points"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "GRD-05-B002",
+      "title": "Gauge Theories",
+      "units": [
+        {
+          "id": "GRD-05-U003",
+          "title": "Non-Abelian quantization",
+          "topics": [
+            {
+              "id": "GRD-05-T013",
+              "title": "Yang-Mills interactions and group factors"
+            },
+            {
+              "id": "GRD-05-T014",
+              "title": "Gauge fixing in the functional integral"
+            },
+            {
+              "id": "GRD-05-T015",
+              "title": "Faddeev-Popov determinant and ghosts"
+            },
+            {
+              "id": "GRD-05-T016",
+              "title": "BRST symmetry overview"
+            },
+            {
+              "id": "GRD-05-T017",
+              "title": "Slavnov-Taylor identities"
+            },
+            {
+              "id": "GRD-05-T018",
+              "title": "One-loop asymptotic freedom"
+            }
+          ]
+        },
+        {
+          "id": "GRD-05-U004",
+          "title": "Symmetry breaking",
+          "topics": [
+            {
+              "id": "GRD-05-T019",
+              "title": "Effective potential"
+            },
+            {
+              "id": "GRD-05-T020",
+              "title": "Goldstone theorem in QFT"
+            },
+            {
+              "id": "GRD-05-T021",
+              "title": "Abelian Higgs mechanism"
+            },
+            {
+              "id": "GRD-05-T022",
+              "title": "Non-Abelian spontaneous breaking"
+            },
+            {
+              "id": "GRD-05-T023",
+              "title": "Gauge boson masses"
+            },
+            {
+              "id": "GRD-05-T024",
+              "title": "R-xi gauges and unphysical modes"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "GRD-05-B003",
+      "title": "Standard Model Field Theory",
+      "units": [
+        {
+          "id": "GRD-05-U005",
+          "title": "Electroweak theory",
+          "topics": [
+            {
+              "id": "GRD-05-T025",
+              "title": "SU(2) x U(1) gauge representations"
+            },
+            {
+              "id": "GRD-05-T026",
+              "title": "Hypercharge assignments"
+            },
+            {
+              "id": "GRD-05-T027",
+              "title": "Electroweak symmetry breaking"
+            },
+            {
+              "id": "GRD-05-T028",
+              "title": "Yukawa interactions and fermion masses"
+            },
+            {
+              "id": "GRD-05-T029",
+              "title": "Charged and neutral currents"
+            },
+            {
+              "id": "GRD-05-T030",
+              "title": "CKM mixing and flavor structure"
+            }
+          ]
+        },
+        {
+          "id": "GRD-05-U006",
+          "title": "Quantum chromodynamics",
+          "topics": [
+            {
+              "id": "GRD-05-T031",
+              "title": "SU(3) color and gluon interactions"
+            },
+            {
+              "id": "GRD-05-T032",
+              "title": "Quark and gluon renormalization"
+            },
+            {
+              "id": "GRD-05-T033",
+              "title": "Confinement and hadronization overview"
+            },
+            {
+              "id": "GRD-05-T034",
+              "title": "Parton-level scattering"
+            },
+            {
+              "id": "GRD-05-T035",
+              "title": "Chiral symmetry and approximate conservation"
+            },
+            {
+              "id": "GRD-05-T036",
+              "title": "Anomalies and anomaly cancellation"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "GRD-05-B004",
+      "title": "Effective and Nonperturbative Methods",
+      "units": [
+        {
+          "id": "GRD-05-U007",
+          "title": "Effective field theory",
+          "topics": [
+            {
+              "id": "GRD-05-T037",
+              "title": "Scale separation and power counting"
+            },
+            {
+              "id": "GRD-05-T038",
+              "title": "Matching and Wilson coefficients"
+            },
+            {
+              "id": "GRD-05-T039",
+              "title": "Operator bases and redundancies"
+            },
+            {
+              "id": "GRD-05-T040",
+              "title": "Running and mixing of operators"
+            },
+            {
+              "id": "GRD-05-T041",
+              "title": "Decoupling of heavy degrees of freedom"
+            },
+            {
+              "id": "GRD-05-T042",
+              "title": "EFT validity and truncation uncertainty"
+            }
+          ]
+        },
+        {
+          "id": "GRD-05-U008",
+          "title": "Beyond fixed-order perturbation",
+          "topics": [
+            {
+              "id": "GRD-05-T043",
+              "title": "Soft and collinear singularities"
+            },
+            {
+              "id": "GRD-05-T044",
+              "title": "Inclusive cancellation and KLN theorem"
+            },
+            {
+              "id": "GRD-05-T045",
+              "title": "Resummation motivation"
+            },
+            {
+              "id": "GRD-05-T046",
+              "title": "Euclidean field theory and lattice foundations"
+            },
+            {
+              "id": "GRD-05-T047",
+              "title": "Instantons and topological sectors"
+            },
+            {
+              "id": "GRD-05-T048",
+              "title": "Nonperturbative limitations of perturbation theory"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
