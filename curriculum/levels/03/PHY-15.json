@@ -1,0 +1,269 @@
+{
+  "id": "PHY-15",
+  "title": "Statistical Mechanics",
+  "level": "03",
+  "area": "physics",
+  "version": 1,
+  "status": "draft",
+  "prerequisites": {
+    "required": [
+      "PHY-10",
+      "PHY-13",
+      "STA-01"
+    ],
+    "recommended": [
+      "MAT-08",
+      "CMP-02"
+    ]
+  },
+  "blocks": [
+    {
+      "id": "PHY-15-B001",
+      "title": "Statistical Foundations",
+      "units": [
+        {
+          "id": "PHY-15-U001",
+          "title": "Microstates and equilibrium",
+          "topics": [
+            {
+              "id": "PHY-15-T001",
+              "title": "Phase-space measures"
+            },
+            {
+              "id": "PHY-15-T002",
+              "title": "Counting quantum microstates"
+            },
+            {
+              "id": "PHY-15-T003",
+              "title": "Ergodic hypothesis and typicality"
+            },
+            {
+              "id": "PHY-15-T004",
+              "title": "Boltzmann entropy"
+            },
+            {
+              "id": "PHY-15-T005",
+              "title": "Gibbs entropy"
+            },
+            {
+              "id": "PHY-15-T006",
+              "title": "Thermodynamic limit"
+            }
+          ]
+        },
+        {
+          "id": "PHY-15-U002",
+          "title": "Microcanonical ensemble",
+          "topics": [
+            {
+              "id": "PHY-15-T007",
+              "title": "Equal a priori probabilities"
+            },
+            {
+              "id": "PHY-15-T008",
+              "title": "Density of states"
+            },
+            {
+              "id": "PHY-15-T009",
+              "title": "Temperature from entropy"
+            },
+            {
+              "id": "PHY-15-T010",
+              "title": "Energy exchange and equilibrium"
+            },
+            {
+              "id": "PHY-15-T011",
+              "title": "Classical ideal gas entropy"
+            },
+            {
+              "id": "PHY-15-T012",
+              "title": "Gibbs paradox"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PHY-15-B002",
+      "title": "Equilibrium Ensembles",
+      "units": [
+        {
+          "id": "PHY-15-U003",
+          "title": "Canonical ensemble",
+          "topics": [
+            {
+              "id": "PHY-15-T013",
+              "title": "Boltzmann factors"
+            },
+            {
+              "id": "PHY-15-T014",
+              "title": "Partition function and free energy"
+            },
+            {
+              "id": "PHY-15-T015",
+              "title": "Energy fluctuations and heat capacity"
+            },
+            {
+              "id": "PHY-15-T016",
+              "title": "Equipartition theorem"
+            },
+            {
+              "id": "PHY-15-T017",
+              "title": "Classical harmonic oscillators"
+            },
+            {
+              "id": "PHY-15-T018",
+              "title": "Quantum two-level systems"
+            }
+          ]
+        },
+        {
+          "id": "PHY-15-U004",
+          "title": "Grand canonical ensemble",
+          "topics": [
+            {
+              "id": "PHY-15-T019",
+              "title": "Chemical potential and fugacity"
+            },
+            {
+              "id": "PHY-15-T020",
+              "title": "Grand partition function"
+            },
+            {
+              "id": "PHY-15-T021",
+              "title": "Particle-number fluctuations"
+            },
+            {
+              "id": "PHY-15-T022",
+              "title": "Thermodynamic identities"
+            },
+            {
+              "id": "PHY-15-T023",
+              "title": "Equivalence of ensembles and limitations"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PHY-15-B003",
+      "title": "Quantum Statistical Mechanics",
+      "units": [
+        {
+          "id": "PHY-15-U005",
+          "title": "Quantum gases",
+          "topics": [
+            {
+              "id": "PHY-15-T024",
+              "title": "Indistinguishability and occupation numbers"
+            },
+            {
+              "id": "PHY-15-T025",
+              "title": "Bose-Einstein distribution"
+            },
+            {
+              "id": "PHY-15-T026",
+              "title": "Fermi-Dirac distribution"
+            },
+            {
+              "id": "PHY-15-T027",
+              "title": "Classical dilute limit"
+            },
+            {
+              "id": "PHY-15-T028",
+              "title": "Density of states in momentum space"
+            }
+          ]
+        },
+        {
+          "id": "PHY-15-U006",
+          "title": "Physical applications",
+          "topics": [
+            {
+              "id": "PHY-15-T029",
+              "title": "Blackbody photon gas"
+            },
+            {
+              "id": "PHY-15-T030",
+              "title": "Debye and Einstein heat capacities"
+            },
+            {
+              "id": "PHY-15-T031",
+              "title": "Degenerate Fermi gas"
+            },
+            {
+              "id": "PHY-15-T032",
+              "title": "Sommerfeld expansion"
+            },
+            {
+              "id": "PHY-15-T033",
+              "title": "Ideal Bose gas and condensation"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PHY-15-B004",
+      "title": "Interactions and Phase Transitions",
+      "units": [
+        {
+          "id": "PHY-15-U007",
+          "title": "Interacting systems",
+          "topics": [
+            {
+              "id": "PHY-15-T034",
+              "title": "Virial expansion"
+            },
+            {
+              "id": "PHY-15-T035",
+              "title": "Pair correlation functions"
+            },
+            {
+              "id": "PHY-15-T036",
+              "title": "Mean-field approximation"
+            },
+            {
+              "id": "PHY-15-T037",
+              "title": "Ising model"
+            },
+            {
+              "id": "PHY-15-T038",
+              "title": "Transfer matrix in one dimension"
+            }
+          ]
+        },
+        {
+          "id": "PHY-15-U008",
+          "title": "Critical phenomena and transport",
+          "topics": [
+            {
+              "id": "PHY-15-T039",
+              "title": "Order parameters and symmetry breaking"
+            },
+            {
+              "id": "PHY-15-T040",
+              "title": "Landau free-energy theory"
+            },
+            {
+              "id": "PHY-15-T041",
+              "title": "Critical exponents and scaling"
+            },
+            {
+              "id": "PHY-15-T042",
+              "title": "Fluctuation-response relations"
+            },
+            {
+              "id": "PHY-15-T043",
+              "title": "Boltzmann equation overview"
+            },
+            {
+              "id": "PHY-15-T044",
+              "title": "Diffusion and relaxation toward equilibrium"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

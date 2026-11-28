@@ -1,0 +1,253 @@
+{
+  "id": "PHY-16",
+  "title": "Nuclear Physics",
+  "level": "03",
+  "area": "physics",
+  "version": 1,
+  "status": "draft",
+  "prerequisites": {
+    "required": [
+      "PHY-13",
+      "PHY-08"
+    ],
+    "recommended": [
+      "PHY-14",
+      "PHY-09",
+      "STA-01"
+    ]
+  },
+  "blocks": [
+    {
+      "id": "PHY-16-B001",
+      "title": "Nuclear Properties and Forces",
+      "units": [
+        {
+          "id": "PHY-16-U001",
+          "title": "Nuclear observables",
+          "topics": [
+            {
+              "id": "PHY-16-T001",
+              "title": "Nuclear masses and binding energies"
+            },
+            {
+              "id": "PHY-16-T002",
+              "title": "Nuclear radii and charge distributions"
+            },
+            {
+              "id": "PHY-16-T003",
+              "title": "Nuclear spin and parity"
+            },
+            {
+              "id": "PHY-16-T004",
+              "title": "Nuclear magnetic and electric moments"
+            },
+            {
+              "id": "PHY-16-T005",
+              "title": "Isotope systematics"
+            }
+          ]
+        },
+        {
+          "id": "PHY-16-U002",
+          "title": "Nucleon interactions",
+          "topics": [
+            {
+              "id": "PHY-16-T006",
+              "title": "Proton-neutron scattering"
+            },
+            {
+              "id": "PHY-16-T007",
+              "title": "Deuteron bound state"
+            },
+            {
+              "id": "PHY-16-T008",
+              "title": "Spin and isospin of nucleons"
+            },
+            {
+              "id": "PHY-16-T009",
+              "title": "Short-range nuclear interaction"
+            },
+            {
+              "id": "PHY-16-T010",
+              "title": "Saturation of nuclear matter"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PHY-16-B002",
+      "title": "Nuclear Structure",
+      "units": [
+        {
+          "id": "PHY-16-U003",
+          "title": "Collective models",
+          "topics": [
+            {
+              "id": "PHY-16-T011",
+              "title": "Liquid-drop model"
+            },
+            {
+              "id": "PHY-16-T012",
+              "title": "Semi-empirical mass formula"
+            },
+            {
+              "id": "PHY-16-T013",
+              "title": "Nuclear deformation"
+            },
+            {
+              "id": "PHY-16-T014",
+              "title": "Rotational bands"
+            },
+            {
+              "id": "PHY-16-T015",
+              "title": "Vibrational excitations"
+            }
+          ]
+        },
+        {
+          "id": "PHY-16-U004",
+          "title": "Microscopic models",
+          "topics": [
+            {
+              "id": "PHY-16-T016",
+              "title": "Independent-particle shell model"
+            },
+            {
+              "id": "PHY-16-T017",
+              "title": "Nuclear spin-orbit coupling"
+            },
+            {
+              "id": "PHY-16-T018",
+              "title": "Magic numbers"
+            },
+            {
+              "id": "PHY-16-T019",
+              "title": "Pairing correlations"
+            },
+            {
+              "id": "PHY-16-T020",
+              "title": "Shell-model configuration and selection rules"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PHY-16-B003",
+      "title": "Nuclear Decays and Reactions",
+      "units": [
+        {
+          "id": "PHY-16-U005",
+          "title": "Decay mechanisms",
+          "topics": [
+            {
+              "id": "PHY-16-T021",
+              "title": "Exponential decay and decay chains"
+            },
+            {
+              "id": "PHY-16-T022",
+              "title": "Alpha decay and tunneling"
+            },
+            {
+              "id": "PHY-16-T023",
+              "title": "Beta decay kinematics"
+            },
+            {
+              "id": "PHY-16-T024",
+              "title": "Gamma transitions and multipolarity"
+            },
+            {
+              "id": "PHY-16-T025",
+              "title": "Internal conversion"
+            },
+            {
+              "id": "PHY-16-T026",
+              "title": "Selection rules and branching fractions"
+            }
+          ]
+        },
+        {
+          "id": "PHY-16-U006",
+          "title": "Reaction theory",
+          "topics": [
+            {
+              "id": "PHY-16-T027",
+              "title": "Reaction Q values and thresholds"
+            },
+            {
+              "id": "PHY-16-T028",
+              "title": "Cross sections and reaction rates"
+            },
+            {
+              "id": "PHY-16-T029",
+              "title": "Direct and compound nuclear reactions"
+            },
+            {
+              "id": "PHY-16-T030",
+              "title": "Resonances and Breit-Wigner form"
+            },
+            {
+              "id": "PHY-16-T031",
+              "title": "Neutron scattering and absorption"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PHY-16-B004",
+      "title": "Nuclear Phenomena and Measurements",
+      "units": [
+        {
+          "id": "PHY-16-U007",
+          "title": "Macroscopic applications",
+          "topics": [
+            {
+              "id": "PHY-16-T032",
+              "title": "Fission energy and barrier concepts"
+            },
+            {
+              "id": "PHY-16-T033",
+              "title": "Fusion reactions and Coulomb barriers"
+            },
+            {
+              "id": "PHY-16-T034",
+              "title": "Stellar nucleosynthesis overview"
+            },
+            {
+              "id": "PHY-16-T035",
+              "title": "Nuclear astrophysical reaction rates"
+            }
+          ]
+        },
+        {
+          "id": "PHY-16-U008",
+          "title": "Detection and interpretation",
+          "topics": [
+            {
+              "id": "PHY-16-T036",
+              "title": "Interactions of ionizing radiation with matter"
+            },
+            {
+              "id": "PHY-16-T037",
+              "title": "Nuclear spectroscopy"
+            },
+            {
+              "id": "PHY-16-T038",
+              "title": "Energy resolution and efficiency"
+            },
+            {
+              "id": "PHY-16-T039",
+              "title": "Radiation dose concepts and laboratory safety"
+            },
+            {
+              "id": "PHY-16-T040",
+              "title": "Uncertainty in measured half-lives and cross sections"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

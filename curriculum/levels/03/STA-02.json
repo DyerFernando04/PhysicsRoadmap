@@ -1,0 +1,298 @@
+{
+  "id": "STA-02",
+  "title": "Statistical Inference and Data Analysis",
+  "level": "03",
+  "area": "statistics",
+  "version": 1,
+  "status": "draft",
+  "prerequisites": {
+    "required": [
+      "STA-01",
+      "MAT-03",
+      "CMP-01"
+    ],
+    "recommended": [
+      "CMP-02",
+      "MAT-07",
+      "EXP-03"
+    ]
+  },
+  "blocks": [
+    {
+      "id": "STA-02-B001",
+      "title": "Statistical Modeling",
+      "units": [
+        {
+          "id": "STA-02-U001",
+          "title": "From physics to observations",
+          "topics": [
+            {
+              "id": "STA-02-T001",
+              "title": "Generative models and observables"
+            },
+            {
+              "id": "STA-02-T002",
+              "title": "Sampling distributions versus likelihood"
+            },
+            {
+              "id": "STA-02-T003",
+              "title": "Binned and unbinned models"
+            },
+            {
+              "id": "STA-02-T004",
+              "title": "Poisson event counts and extended likelihood"
+            },
+            {
+              "id": "STA-02-T005",
+              "title": "Detector response and efficiency"
+            },
+            {
+              "id": "STA-02-T006",
+              "title": "Background and mixture models"
+            }
+          ]
+        },
+        {
+          "id": "STA-02-U002",
+          "title": "Model specification",
+          "topics": [
+            {
+              "id": "STA-02-T007",
+              "title": "Parameter identifiability"
+            },
+            {
+              "id": "STA-02-T008",
+              "title": "Nuisance parameters"
+            },
+            {
+              "id": "STA-02-T009",
+              "title": "Auxiliary measurements and constraint terms"
+            },
+            {
+              "id": "STA-02-T010",
+              "title": "Correlated systematic uncertainties"
+            },
+            {
+              "id": "STA-02-T011",
+              "title": "Forward folding"
+            },
+            {
+              "id": "STA-02-T012",
+              "title": "Model misspecification"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "STA-02-B002",
+      "title": "Estimation and Frequentist Inference",
+      "units": [
+        {
+          "id": "STA-02-U003",
+          "title": "Likelihood methods",
+          "topics": [
+            {
+              "id": "STA-02-T013",
+              "title": "Maximum likelihood estimation"
+            },
+            {
+              "id": "STA-02-T014",
+              "title": "Score and Fisher information"
+            },
+            {
+              "id": "STA-02-T015",
+              "title": "Asymptotic covariance"
+            },
+            {
+              "id": "STA-02-T016",
+              "title": "Likelihood-ratio statistics"
+            },
+            {
+              "id": "STA-02-T017",
+              "title": "Profile likelihood"
+            },
+            {
+              "id": "STA-02-T018",
+              "title": "Wilks theorem and regularity conditions"
+            },
+            {
+              "id": "STA-02-T019",
+              "title": "Boundary effects and non-identifiability"
+            }
+          ]
+        },
+        {
+          "id": "STA-02-U004",
+          "title": "Intervals and tests",
+          "topics": [
+            {
+              "id": "STA-02-T020",
+              "title": "Neyman confidence construction"
+            },
+            {
+              "id": "STA-02-T021",
+              "title": "Coverage and repeated sampling"
+            },
+            {
+              "id": "STA-02-T022",
+              "title": "Feldman-Cousins ordering"
+            },
+            {
+              "id": "STA-02-T023",
+              "title": "One-sided upper limits"
+            },
+            {
+              "id": "STA-02-T024",
+              "title": "Type I and Type II errors"
+            },
+            {
+              "id": "STA-02-T025",
+              "title": "Power and p-values"
+            },
+            {
+              "id": "STA-02-T026",
+              "title": "Look-elsewhere effect"
+            },
+            {
+              "id": "STA-02-T027",
+              "title": "Asimov data and expected sensitivity"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "STA-02-B003",
+      "title": "Bayesian Inference",
+      "units": [
+        {
+          "id": "STA-02-U005",
+          "title": "Posterior construction",
+          "topics": [
+            {
+              "id": "STA-02-T028",
+              "title": "Priors and parameter transformations"
+            },
+            {
+              "id": "STA-02-T029",
+              "title": "Posterior normalization"
+            },
+            {
+              "id": "STA-02-T030",
+              "title": "Marginalization over nuisance parameters"
+            },
+            {
+              "id": "STA-02-T031",
+              "title": "Credible regions"
+            },
+            {
+              "id": "STA-02-T032",
+              "title": "Posterior predictive distributions"
+            },
+            {
+              "id": "STA-02-T033",
+              "title": "Sensitivity to prior choices"
+            }
+          ]
+        },
+        {
+          "id": "STA-02-U006",
+          "title": "Computational inference",
+          "topics": [
+            {
+              "id": "STA-02-T034",
+              "title": "Markov-chain Monte Carlo diagnostics"
+            },
+            {
+              "id": "STA-02-T035",
+              "title": "Effective sample size and convergence"
+            },
+            {
+              "id": "STA-02-T036",
+              "title": "Nested sampling concepts"
+            },
+            {
+              "id": "STA-02-T037",
+              "title": "Bayesian evidence and Bayes factors"
+            },
+            {
+              "id": "STA-02-T038",
+              "title": "Posterior predictive checks"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "STA-02-B004",
+      "title": "Data Analysis and Validation",
+      "units": [
+        {
+          "id": "STA-02-U007",
+          "title": "Regression and model comparison",
+          "topics": [
+            {
+              "id": "STA-02-T039",
+              "title": "Weighted least squares"
+            },
+            {
+              "id": "STA-02-T040",
+              "title": "Correlated Gaussian likelihoods"
+            },
+            {
+              "id": "STA-02-T041",
+              "title": "Nonlinear fitting"
+            },
+            {
+              "id": "STA-02-T042",
+              "title": "Residual and pull diagnostics"
+            },
+            {
+              "id": "STA-02-T043",
+              "title": "Goodness-of-fit statistics"
+            },
+            {
+              "id": "STA-02-T044",
+              "title": "Information criteria and cross-validation"
+            }
+          ]
+        },
+        {
+          "id": "STA-02-U008",
+          "title": "Simulation-based validation",
+          "topics": [
+            {
+              "id": "STA-02-T045",
+              "title": "Pseudoexperiments and toy Monte Carlo"
+            },
+            {
+              "id": "STA-02-T046",
+              "title": "Parametric bootstrap"
+            },
+            {
+              "id": "STA-02-T047",
+              "title": "Coverage calibration"
+            },
+            {
+              "id": "STA-02-T048",
+              "title": "Unfolding and regularization overview"
+            },
+            {
+              "id": "STA-02-T049",
+              "title": "Bias-variance tradeoff"
+            },
+            {
+              "id": "STA-02-T050",
+              "title": "Blind analysis and validation regions"
+            },
+            {
+              "id": "STA-02-T051",
+              "title": "Reproducible reporting of statistical results"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

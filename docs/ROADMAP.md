@@ -44,5 +44,6 @@
 - [x] Level 00 foundation drafts (v0.6.0)
 - [x] Level 01 draft curricula (v0.7.0)
 - [x] Level 02 draft curricula (v0.8.0)
-- [ ] Academic review of Levels 00–02
-- [ ] Levels 03–05 and release review
+- [x] Level 03 draft curricula (v0.9.0)
+- [ ] Academic review of Levels 00–03
+- [ ] Levels 04–05 and release review

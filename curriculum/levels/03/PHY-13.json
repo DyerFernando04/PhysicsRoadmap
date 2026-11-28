@@ -1,0 +1,278 @@
+{
+  "id": "PHY-13",
+  "title": "Quantum Mechanics I",
+  "level": "03",
+  "area": "physics",
+  "version": 1,
+  "status": "draft",
+  "prerequisites": {
+    "required": [
+      "PHY-09",
+      "MAT-03",
+      "MAT-05"
+    ],
+    "recommended": [
+      "MAT-06",
+      "MAT-09",
+      "PHY-08"
+    ]
+  },
+  "blocks": [
+    {
+      "id": "PHY-13-B001",
+      "title": "States and Observables",
+      "units": [
+        {
+          "id": "PHY-13-U001",
+          "title": "Hilbert-space formalism",
+          "topics": [
+            {
+              "id": "PHY-13-T001",
+              "title": "State vectors and rays"
+            },
+            {
+              "id": "PHY-13-T002",
+              "title": "Dirac notation and inner products"
+            },
+            {
+              "id": "PHY-13-T003",
+              "title": "Orthonormal and continuous bases"
+            },
+            {
+              "id": "PHY-13-T004",
+              "title": "Completeness relations"
+            },
+            {
+              "id": "PHY-13-T005",
+              "title": "Linear operators and adjoints"
+            },
+            {
+              "id": "PHY-13-T006",
+              "title": "Domains of unbounded operators"
+            }
+          ]
+        },
+        {
+          "id": "PHY-13-U002",
+          "title": "Measurement and probabilities",
+          "topics": [
+            {
+              "id": "PHY-13-T007",
+              "title": "Self-adjoint observables"
+            },
+            {
+              "id": "PHY-13-T008",
+              "title": "Spectral decomposition"
+            },
+            {
+              "id": "PHY-13-T009",
+              "title": "Born rule"
+            },
+            {
+              "id": "PHY-13-T010",
+              "title": "Expectation values and variances"
+            },
+            {
+              "id": "PHY-13-T011",
+              "title": "Projective measurement"
+            },
+            {
+              "id": "PHY-13-T012",
+              "title": "Commutators and uncertainty relations"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PHY-13-B002",
+      "title": "Dynamics and One-Dimensional Systems",
+      "units": [
+        {
+          "id": "PHY-13-U003",
+          "title": "Quantum time evolution",
+          "topics": [
+            {
+              "id": "PHY-13-T013",
+              "title": "Schrödinger equation and unitary evolution"
+            },
+            {
+              "id": "PHY-13-T014",
+              "title": "Time-independent Hamiltonians"
+            },
+            {
+              "id": "PHY-13-T015",
+              "title": "Stationary states and superpositions"
+            },
+            {
+              "id": "PHY-13-T016",
+              "title": "Ehrenfest theorem"
+            },
+            {
+              "id": "PHY-13-T017",
+              "title": "Schrödinger and Heisenberg pictures"
+            }
+          ]
+        },
+        {
+          "id": "PHY-13-U004",
+          "title": "Potentials and spectra",
+          "topics": [
+            {
+              "id": "PHY-13-T018",
+              "title": "Boundary conditions and probability current"
+            },
+            {
+              "id": "PHY-13-T019",
+              "title": "Finite square wells"
+            },
+            {
+              "id": "PHY-13-T020",
+              "title": "Barrier penetration and tunneling"
+            },
+            {
+              "id": "PHY-13-T021",
+              "title": "Delta-function potentials"
+            },
+            {
+              "id": "PHY-13-T022",
+              "title": "Parity and bound-state classification"
+            },
+            {
+              "id": "PHY-13-T023",
+              "title": "Harmonic oscillator ladder operators"
+            },
+            {
+              "id": "PHY-13-T024",
+              "title": "Coherent states of the oscillator"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PHY-13-B003",
+      "title": "Three-Dimensional Quantum Mechanics",
+      "units": [
+        {
+          "id": "PHY-13-U005",
+          "title": "Angular momentum",
+          "topics": [
+            {
+              "id": "PHY-13-T025",
+              "title": "Orbital angular momentum commutators"
+            },
+            {
+              "id": "PHY-13-T026",
+              "title": "Angular momentum eigenstates"
+            },
+            {
+              "id": "PHY-13-T027",
+              "title": "Ladder operators and multiplets"
+            },
+            {
+              "id": "PHY-13-T028",
+              "title": "Spherical harmonics as quantum states"
+            },
+            {
+              "id": "PHY-13-T029",
+              "title": "Spin one-half and Pauli matrices"
+            },
+            {
+              "id": "PHY-13-T030",
+              "title": "Spin measurements"
+            }
+          ]
+        },
+        {
+          "id": "PHY-13-U006",
+          "title": "Central potentials",
+          "topics": [
+            {
+              "id": "PHY-13-T031",
+              "title": "Separation of radial and angular motion"
+            },
+            {
+              "id": "PHY-13-T032",
+              "title": "Effective radial potential"
+            },
+            {
+              "id": "PHY-13-T033",
+              "title": "Hydrogenic bound-state spectrum"
+            },
+            {
+              "id": "PHY-13-T034",
+              "title": "Radial wave functions"
+            },
+            {
+              "id": "PHY-13-T035",
+              "title": "Degeneracy and quantum numbers"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PHY-13-B004",
+      "title": "Composite Systems and Symmetries",
+      "units": [
+        {
+          "id": "PHY-13-U007",
+          "title": "Composite state spaces",
+          "topics": [
+            {
+              "id": "PHY-13-T036",
+              "title": "Tensor products of quantum states"
+            },
+            {
+              "id": "PHY-13-T037",
+              "title": "Product and entangled states"
+            },
+            {
+              "id": "PHY-13-T038",
+              "title": "Addition of angular momenta"
+            },
+            {
+              "id": "PHY-13-T039",
+              "title": "Clebsch-Gordan coefficients"
+            },
+            {
+              "id": "PHY-13-T040",
+              "title": "Singlet and triplet spin states"
+            }
+          ]
+        },
+        {
+          "id": "PHY-13-U008",
+          "title": "Symmetry and mixed states",
+          "topics": [
+            {
+              "id": "PHY-13-T041",
+              "title": "Unitary symmetry transformations"
+            },
+            {
+              "id": "PHY-13-T042",
+              "title": "Parity and rotations"
+            },
+            {
+              "id": "PHY-13-T043",
+              "title": "Translation generators"
+            },
+            {
+              "id": "PHY-13-T044",
+              "title": "Pure and mixed density operators"
+            },
+            {
+              "id": "PHY-13-T045",
+              "title": "Partial trace and reduced density matrices"
+            },
+            {
+              "id": "PHY-13-T046",
+              "title": "Expectation values for mixed states"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

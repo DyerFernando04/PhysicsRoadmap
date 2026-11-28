@@ -1,0 +1,261 @@
+{
+  "id": "PHY-12",
+  "title": "Electrodynamics II",
+  "level": "03",
+  "area": "physics",
+  "version": 1,
+  "status": "draft",
+  "prerequisites": {
+    "required": [
+      "PHY-07",
+      "PHY-08",
+      "MAT-06"
+    ],
+    "recommended": [
+      "MAT-08",
+      "MAT-09"
+    ]
+  },
+  "blocks": [
+    {
+      "id": "PHY-12-B001",
+      "title": "Maxwell Theory and Waves",
+      "units": [
+        {
+          "id": "PHY-12-U001",
+          "title": "Conservation and covariance",
+          "topics": [
+            {
+              "id": "PHY-12-T001",
+              "title": "Local charge conservation"
+            },
+            {
+              "id": "PHY-12-T002",
+              "title": "Poynting theorem"
+            },
+            {
+              "id": "PHY-12-T003",
+              "title": "Electromagnetic momentum density"
+            },
+            {
+              "id": "PHY-12-T004",
+              "title": "Maxwell stress tensor"
+            },
+            {
+              "id": "PHY-12-T005",
+              "title": "Four-potential and field tensor"
+            },
+            {
+              "id": "PHY-12-T006",
+              "title": "Covariant Maxwell equations"
+            }
+          ]
+        },
+        {
+          "id": "PHY-12-U002",
+          "title": "Wave propagation",
+          "topics": [
+            {
+              "id": "PHY-12-T007",
+              "title": "Plane-wave solutions in vacuum"
+            },
+            {
+              "id": "PHY-12-T008",
+              "title": "Polarization states"
+            },
+            {
+              "id": "PHY-12-T009",
+              "title": "Waves in dielectric and conducting media"
+            },
+            {
+              "id": "PHY-12-T010",
+              "title": "Dispersion and group velocity"
+            },
+            {
+              "id": "PHY-12-T011",
+              "title": "Reflection and transmission at interfaces"
+            },
+            {
+              "id": "PHY-12-T012",
+              "title": "Skin depth"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PHY-12-B002",
+      "title": "Potentials and Radiation",
+      "units": [
+        {
+          "id": "PHY-12-U003",
+          "title": "Time-dependent potentials",
+          "topics": [
+            {
+              "id": "PHY-12-T013",
+              "title": "Gauge transformations"
+            },
+            {
+              "id": "PHY-12-T014",
+              "title": "Lorenz and Coulomb gauges"
+            },
+            {
+              "id": "PHY-12-T015",
+              "title": "Inhomogeneous wave equations"
+            },
+            {
+              "id": "PHY-12-T016",
+              "title": "Retarded potentials"
+            },
+            {
+              "id": "PHY-12-T017",
+              "title": "Radiation-zone approximation"
+            }
+          ]
+        },
+        {
+          "id": "PHY-12-U004",
+          "title": "Radiating sources",
+          "topics": [
+            {
+              "id": "PHY-12-T018",
+              "title": "Electric dipole radiation"
+            },
+            {
+              "id": "PHY-12-T019",
+              "title": "Magnetic dipole radiation"
+            },
+            {
+              "id": "PHY-12-T020",
+              "title": "Electric quadrupole radiation"
+            },
+            {
+              "id": "PHY-12-T021",
+              "title": "Angular radiation patterns"
+            },
+            {
+              "id": "PHY-12-T022",
+              "title": "Radiated energy and momentum"
+            },
+            {
+              "id": "PHY-12-T023",
+              "title": "Antenna fundamentals"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PHY-12-B003",
+      "title": "Relativistic Electrodynamics",
+      "units": [
+        {
+          "id": "PHY-12-U005",
+          "title": "Fields and particle motion",
+          "topics": [
+            {
+              "id": "PHY-12-T024",
+              "title": "Lorentz transformations of fields"
+            },
+            {
+              "id": "PHY-12-T025",
+              "title": "Electromagnetic invariants"
+            },
+            {
+              "id": "PHY-12-T026",
+              "title": "Covariant Lorentz force"
+            },
+            {
+              "id": "PHY-12-T027",
+              "title": "Motion in uniform electromagnetic fields"
+            },
+            {
+              "id": "PHY-12-T028",
+              "title": "Liénard-Wiechert potentials"
+            }
+          ]
+        },
+        {
+          "id": "PHY-12-U006",
+          "title": "Radiation from moving charges",
+          "topics": [
+            {
+              "id": "PHY-12-T029",
+              "title": "Larmor and Liénard power formulas"
+            },
+            {
+              "id": "PHY-12-T030",
+              "title": "Synchrotron radiation principles"
+            },
+            {
+              "id": "PHY-12-T031",
+              "title": "Cherenkov radiation conditions"
+            },
+            {
+              "id": "PHY-12-T032",
+              "title": "Radiation reaction and its domain of validity"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PHY-12-B004",
+      "title": "Bounded and Material Electromagnetism",
+      "units": [
+        {
+          "id": "PHY-12-U007",
+          "title": "Guided fields",
+          "topics": [
+            {
+              "id": "PHY-12-T033",
+              "title": "Waveguide boundary conditions"
+            },
+            {
+              "id": "PHY-12-T034",
+              "title": "TE and TM modes"
+            },
+            {
+              "id": "PHY-12-T035",
+              "title": "Cutoff frequencies and dispersion"
+            },
+            {
+              "id": "PHY-12-T036",
+              "title": "Cavity resonances"
+            },
+            {
+              "id": "PHY-12-T037",
+              "title": "Energy transport in guided modes"
+            }
+          ]
+        },
+        {
+          "id": "PHY-12-U008",
+          "title": "Response of matter",
+          "topics": [
+            {
+              "id": "PHY-12-T038",
+              "title": "Frequency-dependent susceptibility"
+            },
+            {
+              "id": "PHY-12-T039",
+              "title": "Complex permittivity"
+            },
+            {
+              "id": "PHY-12-T040",
+              "title": "Causality and Kramers-Kronig relations"
+            },
+            {
+              "id": "PHY-12-T041",
+              "title": "Dielectric loss and absorption"
+            },
+            {
+              "id": "PHY-12-T042",
+              "title": "Electromagnetic scattering by small objects"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,259 @@
+{
+  "id": "RES-01",
+  "title": "Research Methods in Physics",
+  "level": "03",
+  "area": "research",
+  "version": 1,
+  "status": "draft",
+  "prerequisites": {
+    "required": [
+      "FND-05",
+      "EXP-01",
+      "CMP-01"
+    ],
+    "recommended": [
+      "EXP-03",
+      "STA-01",
+      "CMP-02",
+      "STA-02"
+    ]
+  },
+  "blocks": [
+    {
+      "id": "RES-01-B001",
+      "title": "Scientific Literature and Questions",
+      "units": [
+        {
+          "id": "RES-01-U001",
+          "title": "Literature discovery",
+          "topics": [
+            {
+              "id": "RES-01-T001",
+              "title": "Searching bibliographic databases"
+            },
+            {
+              "id": "RES-01-T002",
+              "title": "Reading abstracts and identifying claims"
+            },
+            {
+              "id": "RES-01-T003",
+              "title": "Tracing primary references"
+            },
+            {
+              "id": "RES-01-T004",
+              "title": "Distinguishing preprints and peer-reviewed articles"
+            },
+            {
+              "id": "RES-01-T005",
+              "title": "Organizing references and citations"
+            }
+          ]
+        },
+        {
+          "id": "RES-01-U002",
+          "title": "Research formulation",
+          "topics": [
+            {
+              "id": "RES-01-T006",
+              "title": "Identifying open questions"
+            },
+            {
+              "id": "RES-01-T007",
+              "title": "Defining a tractable research problem"
+            },
+            {
+              "id": "RES-01-T008",
+              "title": "Formulating hypotheses or theoretical objectives"
+            },
+            {
+              "id": "RES-01-T009",
+              "title": "Choosing observables and success criteria"
+            },
+            {
+              "id": "RES-01-T010",
+              "title": "Assessing assumptions and feasibility"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "RES-01-B002",
+      "title": "Research Design and Validation",
+      "units": [
+        {
+          "id": "RES-01-U003",
+          "title": "Theoretical and computational work",
+          "topics": [
+            {
+              "id": "RES-01-T011",
+              "title": "Deriving model predictions from assumptions"
+            },
+            {
+              "id": "RES-01-T012",
+              "title": "Dimensional and limiting-case checks"
+            },
+            {
+              "id": "RES-01-T013",
+              "title": "Benchmarking against known results"
+            },
+            {
+              "id": "RES-01-T014",
+              "title": "Numerical convergence and error budgets"
+            },
+            {
+              "id": "RES-01-T015",
+              "title": "Documenting model limitations"
+            }
+          ]
+        },
+        {
+          "id": "RES-01-U004",
+          "title": "Empirical research",
+          "topics": [
+            {
+              "id": "RES-01-T016",
+              "title": "Operational definitions of observables"
+            },
+            {
+              "id": "RES-01-T017",
+              "title": "Experimental and observational selection effects"
+            },
+            {
+              "id": "RES-01-T018",
+              "title": "Controls and confounding variables"
+            },
+            {
+              "id": "RES-01-T019",
+              "title": "Statistical power and sensitivity concepts"
+            },
+            {
+              "id": "RES-01-T020",
+              "title": "Separating exploratory and confirmatory analysis"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "RES-01-B003",
+      "title": "Reproducibility and Integrity",
+      "units": [
+        {
+          "id": "RES-01-U005",
+          "title": "Open scientific workflows",
+          "topics": [
+            {
+              "id": "RES-01-T021",
+              "title": "Version control and commit history"
+            },
+            {
+              "id": "RES-01-T022",
+              "title": "Environment and dependency records"
+            },
+            {
+              "id": "RES-01-T023",
+              "title": "Data provenance and metadata"
+            },
+            {
+              "id": "RES-01-T024",
+              "title": "Reproducible analysis pipelines"
+            },
+            {
+              "id": "RES-01-T025",
+              "title": "Archiving and persistent identifiers"
+            },
+            {
+              "id": "RES-01-T026",
+              "title": "Open licenses and data access constraints"
+            }
+          ]
+        },
+        {
+          "id": "RES-01-U006",
+          "title": "Research ethics",
+          "topics": [
+            {
+              "id": "RES-01-T027",
+              "title": "Authorship and contribution statements"
+            },
+            {
+              "id": "RES-01-T028",
+              "title": "Citation and plagiarism avoidance"
+            },
+            {
+              "id": "RES-01-T029",
+              "title": "Responsible treatment of uncertainties"
+            },
+            {
+              "id": "RES-01-T030",
+              "title": "Conflicts of interest and disclosure"
+            },
+            {
+              "id": "RES-01-T031",
+              "title": "Peer review and corrections"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "RES-01-B004",
+      "title": "Scientific Communication and Project Management",
+      "units": [
+        {
+          "id": "RES-01-U007",
+          "title": "Writing and presenting",
+          "topics": [
+            {
+              "id": "RES-01-T032",
+              "title": "Scientific paper organization"
+            },
+            {
+              "id": "RES-01-T033",
+              "title": "Equation and figure readability"
+            },
+            {
+              "id": "RES-01-T034",
+              "title": "Abstract and title construction"
+            },
+            {
+              "id": "RES-01-T035",
+              "title": "Poster design and oral presentation"
+            },
+            {
+              "id": "RES-01-T036",
+              "title": "Responding to referee comments"
+            }
+          ]
+        },
+        {
+          "id": "RES-01-U008",
+          "title": "Independent project practice",
+          "topics": [
+            {
+              "id": "RES-01-T037",
+              "title": "Milestones and research notes"
+            },
+            {
+              "id": "RES-01-T038",
+              "title": "Managing computational resources"
+            },
+            {
+              "id": "RES-01-T039",
+              "title": "Communicating with collaborators"
+            },
+            {
+              "id": "RES-01-T040",
+              "title": "Assessing negative or inconclusive results"
+            },
+            {
+              "id": "RES-01-T041",
+              "title": "Presenting reproducible final deliverables"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

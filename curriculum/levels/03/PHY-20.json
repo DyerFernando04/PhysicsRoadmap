@@ -1,0 +1,261 @@
+{
+  "id": "PHY-20",
+  "title": "Atomic and Molecular Physics",
+  "level": "03",
+  "area": "physics",
+  "version": 1,
+  "status": "draft",
+  "prerequisites": {
+    "required": [
+      "PHY-13",
+      "PHY-14"
+    ],
+    "recommended": [
+      "MAT-09",
+      "PHY-19",
+      "PHY-15"
+    ]
+  },
+  "blocks": [
+    {
+      "id": "PHY-20-B001",
+      "title": "Atomic Structure",
+      "units": [
+        {
+          "id": "PHY-20-U001",
+          "title": "One-electron atoms",
+          "topics": [
+            {
+              "id": "PHY-20-T001",
+              "title": "Hydrogenic orbitals and radial distributions"
+            },
+            {
+              "id": "PHY-20-T002",
+              "title": "Fine structure"
+            },
+            {
+              "id": "PHY-20-T003",
+              "title": "Hyperfine structure"
+            },
+            {
+              "id": "PHY-20-T004",
+              "title": "Isotope shifts"
+            },
+            {
+              "id": "PHY-20-T005",
+              "title": "Lamb shift overview"
+            }
+          ]
+        },
+        {
+          "id": "PHY-20-U002",
+          "title": "Many-electron atoms",
+          "topics": [
+            {
+              "id": "PHY-20-T006",
+              "title": "Central-field approximation"
+            },
+            {
+              "id": "PHY-20-T007",
+              "title": "Exchange and screening"
+            },
+            {
+              "id": "PHY-20-T008",
+              "title": "Hartree-Fock approximation"
+            },
+            {
+              "id": "PHY-20-T009",
+              "title": "Term symbols and Hund rules"
+            },
+            {
+              "id": "PHY-20-T010",
+              "title": "LS and jj coupling"
+            },
+            {
+              "id": "PHY-20-T011",
+              "title": "Configuration interaction overview"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PHY-20-B002",
+      "title": "Atomic Spectroscopy and Fields",
+      "units": [
+        {
+          "id": "PHY-20-U003",
+          "title": "Radiative transitions",
+          "topics": [
+            {
+              "id": "PHY-20-T012",
+              "title": "Electric dipole matrix elements"
+            },
+            {
+              "id": "PHY-20-T013",
+              "title": "Angular momentum selection rules"
+            },
+            {
+              "id": "PHY-20-T014",
+              "title": "Einstein coefficients"
+            },
+            {
+              "id": "PHY-20-T015",
+              "title": "Oscillator strengths"
+            },
+            {
+              "id": "PHY-20-T016",
+              "title": "Natural and Doppler line broadening"
+            }
+          ]
+        },
+        {
+          "id": "PHY-20-U004",
+          "title": "Atoms in external fields",
+          "topics": [
+            {
+              "id": "PHY-20-T017",
+              "title": "Weak-field Zeeman splitting"
+            },
+            {
+              "id": "PHY-20-T018",
+              "title": "Paschen-Back regime"
+            },
+            {
+              "id": "PHY-20-T019",
+              "title": "Linear and quadratic Stark effects"
+            },
+            {
+              "id": "PHY-20-T020",
+              "title": "Magnetic resonance"
+            },
+            {
+              "id": "PHY-20-T021",
+              "title": "Optical pumping"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PHY-20-B003",
+      "title": "Molecular Structure and Spectra",
+      "units": [
+        {
+          "id": "PHY-20-U005",
+          "title": "Molecular quantum mechanics",
+          "topics": [
+            {
+              "id": "PHY-20-T022",
+              "title": "Born-Oppenheimer approximation"
+            },
+            {
+              "id": "PHY-20-T023",
+              "title": "Potential energy curves"
+            },
+            {
+              "id": "PHY-20-T024",
+              "title": "Molecular orbitals"
+            },
+            {
+              "id": "PHY-20-T025",
+              "title": "Bonding and antibonding states"
+            },
+            {
+              "id": "PHY-20-T026",
+              "title": "Electronic states and symmetry"
+            }
+          ]
+        },
+        {
+          "id": "PHY-20-U006",
+          "title": "Molecular dynamics",
+          "topics": [
+            {
+              "id": "PHY-20-T027",
+              "title": "Rigid rotor"
+            },
+            {
+              "id": "PHY-20-T028",
+              "title": "Harmonic and anharmonic molecular vibrations"
+            },
+            {
+              "id": "PHY-20-T029",
+              "title": "Rotational-vibrational spectra"
+            },
+            {
+              "id": "PHY-20-T030",
+              "title": "Infrared selection rules"
+            },
+            {
+              "id": "PHY-20-T031",
+              "title": "Raman scattering"
+            },
+            {
+              "id": "PHY-20-T032",
+              "title": "Franck-Condon factors"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PHY-20-B004",
+      "title": "Controlled Atomic and Molecular Systems",
+      "units": [
+        {
+          "id": "PHY-20-U007",
+          "title": "Light-driven dynamics",
+          "topics": [
+            {
+              "id": "PHY-20-T033",
+              "title": "Two-level atom and Rabi frequency"
+            },
+            {
+              "id": "PHY-20-T034",
+              "title": "Optical Bloch equations overview"
+            },
+            {
+              "id": "PHY-20-T035",
+              "title": "Spontaneous emission and lifetime"
+            },
+            {
+              "id": "PHY-20-T036",
+              "title": "Laser cooling principles"
+            },
+            {
+              "id": "PHY-20-T037",
+              "title": "Doppler cooling limit"
+            }
+          ]
+        },
+        {
+          "id": "PHY-20-U008",
+          "title": "Spectroscopic measurements",
+          "topics": [
+            {
+              "id": "PHY-20-T038",
+              "title": "Absorption and emission spectroscopy"
+            },
+            {
+              "id": "PHY-20-T039",
+              "title": "Doppler-free spectroscopy principles"
+            },
+            {
+              "id": "PHY-20-T040",
+              "title": "Precision frequency standards"
+            },
+            {
+              "id": "PHY-20-T041",
+              "title": "Collision broadening"
+            },
+            {
+              "id": "PHY-20-T042",
+              "title": "Interpretation of atomic and molecular spectra"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

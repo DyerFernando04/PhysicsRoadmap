@@ -1,0 +1,267 @@
+{
+  "id": "EXP-04",
+  "title": "Experimental Physics II",
+  "level": "03",
+  "area": "experimental",
+  "version": 1,
+  "status": "draft",
+  "prerequisites": {
+    "required": [
+      "EXP-03",
+      "EXP-02",
+      "STA-01"
+    ],
+    "recommended": [
+      "PHY-13",
+      "PHY-12",
+      "STA-02",
+      "CMP-02"
+    ]
+  },
+  "blocks": [
+    {
+      "id": "EXP-04-B001",
+      "title": "Advanced Measurement Systems",
+      "units": [
+        {
+          "id": "EXP-04-U001",
+          "title": "Detection and calibration",
+          "topics": [
+            {
+              "id": "EXP-04-T001",
+              "title": "Signal formation and detector response"
+            },
+            {
+              "id": "EXP-04-T002",
+              "title": "Absolute and relative calibration"
+            },
+            {
+              "id": "EXP-04-T003",
+              "title": "Resolution functions"
+            },
+            {
+              "id": "EXP-04-T004",
+              "title": "Dead time and pile-up"
+            },
+            {
+              "id": "EXP-04-T005",
+              "title": "Efficiency measurement"
+            },
+            {
+              "id": "EXP-04-T006",
+              "title": "Calibration drift and monitoring"
+            }
+          ]
+        },
+        {
+          "id": "EXP-04-U002",
+          "title": "Acquisition and signal processing",
+          "topics": [
+            {
+              "id": "EXP-04-T007",
+              "title": "Sampling and aliasing"
+            },
+            {
+              "id": "EXP-04-T008",
+              "title": "Digital filtering"
+            },
+            {
+              "id": "EXP-04-T009",
+              "title": "Trigger logic concepts"
+            },
+            {
+              "id": "EXP-04-T010",
+              "title": "Coincidence timing"
+            },
+            {
+              "id": "EXP-04-T011",
+              "title": "Pulse-shape characterization"
+            },
+            {
+              "id": "EXP-04-T012",
+              "title": "Noise spectra and uncertainty contributions"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "EXP-04-B002",
+      "title": "Advanced Laboratory Investigations",
+      "units": [
+        {
+          "id": "EXP-04-U003",
+          "title": "Optical and quantum experiments",
+          "topics": [
+            {
+              "id": "EXP-04-T013",
+              "title": "Interferometric phase measurement"
+            },
+            {
+              "id": "EXP-04-T014",
+              "title": "Atomic emission spectroscopy"
+            },
+            {
+              "id": "EXP-04-T015",
+              "title": "Photoelectric and photon-counting measurements"
+            },
+            {
+              "id": "EXP-04-T016",
+              "title": "Polarization-resolved measurements"
+            },
+            {
+              "id": "EXP-04-T017",
+              "title": "Fit-based extraction of physical constants"
+            }
+          ]
+        },
+        {
+          "id": "EXP-04-U004",
+          "title": "Material and particle experiments",
+          "topics": [
+            {
+              "id": "EXP-04-T018",
+              "title": "Electrical transport and Hall measurements"
+            },
+            {
+              "id": "EXP-04-T019",
+              "title": "Magnetic response characterization"
+            },
+            {
+              "id": "EXP-04-T020",
+              "title": "Radiation spectroscopy principles"
+            },
+            {
+              "id": "EXP-04-T021",
+              "title": "Coincidence and counting statistics"
+            },
+            {
+              "id": "EXP-04-T022",
+              "title": "Detector acceptance and background subtraction"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "EXP-04-B003",
+      "title": "Inference and Experimental Design",
+      "units": [
+        {
+          "id": "EXP-04-U005",
+          "title": "Quantitative model comparison",
+          "topics": [
+            {
+              "id": "EXP-04-T023",
+              "title": "Response convolution and forward modeling"
+            },
+            {
+              "id": "EXP-04-T024",
+              "title": "Likelihood-based parameter extraction"
+            },
+            {
+              "id": "EXP-04-T025",
+              "title": "Correlated uncertainty budgets"
+            },
+            {
+              "id": "EXP-04-T026",
+              "title": "Control measurements and background models"
+            },
+            {
+              "id": "EXP-04-T027",
+              "title": "Sensitivity and resolution estimates"
+            }
+          ]
+        },
+        {
+          "id": "EXP-04-U006",
+          "title": "Quality and safety",
+          "topics": [
+            {
+              "id": "EXP-04-T028",
+              "title": "Design of systematic checks"
+            },
+            {
+              "id": "EXP-04-T029",
+              "title": "Repeatability and reproducibility"
+            },
+            {
+              "id": "EXP-04-T030",
+              "title": "Instrument operating limits"
+            },
+            {
+              "id": "EXP-04-T031",
+              "title": "Risk assessment and supervised laboratory protocols"
+            },
+            {
+              "id": "EXP-04-T032",
+              "title": "Data integrity and traceable calibration"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "EXP-04-B004",
+      "title": "Independent Experimental Project",
+      "units": [
+        {
+          "id": "EXP-04-U007",
+          "title": "Planning and execution",
+          "topics": [
+            {
+              "id": "EXP-04-T033",
+              "title": "Research question and measurable hypotheses"
+            },
+            {
+              "id": "EXP-04-T034",
+              "title": "Feasibility assessment"
+            },
+            {
+              "id": "EXP-04-T035",
+              "title": "Measurement schedule and controls"
+            },
+            {
+              "id": "EXP-04-T036",
+              "title": "Predefined analysis plan"
+            },
+            {
+              "id": "EXP-04-T037",
+              "title": "Laboratory notebook and metadata"
+            }
+          ]
+        },
+        {
+          "id": "EXP-04-U008",
+          "title": "Communication",
+          "topics": [
+            {
+              "id": "EXP-04-T038",
+              "title": "Uncertainty-aware plots"
+            },
+            {
+              "id": "EXP-04-T039",
+              "title": "Comparison to reference values"
+            },
+            {
+              "id": "EXP-04-T040",
+              "title": "Interpretation of discrepant measurements"
+            },
+            {
+              "id": "EXP-04-T041",
+              "title": "Technical report structure"
+            },
+            {
+              "id": "EXP-04-T042",
+              "title": "Oral defense of methodology"
+            },
+            {
+              "id": "EXP-04-T043",
+              "title": "Archiving data and code"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

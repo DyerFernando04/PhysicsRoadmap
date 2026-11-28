@@ -1,0 +1,265 @@
+{
+  "id": "PHY-18",
+  "title": "Condensed Matter Physics I",
+  "level": "03",
+  "area": "physics",
+  "version": 1,
+  "status": "draft",
+  "prerequisites": {
+    "required": [
+      "PHY-13",
+      "PHY-15"
+    ],
+    "recommended": [
+      "PHY-14",
+      "MAT-09",
+      "PHY-07"
+    ]
+  },
+  "blocks": [
+    {
+      "id": "PHY-18-B001",
+      "title": "Crystals and Lattice Dynamics",
+      "units": [
+        {
+          "id": "PHY-18-U001",
+          "title": "Crystal structure",
+          "topics": [
+            {
+              "id": "PHY-18-T001",
+              "title": "Bravais lattices and basis"
+            },
+            {
+              "id": "PHY-18-T002",
+              "title": "Primitive and conventional cells"
+            },
+            {
+              "id": "PHY-18-T003",
+              "title": "Miller indices"
+            },
+            {
+              "id": "PHY-18-T004",
+              "title": "Reciprocal lattice"
+            },
+            {
+              "id": "PHY-18-T005",
+              "title": "Brillouin zones"
+            },
+            {
+              "id": "PHY-18-T006",
+              "title": "Structure factors and diffraction"
+            }
+          ]
+        },
+        {
+          "id": "PHY-18-U002",
+          "title": "Lattice vibrations",
+          "topics": [
+            {
+              "id": "PHY-18-T007",
+              "title": "Monatomic and diatomic chains"
+            },
+            {
+              "id": "PHY-18-T008",
+              "title": "Acoustic and optical modes"
+            },
+            {
+              "id": "PHY-18-T009",
+              "title": "Phonon quantization"
+            },
+            {
+              "id": "PHY-18-T010",
+              "title": "Phonon density of states"
+            },
+            {
+              "id": "PHY-18-T011",
+              "title": "Debye model and thermal properties"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PHY-18-B002",
+      "title": "Electrons in Solids",
+      "units": [
+        {
+          "id": "PHY-18-U003",
+          "title": "Electron models",
+          "topics": [
+            {
+              "id": "PHY-18-T012",
+              "title": "Drude conductivity"
+            },
+            {
+              "id": "PHY-18-T013",
+              "title": "Sommerfeld electron gas"
+            },
+            {
+              "id": "PHY-18-T014",
+              "title": "Fermi surface"
+            },
+            {
+              "id": "PHY-18-T015",
+              "title": "Hall effect"
+            },
+            {
+              "id": "PHY-18-T016",
+              "title": "Limitations of free-electron models"
+            }
+          ]
+        },
+        {
+          "id": "PHY-18-U004",
+          "title": "Band theory",
+          "topics": [
+            {
+              "id": "PHY-18-T017",
+              "title": "Bloch theorem"
+            },
+            {
+              "id": "PHY-18-T018",
+              "title": "Nearly free electron approximation"
+            },
+            {
+              "id": "PHY-18-T019",
+              "title": "Tight-binding model"
+            },
+            {
+              "id": "PHY-18-T020",
+              "title": "Band gaps and effective mass"
+            },
+            {
+              "id": "PHY-18-T021",
+              "title": "Band filling and metal-insulator distinction"
+            },
+            {
+              "id": "PHY-18-T022",
+              "title": "Density of electronic states"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PHY-18-B003",
+      "title": "Electronic and Magnetic Properties",
+      "units": [
+        {
+          "id": "PHY-18-U005",
+          "title": "Semiconductors",
+          "topics": [
+            {
+              "id": "PHY-18-T023",
+              "title": "Intrinsic and extrinsic carriers"
+            },
+            {
+              "id": "PHY-18-T024",
+              "title": "Electron and hole populations"
+            },
+            {
+              "id": "PHY-18-T025",
+              "title": "Donors and acceptors"
+            },
+            {
+              "id": "PHY-18-T026",
+              "title": "Carrier transport and recombination"
+            },
+            {
+              "id": "PHY-18-T027",
+              "title": "Semiconductor junctions"
+            }
+          ]
+        },
+        {
+          "id": "PHY-18-U006",
+          "title": "Magnetism",
+          "topics": [
+            {
+              "id": "PHY-18-T028",
+              "title": "Diamagnetic and paramagnetic response"
+            },
+            {
+              "id": "PHY-18-T029",
+              "title": "Exchange interactions"
+            },
+            {
+              "id": "PHY-18-T030",
+              "title": "Ferromagnetic and antiferromagnetic order"
+            },
+            {
+              "id": "PHY-18-T031",
+              "title": "Magnetic domains"
+            },
+            {
+              "id": "PHY-18-T032",
+              "title": "Spin waves overview"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PHY-18-B004",
+      "title": "Collective Phenomena and Materials",
+      "units": [
+        {
+          "id": "PHY-18-U007",
+          "title": "Dielectrics and superconductors",
+          "topics": [
+            {
+              "id": "PHY-18-T033",
+              "title": "Electronic and ionic polarization"
+            },
+            {
+              "id": "PHY-18-T034",
+              "title": "Dielectric response"
+            },
+            {
+              "id": "PHY-18-T035",
+              "title": "Meissner effect"
+            },
+            {
+              "id": "PHY-18-T036",
+              "title": "London equations"
+            },
+            {
+              "id": "PHY-18-T037",
+              "title": "Cooper pairing and BCS gap overview"
+            },
+            {
+              "id": "PHY-18-T038",
+              "title": "Type I and type II superconductivity"
+            }
+          ]
+        },
+        {
+          "id": "PHY-18-U008",
+          "title": "Materials and experiments",
+          "topics": [
+            {
+              "id": "PHY-18-T039",
+              "title": "Defects and disorder"
+            },
+            {
+              "id": "PHY-18-T040",
+              "title": "Diffusion in solids"
+            },
+            {
+              "id": "PHY-18-T041",
+              "title": "Optical response of solids"
+            },
+            {
+              "id": "PHY-18-T042",
+              "title": "Transport measurements"
+            },
+            {
+              "id": "PHY-18-T043",
+              "title": "Diffraction and spectroscopy interpretation"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

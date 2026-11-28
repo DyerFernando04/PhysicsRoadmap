@@ -1,0 +1,251 @@
+{
+  "id": "MAT-09",
+  "title": "Linear Algebra II and Group Theory",
+  "level": "03",
+  "area": "mathematics",
+  "version": 1,
+  "status": "draft",
+  "prerequisites": {
+    "required": [
+      "MAT-03"
+    ],
+    "recommended": [
+      "MAT-07",
+      "MAT-06"
+    ]
+  },
+  "blocks": [
+    {
+      "id": "MAT-09-B001",
+      "title": "Advanced Linear Algebra",
+      "units": [
+        {
+          "id": "MAT-09-U001",
+          "title": "Operators and spaces",
+          "topics": [
+            {
+              "id": "MAT-09-T001",
+              "title": "Dual spaces and dual maps"
+            },
+            {
+              "id": "MAT-09-T002",
+              "title": "Tensor products of vector spaces"
+            },
+            {
+              "id": "MAT-09-T003",
+              "title": "Direct sums and invariant subspaces"
+            },
+            {
+              "id": "MAT-09-T004",
+              "title": "Quotient spaces"
+            },
+            {
+              "id": "MAT-09-T005",
+              "title": "Change of basis and similarity"
+            }
+          ]
+        },
+        {
+          "id": "MAT-09-U002",
+          "title": "Spectral structure",
+          "topics": [
+            {
+              "id": "MAT-09-T006",
+              "title": "Generalized eigenspaces"
+            },
+            {
+              "id": "MAT-09-T007",
+              "title": "Jordan normal form"
+            },
+            {
+              "id": "MAT-09-T008",
+              "title": "Spectral theorem for normal operators"
+            },
+            {
+              "id": "MAT-09-T009",
+              "title": "Singular value decomposition"
+            },
+            {
+              "id": "MAT-09-T010",
+              "title": "Positive operators and polar decomposition"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "MAT-09-B002",
+      "title": "Abstract Groups",
+      "units": [
+        {
+          "id": "MAT-09-U003",
+          "title": "Group structure",
+          "topics": [
+            {
+              "id": "MAT-09-T011",
+              "title": "Group axioms and examples"
+            },
+            {
+              "id": "MAT-09-T012",
+              "title": "Subgroups and cosets"
+            },
+            {
+              "id": "MAT-09-T013",
+              "title": "Normal subgroups and quotient groups"
+            },
+            {
+              "id": "MAT-09-T014",
+              "title": "Homomorphisms and isomorphism theorems"
+            },
+            {
+              "id": "MAT-09-T015",
+              "title": "Direct and semidirect products"
+            }
+          ]
+        },
+        {
+          "id": "MAT-09-U004",
+          "title": "Discrete symmetries",
+          "topics": [
+            {
+              "id": "MAT-09-T016",
+              "title": "Permutation groups"
+            },
+            {
+              "id": "MAT-09-T017",
+              "title": "Cyclic and dihedral groups"
+            },
+            {
+              "id": "MAT-09-T018",
+              "title": "Conjugacy classes"
+            },
+            {
+              "id": "MAT-09-T019",
+              "title": "Point groups and symmetry operations"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "MAT-09-B003",
+      "title": "Representations",
+      "units": [
+        {
+          "id": "MAT-09-U005",
+          "title": "Linear representations",
+          "topics": [
+            {
+              "id": "MAT-09-T020",
+              "title": "Representations and equivalence"
+            },
+            {
+              "id": "MAT-09-T021",
+              "title": "Reducibility and irreducibility"
+            },
+            {
+              "id": "MAT-09-T022",
+              "title": "Schur lemma"
+            },
+            {
+              "id": "MAT-09-T023",
+              "title": "Characters and character orthogonality"
+            },
+            {
+              "id": "MAT-09-T024",
+              "title": "Tensor-product representations"
+            },
+            {
+              "id": "MAT-09-T025",
+              "title": "Projection operators"
+            }
+          ]
+        },
+        {
+          "id": "MAT-09-U006",
+          "title": "Physical applications",
+          "topics": [
+            {
+              "id": "MAT-09-T026",
+              "title": "Selection rules from symmetry"
+            },
+            {
+              "id": "MAT-09-T027",
+              "title": "Degenerate eigenspaces and representations"
+            },
+            {
+              "id": "MAT-09-T028",
+              "title": "Symmetric and antisymmetric tensors"
+            },
+            {
+              "id": "MAT-09-T029",
+              "title": "Clebsch-Gordan decomposition"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "MAT-09-B004",
+      "title": "Lie Groups and Algebras",
+      "units": [
+        {
+          "id": "MAT-09-U007",
+          "title": "Continuous symmetries",
+          "topics": [
+            {
+              "id": "MAT-09-T030",
+              "title": "Matrix Lie groups"
+            },
+            {
+              "id": "MAT-09-T031",
+              "title": "Generators and exponential maps"
+            },
+            {
+              "id": "MAT-09-T032",
+              "title": "Lie brackets and structure constants"
+            },
+            {
+              "id": "MAT-09-T033",
+              "title": "Adjoint representations"
+            },
+            {
+              "id": "MAT-09-T034",
+              "title": "Baker-Campbell-Hausdorff expansion"
+            }
+          ]
+        },
+        {
+          "id": "MAT-09-U008",
+          "title": "Groups in physics",
+          "topics": [
+            {
+              "id": "MAT-09-T035",
+              "title": "U(1) phase symmetry"
+            },
+            {
+              "id": "MAT-09-T036",
+              "title": "SO(3) rotations"
+            },
+            {
+              "id": "MAT-09-T037",
+              "title": "SU(2) and double covering"
+            },
+            {
+              "id": "MAT-09-T038",
+              "title": "SU(3) fundamental and adjoint representations"
+            },
+            {
+              "id": "MAT-09-T039",
+              "title": "Lorentz group and its algebra"
+            },
+            {
+              "id": "MAT-09-T040",
+              "title": "Casimir operators"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

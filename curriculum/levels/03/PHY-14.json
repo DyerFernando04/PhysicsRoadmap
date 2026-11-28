@@ -1,0 +1,273 @@
+{
+  "id": "PHY-14",
+  "title": "Quantum Mechanics II",
+  "level": "03",
+  "area": "physics",
+  "version": 1,
+  "status": "draft",
+  "prerequisites": {
+    "required": [
+      "PHY-13",
+      "MAT-06"
+    ],
+    "recommended": [
+      "MAT-08",
+      "MAT-09",
+      "PHY-08"
+    ]
+  },
+  "blocks": [
+    {
+      "id": "PHY-14-B001",
+      "title": "Stationary Approximation Methods",
+      "units": [
+        {
+          "id": "PHY-14-U001",
+          "title": "Perturbation theory",
+          "topics": [
+            {
+              "id": "PHY-14-T001",
+              "title": "Nondegenerate energy corrections"
+            },
+            {
+              "id": "PHY-14-T002",
+              "title": "Corrections to eigenstates"
+            },
+            {
+              "id": "PHY-14-T003",
+              "title": "Second-order perturbation theory"
+            },
+            {
+              "id": "PHY-14-T004",
+              "title": "Degenerate perturbation theory"
+            },
+            {
+              "id": "PHY-14-T005",
+              "title": "Fine structure of hydrogen"
+            },
+            {
+              "id": "PHY-14-T006",
+              "title": "Zeeman and Stark effects"
+            }
+          ]
+        },
+        {
+          "id": "PHY-14-U002",
+          "title": "Variational and semiclassical methods",
+          "topics": [
+            {
+              "id": "PHY-14-T007",
+              "title": "Rayleigh-Ritz variational principle"
+            },
+            {
+              "id": "PHY-14-T008",
+              "title": "Trial states and upper bounds"
+            },
+            {
+              "id": "PHY-14-T009",
+              "title": "WKB approximation"
+            },
+            {
+              "id": "PHY-14-T010",
+              "title": "Turning-point connection formulas"
+            },
+            {
+              "id": "PHY-14-T011",
+              "title": "Semiclassical quantization"
+            },
+            {
+              "id": "PHY-14-T012",
+              "title": "Tunneling estimates"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PHY-14-B002",
+      "title": "Time-Dependent Quantum Mechanics",
+      "units": [
+        {
+          "id": "PHY-14-U003",
+          "title": "Driven transitions",
+          "topics": [
+            {
+              "id": "PHY-14-T013",
+              "title": "Interaction picture"
+            },
+            {
+              "id": "PHY-14-T014",
+              "title": "Dyson series for quantum evolution"
+            },
+            {
+              "id": "PHY-14-T015",
+              "title": "First-order transition amplitudes"
+            },
+            {
+              "id": "PHY-14-T016",
+              "title": "Harmonic perturbations"
+            },
+            {
+              "id": "PHY-14-T017",
+              "title": "Fermi golden rule"
+            },
+            {
+              "id": "PHY-14-T018",
+              "title": "Two-level Rabi oscillations"
+            }
+          ]
+        },
+        {
+          "id": "PHY-14-U004",
+          "title": "Adiabatic evolution",
+          "topics": [
+            {
+              "id": "PHY-14-T019",
+              "title": "Quantum adiabatic theorem"
+            },
+            {
+              "id": "PHY-14-T020",
+              "title": "Sudden approximation"
+            },
+            {
+              "id": "PHY-14-T021",
+              "title": "Berry phase"
+            },
+            {
+              "id": "PHY-14-T022",
+              "title": "Landau-Zener transitions"
+            },
+            {
+              "id": "PHY-14-T023",
+              "title": "Transition selection rules"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PHY-14-B003",
+      "title": "Quantum Scattering",
+      "units": [
+        {
+          "id": "PHY-14-U005",
+          "title": "Scattering formalism",
+          "topics": [
+            {
+              "id": "PHY-14-T024",
+              "title": "Scattering states and asymptotic boundary conditions"
+            },
+            {
+              "id": "PHY-14-T025",
+              "title": "Differential and total cross sections"
+            },
+            {
+              "id": "PHY-14-T026",
+              "title": "Lippmann-Schwinger equation"
+            },
+            {
+              "id": "PHY-14-T027",
+              "title": "First Born approximation"
+            },
+            {
+              "id": "PHY-14-T028",
+              "title": "Scattering amplitude and momentum transfer"
+            }
+          ]
+        },
+        {
+          "id": "PHY-14-U006",
+          "title": "Partial waves",
+          "topics": [
+            {
+              "id": "PHY-14-T029",
+              "title": "Partial-wave expansion"
+            },
+            {
+              "id": "PHY-14-T030",
+              "title": "Phase shifts"
+            },
+            {
+              "id": "PHY-14-T031",
+              "title": "Optical theorem"
+            },
+            {
+              "id": "PHY-14-T032",
+              "title": "Resonant scattering"
+            },
+            {
+              "id": "PHY-14-T033",
+              "title": "Low-energy scattering length"
+            },
+            {
+              "id": "PHY-14-T034",
+              "title": "Identical-particle scattering"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PHY-14-B004",
+      "title": "Identical Particles and Information",
+      "units": [
+        {
+          "id": "PHY-14-U007",
+          "title": "Many-particle states",
+          "topics": [
+            {
+              "id": "PHY-14-T035",
+              "title": "Exchange symmetry"
+            },
+            {
+              "id": "PHY-14-T036",
+              "title": "Bosonic and fermionic states"
+            },
+            {
+              "id": "PHY-14-T037",
+              "title": "Slater determinants"
+            },
+            {
+              "id": "PHY-14-T038",
+              "title": "Pauli exclusion"
+            },
+            {
+              "id": "PHY-14-T039",
+              "title": "Exchange energy"
+            },
+            {
+              "id": "PHY-14-T040",
+              "title": "Occupation-number representation"
+            }
+          ]
+        },
+        {
+          "id": "PHY-14-U008",
+          "title": "Quantum correlations",
+          "topics": [
+            {
+              "id": "PHY-14-T041",
+              "title": "Bell states and entanglement"
+            },
+            {
+              "id": "PHY-14-T042",
+              "title": "Reduced density matrices in measurement"
+            },
+            {
+              "id": "PHY-14-T043",
+              "title": "Bell inequalities"
+            },
+            {
+              "id": "PHY-14-T044",
+              "title": "Generalized measurements overview"
+            },
+            {
+              "id": "PHY-14-T045",
+              "title": "Open-system and decoherence concepts"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

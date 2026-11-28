@@ -1,0 +1,266 @@
+{
+  "id": "PHY-19",
+  "title": "Optics and Photonics",
+  "level": "03",
+  "area": "physics",
+  "version": 1,
+  "status": "draft",
+  "prerequisites": {
+    "required": [
+      "PHY-05",
+      "PHY-07",
+      "MAT-06"
+    ],
+    "recommended": [
+      "PHY-12",
+      "MAT-08",
+      "PHY-13"
+    ]
+  },
+  "blocks": [
+    {
+      "id": "PHY-19-B001",
+      "title": "Electromagnetic and Fourier Optics",
+      "units": [
+        {
+          "id": "PHY-19-U001",
+          "title": "Wave propagation",
+          "topics": [
+            {
+              "id": "PHY-19-T001",
+              "title": "Scalar and vector diffraction regimes"
+            },
+            {
+              "id": "PHY-19-T002",
+              "title": "Huygens-Fresnel principle"
+            },
+            {
+              "id": "PHY-19-T003",
+              "title": "Fresnel diffraction"
+            },
+            {
+              "id": "PHY-19-T004",
+              "title": "Fraunhofer diffraction"
+            },
+            {
+              "id": "PHY-19-T005",
+              "title": "Angular spectrum representation"
+            }
+          ]
+        },
+        {
+          "id": "PHY-19-U002",
+          "title": "Optical systems",
+          "topics": [
+            {
+              "id": "PHY-19-T006",
+              "title": "Fourier transform by a lens"
+            },
+            {
+              "id": "PHY-19-T007",
+              "title": "Spatial frequency filtering"
+            },
+            {
+              "id": "PHY-19-T008",
+              "title": "Point spread functions"
+            },
+            {
+              "id": "PHY-19-T009",
+              "title": "Optical transfer functions"
+            },
+            {
+              "id": "PHY-19-T010",
+              "title": "Imaging resolution and aberrations"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PHY-19-B002",
+      "title": "Coherence and Polarization",
+      "units": [
+        {
+          "id": "PHY-19-U003",
+          "title": "Coherence theory",
+          "topics": [
+            {
+              "id": "PHY-19-T011",
+              "title": "Temporal coherence and linewidth"
+            },
+            {
+              "id": "PHY-19-T012",
+              "title": "Spatial coherence"
+            },
+            {
+              "id": "PHY-19-T013",
+              "title": "Mutual coherence function"
+            },
+            {
+              "id": "PHY-19-T014",
+              "title": "Interference visibility"
+            },
+            {
+              "id": "PHY-19-T015",
+              "title": "Coherence length and time"
+            }
+          ]
+        },
+        {
+          "id": "PHY-19-U004",
+          "title": "Polarization optics",
+          "topics": [
+            {
+              "id": "PHY-19-T016",
+              "title": "Jones vectors and matrices"
+            },
+            {
+              "id": "PHY-19-T017",
+              "title": "Stokes parameters"
+            },
+            {
+              "id": "PHY-19-T018",
+              "title": "Mueller matrices"
+            },
+            {
+              "id": "PHY-19-T019",
+              "title": "Birefringence"
+            },
+            {
+              "id": "PHY-19-T020",
+              "title": "Wave plates"
+            },
+            {
+              "id": "PHY-19-T021",
+              "title": "Polarization-dependent transmission"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PHY-19-B003",
+      "title": "Lasers and Guided Light",
+      "units": [
+        {
+          "id": "PHY-19-U005",
+          "title": "Laser physics",
+          "topics": [
+            {
+              "id": "PHY-19-T022",
+              "title": "Stimulated emission"
+            },
+            {
+              "id": "PHY-19-T023",
+              "title": "Population inversion"
+            },
+            {
+              "id": "PHY-19-T024",
+              "title": "Gain and saturation"
+            },
+            {
+              "id": "PHY-19-T025",
+              "title": "Optical resonator modes"
+            },
+            {
+              "id": "PHY-19-T026",
+              "title": "Laser threshold"
+            },
+            {
+              "id": "PHY-19-T027",
+              "title": "Linewidth and mode locking concepts"
+            }
+          ]
+        },
+        {
+          "id": "PHY-19-U006",
+          "title": "Waveguides and fibers",
+          "topics": [
+            {
+              "id": "PHY-19-T028",
+              "title": "Index guiding"
+            },
+            {
+              "id": "PHY-19-T029",
+              "title": "Numerical aperture"
+            },
+            {
+              "id": "PHY-19-T030",
+              "title": "Fiber mode structure"
+            },
+            {
+              "id": "PHY-19-T031",
+              "title": "Chromatic and modal dispersion"
+            },
+            {
+              "id": "PHY-19-T032",
+              "title": "Attenuation and coupling losses"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PHY-19-B004",
+      "title": "Light-Matter Interactions and Applications",
+      "units": [
+        {
+          "id": "PHY-19-U007",
+          "title": "Optical materials",
+          "topics": [
+            {
+              "id": "PHY-19-T033",
+              "title": "Dispersion and absorption"
+            },
+            {
+              "id": "PHY-19-T034",
+              "title": "Electro-optic effects"
+            },
+            {
+              "id": "PHY-19-T035",
+              "title": "Second-order susceptibility"
+            },
+            {
+              "id": "PHY-19-T036",
+              "title": "Second-harmonic generation"
+            },
+            {
+              "id": "PHY-19-T037",
+              "title": "Phase matching"
+            },
+            {
+              "id": "PHY-19-T038",
+              "title": "Kerr effect and nonlinear response"
+            }
+          ]
+        },
+        {
+          "id": "PHY-19-U008",
+          "title": "Optical measurements",
+          "topics": [
+            {
+              "id": "PHY-19-T039",
+              "title": "Interferometric displacement measurement"
+            },
+            {
+              "id": "PHY-19-T040",
+              "title": "Spectral resolution"
+            },
+            {
+              "id": "PHY-19-T041",
+              "title": "Photodetector responsivity"
+            },
+            {
+              "id": "PHY-19-T042",
+              "title": "Shot noise and optical signal-to-noise"
+            },
+            {
+              "id": "PHY-19-T043",
+              "title": "Laser classification and safe laboratory practice"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 # Physics Roadmap
 
-From fundamentals to research. An open-learning tracker for physics, starting with a development preview (v0.8.0).
+From fundamentals to research. An open-learning tracker for physics, starting with a development preview (v0.9.0).
 
 ## Run locally
 
@@ -74,3 +74,7 @@ All twelve Level 01 courses now have original draft syllabi; the three existing 
 ## v0.8.0 — Intermediate Undergraduate Physics
 
 Twelve new Level 02 draft syllabi cover differential equations, mathematical physics, real analysis, analytical mechanics, field-based electromagnetism, special relativity, modern physics, thermodynamics, probability, computational physics and experimental methods. Levels 00–01 are unchanged. Predefined paths are expanded; the undergraduate review path assumes prior foundational knowledge. No new dependencies or storage changes. See [curriculum design notes](docs/CURRICULUM.md).
+
+## v0.9.0 — Advanced Undergraduate Physics
+
+Sixteen new Level 03 draft courses extend the curriculum to advanced mathematical methods, classical and quantum mechanics, electrodynamics, statistical mechanics, nuclear and particle physics, condensed matter, photonics, atomic and molecular physics, computation, inference, experiments and research methods. All earlier course files are unchanged. The four predefined paths are expanded; personal paths and learning data are unchanged. See [curriculum design notes](docs/CURRICULUM.md).

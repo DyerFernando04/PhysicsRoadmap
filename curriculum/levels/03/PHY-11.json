@@ -1,0 +1,261 @@
+{
+  "id": "PHY-11",
+  "title": "Classical Mechanics II",
+  "level": "03",
+  "area": "physics",
+  "version": 1,
+  "status": "draft",
+  "prerequisites": {
+    "required": [
+      "PHY-06",
+      "MAT-06"
+    ],
+    "recommended": [
+      "MAT-08",
+      "MAT-09",
+      "PHY-08"
+    ]
+  },
+  "blocks": [
+    {
+      "id": "PHY-11-B001",
+      "title": "Hamiltonian Dynamics",
+      "units": [
+        {
+          "id": "PHY-11-U001",
+          "title": "Canonical formalism",
+          "topics": [
+            {
+              "id": "PHY-11-T001",
+              "title": "Legendre transform and regularity"
+            },
+            {
+              "id": "PHY-11-T002",
+              "title": "Hamilton equations in phase space"
+            },
+            {
+              "id": "PHY-11-T003",
+              "title": "Poisson brackets and their algebra"
+            },
+            {
+              "id": "PHY-11-T004",
+              "title": "Canonical flows"
+            },
+            {
+              "id": "PHY-11-T005",
+              "title": "Conserved generators"
+            },
+            {
+              "id": "PHY-11-T006",
+              "title": "Liouville theorem"
+            }
+          ]
+        },
+        {
+          "id": "PHY-11-U002",
+          "title": "Canonical transformations",
+          "topics": [
+            {
+              "id": "PHY-11-T007",
+              "title": "Generating functions of four types"
+            },
+            {
+              "id": "PHY-11-T008",
+              "title": "Canonical transformation criteria"
+            },
+            {
+              "id": "PHY-11-T009",
+              "title": "Infinitesimal canonical transformations"
+            },
+            {
+              "id": "PHY-11-T010",
+              "title": "Symplectic forms and Hamiltonian vector fields"
+            },
+            {
+              "id": "PHY-11-T011",
+              "title": "Time-dependent transformations"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PHY-11-B002",
+      "title": "Integrable Dynamics",
+      "units": [
+        {
+          "id": "PHY-11-U003",
+          "title": "Hamilton-Jacobi theory",
+          "topics": [
+            {
+              "id": "PHY-11-T012",
+              "title": "Hamilton principal function"
+            },
+            {
+              "id": "PHY-11-T013",
+              "title": "Hamilton characteristic function"
+            },
+            {
+              "id": "PHY-11-T014",
+              "title": "Separation of Hamilton-Jacobi equations"
+            },
+            {
+              "id": "PHY-11-T015",
+              "title": "Action-angle coordinates"
+            },
+            {
+              "id": "PHY-11-T016",
+              "title": "Integrable systems and invariant tori"
+            }
+          ]
+        },
+        {
+          "id": "PHY-11-U004",
+          "title": "Adiabatic and perturbative methods",
+          "topics": [
+            {
+              "id": "PHY-11-T017",
+              "title": "Adiabatic invariants"
+            },
+            {
+              "id": "PHY-11-T018",
+              "title": "Canonical perturbation theory"
+            },
+            {
+              "id": "PHY-11-T019",
+              "title": "Resonance and secular terms"
+            },
+            {
+              "id": "PHY-11-T020",
+              "title": "Averaging methods"
+            },
+            {
+              "id": "PHY-11-T021",
+              "title": "Limits of integrability"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PHY-11-B003",
+      "title": "Rigid-Body and Continuum Mechanics",
+      "units": [
+        {
+          "id": "PHY-11-U005",
+          "title": "Rigid-body rotations",
+          "topics": [
+            {
+              "id": "PHY-11-T022",
+              "title": "Inertia tensor and principal axes"
+            },
+            {
+              "id": "PHY-11-T023",
+              "title": "Euler angles and rotation matrices"
+            },
+            {
+              "id": "PHY-11-T024",
+              "title": "Euler equations"
+            },
+            {
+              "id": "PHY-11-T025",
+              "title": "Torque-free symmetric top"
+            },
+            {
+              "id": "PHY-11-T026",
+              "title": "Stability of principal-axis rotations"
+            },
+            {
+              "id": "PHY-11-T027",
+              "title": "Heavy symmetric top"
+            }
+          ]
+        },
+        {
+          "id": "PHY-11-U006",
+          "title": "Continuous systems",
+          "topics": [
+            {
+              "id": "PHY-11-T028",
+              "title": "Normal modes of coupled chains"
+            },
+            {
+              "id": "PHY-11-T029",
+              "title": "Continuum limit and wave equation"
+            },
+            {
+              "id": "PHY-11-T030",
+              "title": "Energy density and flux"
+            },
+            {
+              "id": "PHY-11-T031",
+              "title": "Stress and strain fundamentals"
+            },
+            {
+              "id": "PHY-11-T032",
+              "title": "Lagrangian density for a string"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PHY-11-B004",
+      "title": "Nonlinear Dynamics and Chaos",
+      "units": [
+        {
+          "id": "PHY-11-U007",
+          "title": "Phase-space structure",
+          "topics": [
+            {
+              "id": "PHY-11-T033",
+              "title": "Fixed points and linear stability"
+            },
+            {
+              "id": "PHY-11-T034",
+              "title": "Bifurcations"
+            },
+            {
+              "id": "PHY-11-T035",
+              "title": "Poincare sections"
+            },
+            {
+              "id": "PHY-11-T036",
+              "title": "Separatrices and homoclinic orbits"
+            },
+            {
+              "id": "PHY-11-T037",
+              "title": "Driven nonlinear pendulum"
+            }
+          ]
+        },
+        {
+          "id": "PHY-11-U008",
+          "title": "Chaos and diagnostics",
+          "topics": [
+            {
+              "id": "PHY-11-T038",
+              "title": "Lyapunov exponents"
+            },
+            {
+              "id": "PHY-11-T039",
+              "title": "Sensitivity to initial conditions"
+            },
+            {
+              "id": "PHY-11-T040",
+              "title": "Hamiltonian versus dissipative chaos"
+            },
+            {
+              "id": "PHY-11-T041",
+              "title": "Qualitative KAM theorem"
+            },
+            {
+              "id": "PHY-11-T042",
+              "title": "Numerical phase-space diagnostics"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

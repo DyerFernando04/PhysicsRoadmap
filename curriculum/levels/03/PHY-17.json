@@ -1,0 +1,287 @@
+{
+  "id": "PHY-17",
+  "title": "Particle Physics",
+  "level": "03",
+  "area": "physics",
+  "version": 1,
+  "status": "draft",
+  "prerequisites": {
+    "required": [
+      "PHY-13",
+      "PHY-08",
+      "PHY-09"
+    ],
+    "recommended": [
+      "PHY-14",
+      "MAT-09",
+      "PHY-16",
+      "STA-01"
+    ]
+  },
+  "blocks": [
+    {
+      "id": "PHY-17-B001",
+      "title": "Particle Observables and Symmetries",
+      "units": [
+        {
+          "id": "PHY-17-U001",
+          "title": "Relativistic reaction analysis",
+          "topics": [
+            {
+              "id": "PHY-17-T001",
+              "title": "Natural units and conversion conventions"
+            },
+            {
+              "id": "PHY-17-T002",
+              "title": "Invariant mass reconstruction"
+            },
+            {
+              "id": "PHY-17-T003",
+              "title": "Center-of-mass and laboratory frames"
+            },
+            {
+              "id": "PHY-17-T004",
+              "title": "Mandelstam variables"
+            },
+            {
+              "id": "PHY-17-T005",
+              "title": "Two-body phase space"
+            },
+            {
+              "id": "PHY-17-T006",
+              "title": "Decay widths and lifetimes"
+            }
+          ]
+        },
+        {
+          "id": "PHY-17-U002",
+          "title": "Quantum numbers and symmetries",
+          "topics": [
+            {
+              "id": "PHY-17-T007",
+              "title": "Spin and statistics"
+            },
+            {
+              "id": "PHY-17-T008",
+              "title": "Charge conjugation and parity"
+            },
+            {
+              "id": "PHY-17-T009",
+              "title": "Time reversal and CPT concepts"
+            },
+            {
+              "id": "PHY-17-T010",
+              "title": "Flavor quantum numbers"
+            },
+            {
+              "id": "PHY-17-T011",
+              "title": "Isospin multiplets"
+            },
+            {
+              "id": "PHY-17-T012",
+              "title": "Conservation laws and selection rules"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PHY-17-B002",
+      "title": "Matter and Interactions",
+      "units": [
+        {
+          "id": "PHY-17-U003",
+          "title": "Hadron and quark structure",
+          "topics": [
+            {
+              "id": "PHY-17-T013",
+              "title": "Quark flavors and antiquarks"
+            },
+            {
+              "id": "PHY-17-T014",
+              "title": "Meson and baryon classification"
+            },
+            {
+              "id": "PHY-17-T015",
+              "title": "Color charge"
+            },
+            {
+              "id": "PHY-17-T016",
+              "title": "Hadron spectroscopy"
+            },
+            {
+              "id": "PHY-17-T017",
+              "title": "Parton model and deep inelastic scattering"
+            },
+            {
+              "id": "PHY-17-T018",
+              "title": "Confinement and asymptotic freedom"
+            }
+          ]
+        },
+        {
+          "id": "PHY-17-U004",
+          "title": "Leptons and gauge interactions",
+          "topics": [
+            {
+              "id": "PHY-17-T019",
+              "title": "Charged leptons and neutrinos"
+            },
+            {
+              "id": "PHY-17-T020",
+              "title": "Electromagnetic interaction and photons"
+            },
+            {
+              "id": "PHY-17-T021",
+              "title": "Charged and neutral weak currents"
+            },
+            {
+              "id": "PHY-17-T022",
+              "title": "Gluons and strong interactions"
+            },
+            {
+              "id": "PHY-17-T023",
+              "title": "Gauge boson quantum numbers"
+            },
+            {
+              "id": "PHY-17-T024",
+              "title": "Interaction vertices and tree-level diagrams"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PHY-17-B003",
+      "title": "Standard Model Phenomenology",
+      "units": [
+        {
+          "id": "PHY-17-U005",
+          "title": "Electroweak foundations",
+          "topics": [
+            {
+              "id": "PHY-17-T025",
+              "title": "Chirality and helicity"
+            },
+            {
+              "id": "PHY-17-T026",
+              "title": "Weak interaction parity violation"
+            },
+            {
+              "id": "PHY-17-T027",
+              "title": "CKM mixing"
+            },
+            {
+              "id": "PHY-17-T028",
+              "title": "CP violation in weak decays"
+            },
+            {
+              "id": "PHY-17-T029",
+              "title": "Electroweak symmetry breaking overview"
+            },
+            {
+              "id": "PHY-17-T030",
+              "title": "Higgs boson couplings and decay channels"
+            }
+          ]
+        },
+        {
+          "id": "PHY-17-U006",
+          "title": "Neutrinos and physics beyond the Standard Model",
+          "topics": [
+            {
+              "id": "PHY-17-T031",
+              "title": "Flavor and mass eigenstates"
+            },
+            {
+              "id": "PHY-17-T032",
+              "title": "Two-flavor vacuum oscillations"
+            },
+            {
+              "id": "PHY-17-T033",
+              "title": "Three-flavor mixing and PMNS matrix"
+            },
+            {
+              "id": "PHY-17-T034",
+              "title": "Matter effects overview"
+            },
+            {
+              "id": "PHY-17-T035",
+              "title": "Neutrino mass evidence"
+            },
+            {
+              "id": "PHY-17-T036",
+              "title": "Dark matter and other open questions"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PHY-17-B004",
+      "title": "Experimental Particle Physics",
+      "units": [
+        {
+          "id": "PHY-17-U007",
+          "title": "Colliders and detectors",
+          "topics": [
+            {
+              "id": "PHY-17-T037",
+              "title": "Beam energy and center-of-mass energy"
+            },
+            {
+              "id": "PHY-17-T038",
+              "title": "Luminosity and event yields"
+            },
+            {
+              "id": "PHY-17-T039",
+              "title": "Tracking and momentum resolution"
+            },
+            {
+              "id": "PHY-17-T040",
+              "title": "Calorimetry and particle identification"
+            },
+            {
+              "id": "PHY-17-T041",
+              "title": "Missing transverse momentum"
+            },
+            {
+              "id": "PHY-17-T042",
+              "title": "Trigger and reconstruction concepts"
+            }
+          ]
+        },
+        {
+          "id": "PHY-17-U008",
+          "title": "From model to measurement",
+          "topics": [
+            {
+              "id": "PHY-17-T043",
+              "title": "Signal and background processes"
+            },
+            {
+              "id": "PHY-17-T044",
+              "title": "Cross section times branching fraction"
+            },
+            {
+              "id": "PHY-17-T045",
+              "title": "Acceptance and efficiency"
+            },
+            {
+              "id": "PHY-17-T046",
+              "title": "Monte Carlo event generation overview"
+            },
+            {
+              "id": "PHY-17-T047",
+              "title": "Statistical significance and exclusion"
+            },
+            {
+              "id": "PHY-17-T048",
+              "title": "Comparison with measured particle properties"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

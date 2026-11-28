@@ -1,0 +1,282 @@
+{
+  "id": "CMP-03",
+  "title": "Computational Physics II",
+  "level": "03",
+  "area": "computational",
+  "version": 1,
+  "status": "draft",
+  "prerequisites": {
+    "required": [
+      "CMP-02",
+      "MAT-05",
+      "MAT-03"
+    ],
+    "recommended": [
+      "MAT-08",
+      "STA-01",
+      "PHY-11"
+    ]
+  },
+  "blocks": [
+    {
+      "id": "CMP-03-B001",
+      "title": "Numerical PDEs",
+      "units": [
+        {
+          "id": "CMP-03-U001",
+          "title": "Discretization and stability",
+          "topics": [
+            {
+              "id": "CMP-03-T001",
+              "title": "Finite-difference approximations"
+            },
+            {
+              "id": "CMP-03-T002",
+              "title": "Consistency and convergence"
+            },
+            {
+              "id": "CMP-03-T003",
+              "title": "CFL stability condition"
+            },
+            {
+              "id": "CMP-03-T004",
+              "title": "Von Neumann stability analysis"
+            },
+            {
+              "id": "CMP-03-T005",
+              "title": "Explicit and implicit time stepping"
+            },
+            {
+              "id": "CMP-03-T006",
+              "title": "Boundary-condition discretization"
+            }
+          ]
+        },
+        {
+          "id": "CMP-03-U002",
+          "title": "Advanced spatial methods",
+          "topics": [
+            {
+              "id": "CMP-03-T007",
+              "title": "Finite-volume conservation"
+            },
+            {
+              "id": "CMP-03-T008",
+              "title": "Finite-element weak formulation"
+            },
+            {
+              "id": "CMP-03-T009",
+              "title": "Spectral and pseudospectral methods"
+            },
+            {
+              "id": "CMP-03-T010",
+              "title": "Adaptive meshes"
+            },
+            {
+              "id": "CMP-03-T011",
+              "title": "Sparse linear systems"
+            },
+            {
+              "id": "CMP-03-T012",
+              "title": "Multigrid concepts"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CMP-03-B002",
+      "title": "Advanced Numerical Algorithms",
+      "units": [
+        {
+          "id": "CMP-03-U003",
+          "title": "Integration and evolution",
+          "topics": [
+            {
+              "id": "CMP-03-T013",
+              "title": "Adaptive quadrature error control"
+            },
+            {
+              "id": "CMP-03-T014",
+              "title": "Integrable singularities and variable transformations"
+            },
+            {
+              "id": "CMP-03-T015",
+              "title": "Oscillatory integrals"
+            },
+            {
+              "id": "CMP-03-T016",
+              "title": "Stiff ODE integrators"
+            },
+            {
+              "id": "CMP-03-T017",
+              "title": "Symplectic integration"
+            },
+            {
+              "id": "CMP-03-T018",
+              "title": "Event detection and dense output"
+            }
+          ]
+        },
+        {
+          "id": "CMP-03-U004",
+          "title": "Optimization and inverse problems",
+          "topics": [
+            {
+              "id": "CMP-03-T019",
+              "title": "Gradient-based optimization"
+            },
+            {
+              "id": "CMP-03-T020",
+              "title": "Newton and quasi-Newton methods"
+            },
+            {
+              "id": "CMP-03-T021",
+              "title": "Constrained optimization"
+            },
+            {
+              "id": "CMP-03-T022",
+              "title": "Regularization of inverse problems"
+            },
+            {
+              "id": "CMP-03-T023",
+              "title": "Sensitivity analysis"
+            },
+            {
+              "id": "CMP-03-T024",
+              "title": "Automatic differentiation principles"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CMP-03-B003",
+      "title": "Stochastic and Many-Body Simulation",
+      "units": [
+        {
+          "id": "CMP-03-U005",
+          "title": "Monte Carlo methods",
+          "topics": [
+            {
+              "id": "CMP-03-T025",
+              "title": "Inverse-transform sampling"
+            },
+            {
+              "id": "CMP-03-T026",
+              "title": "Rejection sampling"
+            },
+            {
+              "id": "CMP-03-T027",
+              "title": "Importance sampling variance"
+            },
+            {
+              "id": "CMP-03-T028",
+              "title": "Markov-chain Monte Carlo"
+            },
+            {
+              "id": "CMP-03-T029",
+              "title": "Metropolis-Hastings algorithm"
+            },
+            {
+              "id": "CMP-03-T030",
+              "title": "Autocorrelation and effective sample size"
+            }
+          ]
+        },
+        {
+          "id": "CMP-03-U006",
+          "title": "Physical simulations",
+          "topics": [
+            {
+              "id": "CMP-03-T031",
+              "title": "Molecular dynamics integration"
+            },
+            {
+              "id": "CMP-03-T032",
+              "title": "Monte Carlo spin systems"
+            },
+            {
+              "id": "CMP-03-T033",
+              "title": "Random walks and diffusion"
+            },
+            {
+              "id": "CMP-03-T034",
+              "title": "Sampling rare events overview"
+            },
+            {
+              "id": "CMP-03-T035",
+              "title": "Validation against analytic limits"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CMP-03-B004",
+      "title": "Performance and Scientific Software",
+      "units": [
+        {
+          "id": "CMP-03-U007",
+          "title": "Efficient implementation",
+          "topics": [
+            {
+              "id": "CMP-03-T036",
+              "title": "Algorithmic complexity and memory costs"
+            },
+            {
+              "id": "CMP-03-T037",
+              "title": "Vectorization and memory layout"
+            },
+            {
+              "id": "CMP-03-T038",
+              "title": "Profiling and bottleneck identification"
+            },
+            {
+              "id": "CMP-03-T039",
+              "title": "Caching and precomputation"
+            },
+            {
+              "id": "CMP-03-T040",
+              "title": "Parallel reductions and reproducibility"
+            },
+            {
+              "id": "CMP-03-T041",
+              "title": "CPU and GPU execution models"
+            }
+          ]
+        },
+        {
+          "id": "CMP-03-U008",
+          "title": "Verification and reproducibility",
+          "topics": [
+            {
+              "id": "CMP-03-T042",
+              "title": "Convergence studies"
+            },
+            {
+              "id": "CMP-03-T043",
+              "title": "Numerical regression tests"
+            },
+            {
+              "id": "CMP-03-T044",
+              "title": "Reference-solution benchmarks"
+            },
+            {
+              "id": "CMP-03-T045",
+              "title": "Floating-point reproducibility"
+            },
+            {
+              "id": "CMP-03-T046",
+              "title": "Parameter sweeps and configuration management"
+            },
+            {
+              "id": "CMP-03-T047",
+              "title": "Versioned computational environments"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

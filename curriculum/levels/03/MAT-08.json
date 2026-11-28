@@ -1,0 +1,307 @@
+{
+  "id": "MAT-08",
+  "title": "Mathematical Physics II",
+  "level": "03",
+  "area": "mathematics",
+  "version": 1,
+  "status": "draft",
+  "prerequisites": {
+    "required": [
+      "MAT-05",
+      "MAT-06",
+      "MAT-04"
+    ],
+    "recommended": [
+      "MAT-07",
+      "MAT-03"
+    ]
+  },
+  "blocks": [
+    {
+      "id": "MAT-08-B001",
+      "title": "Partial Differential Equations",
+      "units": [
+        {
+          "id": "MAT-08-U001",
+          "title": "Classification and well-posedness",
+          "topics": [
+            {
+              "id": "MAT-08-T001",
+              "title": "Linear and nonlinear PDEs"
+            },
+            {
+              "id": "MAT-08-T002",
+              "title": "Principal symbols and second-order classification"
+            },
+            {
+              "id": "MAT-08-T003",
+              "title": "Initial and boundary data"
+            },
+            {
+              "id": "MAT-08-T004",
+              "title": "Characteristics of first-order equations"
+            },
+            {
+              "id": "MAT-08-T005",
+              "title": "Existence, uniqueness and stability"
+            }
+          ]
+        },
+        {
+          "id": "MAT-08-U002",
+          "title": "Canonical physical equations",
+          "topics": [
+            {
+              "id": "MAT-08-T006",
+              "title": "Laplace and Poisson equations"
+            },
+            {
+              "id": "MAT-08-T007",
+              "title": "Heat and diffusion equations"
+            },
+            {
+              "id": "MAT-08-T008",
+              "title": "Wave equation and propagation"
+            },
+            {
+              "id": "MAT-08-T009",
+              "title": "Separation of variables"
+            },
+            {
+              "id": "MAT-08-T010",
+              "title": "Normal-mode expansions"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "MAT-08-B002",
+      "title": "Spectral Methods and Green Functions",
+      "units": [
+        {
+          "id": "MAT-08-U003",
+          "title": "Sturm-Liouville theory",
+          "topics": [
+            {
+              "id": "MAT-08-T011",
+              "title": "Self-adjoint differential expressions"
+            },
+            {
+              "id": "MAT-08-T012",
+              "title": "Regular boundary conditions"
+            },
+            {
+              "id": "MAT-08-T013",
+              "title": "Weighted orthogonality"
+            },
+            {
+              "id": "MAT-08-T014",
+              "title": "Eigenfunction completeness"
+            },
+            {
+              "id": "MAT-08-T015",
+              "title": "Rayleigh quotient"
+            }
+          ]
+        },
+        {
+          "id": "MAT-08-U004",
+          "title": "Green-function methods",
+          "topics": [
+            {
+              "id": "MAT-08-T016",
+              "title": "Jump conditions for Green functions"
+            },
+            {
+              "id": "MAT-08-T017",
+              "title": "Boundary Green functions"
+            },
+            {
+              "id": "MAT-08-T018",
+              "title": "Spectral representations"
+            },
+            {
+              "id": "MAT-08-T019",
+              "title": "Retarded and advanced Green functions"
+            },
+            {
+              "id": "MAT-08-T020",
+              "title": "Green functions in Fourier space"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "MAT-08-B003",
+      "title": "Special Functions and Coordinate Systems",
+      "units": [
+        {
+          "id": "MAT-08-U005",
+          "title": "Orthogonal coordinate systems",
+          "topics": [
+            {
+              "id": "MAT-08-T021",
+              "title": "Scale factors and Jacobians"
+            },
+            {
+              "id": "MAT-08-T022",
+              "title": "Laplacian in cylindrical coordinates"
+            },
+            {
+              "id": "MAT-08-T023",
+              "title": "Laplacian in spherical coordinates"
+            },
+            {
+              "id": "MAT-08-T024",
+              "title": "Separation in curved coordinates"
+            }
+          ]
+        },
+        {
+          "id": "MAT-08-U006",
+          "title": "Special-function solutions",
+          "topics": [
+            {
+              "id": "MAT-08-T025",
+              "title": "Bessel and modified Bessel equations"
+            },
+            {
+              "id": "MAT-08-T026",
+              "title": "Legendre and associated Legendre equations"
+            },
+            {
+              "id": "MAT-08-T027",
+              "title": "Spherical harmonics and addition theorem"
+            },
+            {
+              "id": "MAT-08-T028",
+              "title": "Hermite and Laguerre equations"
+            },
+            {
+              "id": "MAT-08-T029",
+              "title": "Asymptotic expansions and recurrence relations"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "MAT-08-B004",
+      "title": "Variational and Tensor Methods",
+      "units": [
+        {
+          "id": "MAT-08-U007",
+          "title": "Variational formulations",
+          "topics": [
+            {
+              "id": "MAT-08-T030",
+              "title": "Functionals of fields"
+            },
+            {
+              "id": "MAT-08-T031",
+              "title": "Euler-Lagrange equations for functions of several variables"
+            },
+            {
+              "id": "MAT-08-T032",
+              "title": "Natural boundary conditions"
+            },
+            {
+              "id": "MAT-08-T033",
+              "title": "Weak formulations and integration by parts"
+            },
+            {
+              "id": "MAT-08-T034",
+              "title": "Variational eigenvalue estimates"
+            }
+          ]
+        },
+        {
+          "id": "MAT-08-U008",
+          "title": "Tensors and geometry",
+          "topics": [
+            {
+              "id": "MAT-08-T035",
+              "title": "Covariant and contravariant components"
+            },
+            {
+              "id": "MAT-08-T036",
+              "title": "Tensor transformation laws"
+            },
+            {
+              "id": "MAT-08-T037",
+              "title": "Metric tensors and index operations"
+            },
+            {
+              "id": "MAT-08-T038",
+              "title": "Levi-Civita symbol and tensor densities"
+            },
+            {
+              "id": "MAT-08-T039",
+              "title": "Covariant differentiation in curvilinear coordinates"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "MAT-08-B005",
+      "title": "Approximation and Integral Equations",
+      "units": [
+        {
+          "id": "MAT-08-U009",
+          "title": "Asymptotic methods",
+          "topics": [
+            {
+              "id": "MAT-08-T040",
+              "title": "Regular perturbation expansions"
+            },
+            {
+              "id": "MAT-08-T041",
+              "title": "Singular perturbations and boundary layers"
+            },
+            {
+              "id": "MAT-08-T042",
+              "title": "Stationary phase"
+            },
+            {
+              "id": "MAT-08-T043",
+              "title": "Steepest descent"
+            },
+            {
+              "id": "MAT-08-T044",
+              "title": "Method of multiple scales"
+            }
+          ]
+        },
+        {
+          "id": "MAT-08-U010",
+          "title": "Integral equations",
+          "topics": [
+            {
+              "id": "MAT-08-T045",
+              "title": "Fredholm and Volterra equations"
+            },
+            {
+              "id": "MAT-08-T046",
+              "title": "Separable kernels"
+            },
+            {
+              "id": "MAT-08-T047",
+              "title": "Neumann series"
+            },
+            {
+              "id": "MAT-08-T048",
+              "title": "Integral eigenvalue problems"
+            },
+            {
+              "id": "MAT-08-T049",
+              "title": "Connections between differential and integral formulations"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

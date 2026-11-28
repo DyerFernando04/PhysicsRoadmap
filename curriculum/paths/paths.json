@@ -2,7 +2,7 @@
   {
     "id": "physics-from-zero",
     "title": "Physics from Zero",
-    "description": "Build foundations and progress through the available intermediate university physics courses.",
+    "description": "Build foundations and progress through the available advanced undergraduate physics courses.",
     "courseIds": [
       "FND-01",
       "FND-02",
@@ -32,13 +32,29 @@
       "STA-01",
       "CMP-02",
       "EXP-02",
-      "EXP-03"
+      "EXP-03",
+      "MAT-08",
+      "MAT-09",
+      "PHY-11",
+      "PHY-12",
+      "PHY-13",
+      "PHY-14",
+      "PHY-15",
+      "PHY-16",
+      "PHY-17",
+      "PHY-18",
+      "PHY-19",
+      "PHY-20",
+      "CMP-03",
+      "STA-02",
+      "EXP-04",
+      "RES-01"
     ]
   },
   {
     "id": "undergraduate-review",
     "title": "Undergraduate Review",
-    "description": "Review the currently available introductory and intermediate undergraduate courses; assumes Level 00 foundations.",
+    "description": "Review all available undergraduate courses; assumes Level 00 foundations.",
     "courseIds": [
       "MAT-01",
       "MAT-02",
@@ -63,7 +79,23 @@
       "STA-01",
       "CMP-02",
       "EXP-02",
-      "EXP-03"
+      "EXP-03",
+      "MAT-08",
+      "MAT-09",
+      "PHY-11",
+      "PHY-12",
+      "PHY-13",
+      "PHY-14",
+      "PHY-15",
+      "PHY-16",
+      "PHY-17",
+      "PHY-18",
+      "PHY-19",
+      "PHY-20",
+      "CMP-03",
+      "STA-02",
+      "EXP-04",
+      "RES-01"
     ]
   },
   {
@@ -97,7 +129,20 @@
       "STA-01",
       "CMP-02",
       "EXP-02",
-      "EXP-03"
+      "EXP-03",
+      "MAT-08",
+      "MAT-09",
+      "PHY-11",
+      "PHY-12",
+      "PHY-13",
+      "PHY-14",
+      "PHY-15",
+      "PHY-16",
+      "PHY-17",
+      "CMP-03",
+      "STA-02",
+      "EXP-04",
+      "RES-01"
     ]
   },
   {
@@ -126,7 +171,19 @@
       "PHY-08",
       "PHY-10",
       "STA-01",
-      "CMP-02"
+      "CMP-02",
+      "MAT-08",
+      "MAT-09",
+      "PHY-11",
+      "PHY-12",
+      "PHY-09",
+      "PHY-13",
+      "PHY-14",
+      "PHY-15",
+      "CMP-03",
+      "STA-02",
+      "EXP-01",
+      "RES-01"
     ]
   }
 ]
