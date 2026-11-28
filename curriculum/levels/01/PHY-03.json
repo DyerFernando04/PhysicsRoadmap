@@ -1,0 +1,336 @@
+{
+  "id": "PHY-03",
+  "title": "Electricity and Magnetism",
+  "level": "01",
+  "area": "physics",
+  "version": 1,
+  "status": "draft",
+  "blocks": [
+    {
+      "id": "PHY-03-B001",
+      "title": "Electrostatics",
+      "units": [
+        {
+          "id": "PHY-03-U001",
+          "title": "Charge and field",
+          "topics": [
+            {
+              "id": "PHY-03-T001",
+              "title": "Electric charge and conservation"
+            },
+            {
+              "id": "PHY-03-T002",
+              "title": "Coulomb interaction"
+            },
+            {
+              "id": "PHY-03-T003",
+              "title": "Superposition of electric forces"
+            },
+            {
+              "id": "PHY-03-T004",
+              "title": "Electric field of discrete charges"
+            },
+            {
+              "id": "PHY-03-T005",
+              "title": "Continuous charge distributions"
+            },
+            {
+              "id": "PHY-03-T006",
+              "title": "Electric dipole field"
+            }
+          ]
+        },
+        {
+          "id": "PHY-03-U002",
+          "title": "Electric flux",
+          "topics": [
+            {
+              "id": "PHY-03-T007",
+              "title": "Electric flux and area orientation"
+            },
+            {
+              "id": "PHY-03-T008",
+              "title": "Gauss law"
+            },
+            {
+              "id": "PHY-03-T009",
+              "title": "Spherical symmetry"
+            },
+            {
+              "id": "PHY-03-T010",
+              "title": "Cylindrical symmetry"
+            },
+            {
+              "id": "PHY-03-T011",
+              "title": "Planar symmetry"
+            },
+            {
+              "id": "PHY-03-T012",
+              "title": "Conductors in electrostatic equilibrium"
+            }
+          ]
+        },
+        {
+          "id": "PHY-03-U003",
+          "title": "Potential",
+          "topics": [
+            {
+              "id": "PHY-03-T013",
+              "title": "Electric potential difference"
+            },
+            {
+              "id": "PHY-03-T014",
+              "title": "Potential of point charges"
+            },
+            {
+              "id": "PHY-03-T015",
+              "title": "Potential of continuous distributions"
+            },
+            {
+              "id": "PHY-03-T016",
+              "title": "Equipotential surfaces"
+            },
+            {
+              "id": "PHY-03-T017",
+              "title": "Electric field from potential"
+            },
+            {
+              "id": "PHY-03-T018",
+              "title": "Electrostatic potential energy"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PHY-03-B002",
+      "title": "Capacitors and Circuits",
+      "units": [
+        {
+          "id": "PHY-03-U004",
+          "title": "Capacitance",
+          "topics": [
+            {
+              "id": "PHY-03-T019",
+              "title": "Parallel-plate capacitance"
+            },
+            {
+              "id": "PHY-03-T020",
+              "title": "Series and parallel capacitors"
+            },
+            {
+              "id": "PHY-03-T021",
+              "title": "Energy stored in an electric field"
+            },
+            {
+              "id": "PHY-03-T022",
+              "title": "Dielectric polarization"
+            },
+            {
+              "id": "PHY-03-T023",
+              "title": "Capacitors with dielectrics"
+            }
+          ]
+        },
+        {
+          "id": "PHY-03-U005",
+          "title": "Direct-current circuits",
+          "topics": [
+            {
+              "id": "PHY-03-T024",
+              "title": "Current and current density"
+            },
+            {
+              "id": "PHY-03-T025",
+              "title": "Resistance and resistivity"
+            },
+            {
+              "id": "PHY-03-T026",
+              "title": "Ohm law and its limits"
+            },
+            {
+              "id": "PHY-03-T027",
+              "title": "Electrical power"
+            },
+            {
+              "id": "PHY-03-T028",
+              "title": "Series and parallel resistors"
+            },
+            {
+              "id": "PHY-03-T029",
+              "title": "Kirchhoff junction and loop rules"
+            },
+            {
+              "id": "PHY-03-T030",
+              "title": "RC charging and discharging"
+            },
+            {
+              "id": "PHY-03-T031",
+              "title": "Ammeters and voltmeters"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PHY-03-B003",
+      "title": "Magnetism",
+      "units": [
+        {
+          "id": "PHY-03-U006",
+          "title": "Magnetic forces",
+          "topics": [
+            {
+              "id": "PHY-03-T032",
+              "title": "Magnetic field and Lorentz force"
+            },
+            {
+              "id": "PHY-03-T033",
+              "title": "Motion of charges in uniform magnetic fields"
+            },
+            {
+              "id": "PHY-03-T034",
+              "title": "Force on a current-carrying wire"
+            },
+            {
+              "id": "PHY-03-T035",
+              "title": "Torque on a current loop"
+            },
+            {
+              "id": "PHY-03-T036",
+              "title": "Magnetic dipole moment"
+            }
+          ]
+        },
+        {
+          "id": "PHY-03-U007",
+          "title": "Magnetic field sources",
+          "topics": [
+            {
+              "id": "PHY-03-T037",
+              "title": "Biot-Savart law"
+            },
+            {
+              "id": "PHY-03-T038",
+              "title": "Fields of straight wires and loops"
+            },
+            {
+              "id": "PHY-03-T039",
+              "title": "Ampere law"
+            },
+            {
+              "id": "PHY-03-T040",
+              "title": "Solenoids and toroids"
+            },
+            {
+              "id": "PHY-03-T041",
+              "title": "Magnetic flux and absence of magnetic monopoles"
+            },
+            {
+              "id": "PHY-03-T042",
+              "title": "Magnetic materials introduction"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PHY-03-B004",
+      "title": "Induction and Electromagnetic Waves",
+      "units": [
+        {
+          "id": "PHY-03-U008",
+          "title": "Induction",
+          "topics": [
+            {
+              "id": "PHY-03-T043",
+              "title": "Faraday law"
+            },
+            {
+              "id": "PHY-03-T044",
+              "title": "Lenz law"
+            },
+            {
+              "id": "PHY-03-T045",
+              "title": "Motional emf"
+            },
+            {
+              "id": "PHY-03-T046",
+              "title": "Self-inductance"
+            },
+            {
+              "id": "PHY-03-T047",
+              "title": "Energy in inductors"
+            },
+            {
+              "id": "PHY-03-T048",
+              "title": "RL transients"
+            },
+            {
+              "id": "PHY-03-T049",
+              "title": "Mutual inductance"
+            }
+          ]
+        },
+        {
+          "id": "PHY-03-U009",
+          "title": "Time-dependent circuits",
+          "topics": [
+            {
+              "id": "PHY-03-T050",
+              "title": "LC oscillations"
+            },
+            {
+              "id": "PHY-03-T051",
+              "title": "Sinusoidal AC and RMS values"
+            },
+            {
+              "id": "PHY-03-T052",
+              "title": "Impedance in RLC circuits"
+            },
+            {
+              "id": "PHY-03-T053",
+              "title": "AC resonance and power factor"
+            },
+            {
+              "id": "PHY-03-T054",
+              "title": "Transformers"
+            }
+          ]
+        },
+        {
+          "id": "PHY-03-U010",
+          "title": "Field synthesis",
+          "topics": [
+            {
+              "id": "PHY-03-T055",
+              "title": "Displacement current concept"
+            },
+            {
+              "id": "PHY-03-T056",
+              "title": "Maxwell equations overview"
+            },
+            {
+              "id": "PHY-03-T057",
+              "title": "Electromagnetic wave speed"
+            },
+            {
+              "id": "PHY-03-T058",
+              "title": "Energy transport by electromagnetic waves"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "prerequisites": {
+    "required": [
+      "FND-04",
+      "PHY-01"
+    ],
+    "recommended": [
+      "MAT-02",
+      "MAT-04"
+    ]
+  }
+}

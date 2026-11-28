@@ -3,14 +3,16 @@
   "title": "Newtonian Mechanics",
   "level": "01",
   "area": "physics",
-  "version": 1,
+  "version": 2,
   "status": "draft",
   "prerequisites": {
     "required": [
       "FND-04"
     ],
     "recommended": [
-      "MAT-01"
+      "MAT-01",
+      "MAT-02",
+      "MAT-03"
     ]
   },
   "blocks": [
@@ -53,6 +55,36 @@
               "title": "Circular motion"
             }
           ]
+        },
+        {
+          "id": "PHY-01-U005",
+          "title": "Reference frames and motion",
+          "topics": [
+            {
+              "id": "PHY-01-T015",
+              "title": "Particle model and reference frames"
+            },
+            {
+              "id": "PHY-01-T016",
+              "title": "Position-time and velocity-time graphs"
+            },
+            {
+              "id": "PHY-01-T017",
+              "title": "Constant acceleration equations"
+            },
+            {
+              "id": "PHY-01-T018",
+              "title": "Motion with variable acceleration"
+            },
+            {
+              "id": "PHY-01-T019",
+              "title": "Relative velocity and Galilean transformation"
+            },
+            {
+              "id": "PHY-01-T020",
+              "title": "Tangential and normal acceleration"
+            }
+          ]
         }
       ]
     },
@@ -81,6 +113,62 @@
               "title": "Free-body diagrams"
             }
           ]
+        },
+        {
+          "id": "PHY-01-U006",
+          "title": "Force models",
+          "topics": [
+            {
+              "id": "PHY-01-T021",
+              "title": "Weight and normal forces"
+            },
+            {
+              "id": "PHY-01-T022",
+              "title": "Tension in ideal strings"
+            },
+            {
+              "id": "PHY-01-T023",
+              "title": "Static and kinetic friction"
+            },
+            {
+              "id": "PHY-01-T024",
+              "title": "Hooke's law"
+            },
+            {
+              "id": "PHY-01-T025",
+              "title": "Linear drag and terminal speed"
+            },
+            {
+              "id": "PHY-01-T026",
+              "title": "Radial force balance"
+            }
+          ]
+        },
+        {
+          "id": "PHY-01-U007",
+          "title": "Applications",
+          "topics": [
+            {
+              "id": "PHY-01-T027",
+              "title": "Inclined planes"
+            },
+            {
+              "id": "PHY-01-T028",
+              "title": "Connected bodies and pulleys"
+            },
+            {
+              "id": "PHY-01-T029",
+              "title": "Static equilibrium of a particle"
+            },
+            {
+              "id": "PHY-01-T030",
+              "title": "Non-inertial frames and apparent forces"
+            },
+            {
+              "id": "PHY-01-T031",
+              "title": "Dimensional checks of equations of motion"
+            }
+          ]
         }
       ]
     },
@@ -107,6 +195,214 @@
             {
               "id": "PHY-01-T014",
               "title": "Conservation of mechanical energy"
+            }
+          ]
+        },
+        {
+          "id": "PHY-01-U008",
+          "title": "Energy methods",
+          "topics": [
+            {
+              "id": "PHY-01-T032",
+              "title": "Work-energy theorem"
+            },
+            {
+              "id": "PHY-01-T033",
+              "title": "Potential energy and reference levels"
+            },
+            {
+              "id": "PHY-01-T034",
+              "title": "Gravitational and elastic potential energy"
+            },
+            {
+              "id": "PHY-01-T035",
+              "title": "Nonconservative work"
+            },
+            {
+              "id": "PHY-01-T036",
+              "title": "Power and efficiency"
+            },
+            {
+              "id": "PHY-01-T037",
+              "title": "Potential-energy diagrams"
+            },
+            {
+              "id": "PHY-01-T038",
+              "title": "Equilibrium and stability from potential energy"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PHY-01-B004",
+      "title": "Momentum and Systems",
+      "units": [
+        {
+          "id": "PHY-01-U009",
+          "title": "Linear momentum",
+          "topics": [
+            {
+              "id": "PHY-01-T039",
+              "title": "Impulse and momentum change"
+            },
+            {
+              "id": "PHY-01-T040",
+              "title": "Conservation of linear momentum"
+            },
+            {
+              "id": "PHY-01-T041",
+              "title": "Center-of-mass motion"
+            },
+            {
+              "id": "PHY-01-T042",
+              "title": "Internal and external forces"
+            },
+            {
+              "id": "PHY-01-T043",
+              "title": "Recoil and explosions"
+            }
+          ]
+        },
+        {
+          "id": "PHY-01-U010",
+          "title": "Collisions",
+          "topics": [
+            {
+              "id": "PHY-01-T044",
+              "title": "Elastic collisions in one dimension"
+            },
+            {
+              "id": "PHY-01-T045",
+              "title": "Inelastic and perfectly inelastic collisions"
+            },
+            {
+              "id": "PHY-01-T046",
+              "title": "Collisions in two dimensions"
+            },
+            {
+              "id": "PHY-01-T047",
+              "title": "Center-of-mass frame"
+            },
+            {
+              "id": "PHY-01-T048",
+              "title": "Coefficient of restitution"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PHY-01-B005",
+      "title": "Rotational Mechanics",
+      "units": [
+        {
+          "id": "PHY-01-U011",
+          "title": "Rotation kinematics",
+          "topics": [
+            {
+              "id": "PHY-01-T049",
+              "title": "Angular displacement and velocity"
+            },
+            {
+              "id": "PHY-01-T050",
+              "title": "Angular acceleration"
+            },
+            {
+              "id": "PHY-01-T051",
+              "title": "Relations between angular and linear motion"
+            }
+          ]
+        },
+        {
+          "id": "PHY-01-U012",
+          "title": "Rigid-body dynamics",
+          "topics": [
+            {
+              "id": "PHY-01-T052",
+              "title": "Moment of inertia"
+            },
+            {
+              "id": "PHY-01-T053",
+              "title": "Parallel-axis theorem"
+            },
+            {
+              "id": "PHY-01-T054",
+              "title": "Torque"
+            },
+            {
+              "id": "PHY-01-T055",
+              "title": "Rotational equation of motion"
+            },
+            {
+              "id": "PHY-01-T056",
+              "title": "Rotational kinetic energy"
+            },
+            {
+              "id": "PHY-01-T057",
+              "title": "Rolling without slipping"
+            },
+            {
+              "id": "PHY-01-T058",
+              "title": "Static equilibrium of rigid bodies"
+            }
+          ]
+        },
+        {
+          "id": "PHY-01-U013",
+          "title": "Angular momentum",
+          "topics": [
+            {
+              "id": "PHY-01-T059",
+              "title": "Angular momentum of a particle"
+            },
+            {
+              "id": "PHY-01-T060",
+              "title": "Angular momentum of a rigid body about a fixed axis"
+            },
+            {
+              "id": "PHY-01-T061",
+              "title": "External torque and angular momentum"
+            },
+            {
+              "id": "PHY-01-T062",
+              "title": "Conservation of angular momentum"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PHY-01-B006",
+      "title": "Gravitation",
+      "units": [
+        {
+          "id": "PHY-01-U014",
+          "title": "Newtonian gravity",
+          "topics": [
+            {
+              "id": "PHY-01-T063",
+              "title": "Universal gravitation"
+            },
+            {
+              "id": "PHY-01-T064",
+              "title": "Gravitational field and potential"
+            },
+            {
+              "id": "PHY-01-T065",
+              "title": "Escape speed"
+            },
+            {
+              "id": "PHY-01-T066",
+              "title": "Circular orbits"
+            },
+            {
+              "id": "PHY-01-T067",
+              "title": "Kepler's laws"
+            },
+            {
+              "id": "PHY-01-T068",
+              "title": "Energy of bound and unbound orbits"
             }
           ]
         }

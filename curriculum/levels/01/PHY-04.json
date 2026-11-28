@@ -1,0 +1,249 @@
+{
+  "id": "PHY-04",
+  "title": "Thermal Physics",
+  "level": "01",
+  "area": "physics",
+  "version": 1,
+  "status": "draft",
+  "blocks": [
+    {
+      "id": "PHY-04-B001",
+      "title": "Temperature and Thermal Properties",
+      "units": [
+        {
+          "id": "PHY-04-U001",
+          "title": "Thermal variables",
+          "topics": [
+            {
+              "id": "PHY-04-T001",
+              "title": "Thermal equilibrium and zeroth law"
+            },
+            {
+              "id": "PHY-04-T002",
+              "title": "Temperature scales"
+            },
+            {
+              "id": "PHY-04-T003",
+              "title": "Thermometers and calibration"
+            },
+            {
+              "id": "PHY-04-T004",
+              "title": "Thermal expansion of solids and liquids"
+            },
+            {
+              "id": "PHY-04-T005",
+              "title": "Equation of state of an ideal gas"
+            }
+          ]
+        },
+        {
+          "id": "PHY-04-U002",
+          "title": "Heat and phase changes",
+          "topics": [
+            {
+              "id": "PHY-04-T006",
+              "title": "Heat capacity and specific heat"
+            },
+            {
+              "id": "PHY-04-T007",
+              "title": "Calorimetry"
+            },
+            {
+              "id": "PHY-04-T008",
+              "title": "Latent heat and phase transitions"
+            },
+            {
+              "id": "PHY-04-T009",
+              "title": "Thermal conduction"
+            },
+            {
+              "id": "PHY-04-T010",
+              "title": "Convection"
+            },
+            {
+              "id": "PHY-04-T011",
+              "title": "Thermal radiation and Stefan-Boltzmann law"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PHY-04-B002",
+      "title": "Molecular Picture of Matter",
+      "units": [
+        {
+          "id": "PHY-04-U003",
+          "title": "Ideal gas model",
+          "topics": [
+            {
+              "id": "PHY-04-T012",
+              "title": "Microscopic assumptions of the ideal gas"
+            },
+            {
+              "id": "PHY-04-T013",
+              "title": "Pressure from molecular motion"
+            },
+            {
+              "id": "PHY-04-T014",
+              "title": "Mean translational kinetic energy"
+            },
+            {
+              "id": "PHY-04-T015",
+              "title": "Root-mean-square speed"
+            },
+            {
+              "id": "PHY-04-T016",
+              "title": "Mean free path"
+            },
+            {
+              "id": "PHY-04-T017",
+              "title": "Equipartition introduction"
+            },
+            {
+              "id": "PHY-04-T018",
+              "title": "Limitations of the ideal gas model"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PHY-04-B003",
+      "title": "Thermodynamic Energy",
+      "units": [
+        {
+          "id": "PHY-04-U004",
+          "title": "Systems and processes",
+          "topics": [
+            {
+              "id": "PHY-04-T019",
+              "title": "System, surroundings and boundary"
+            },
+            {
+              "id": "PHY-04-T020",
+              "title": "State variables and equilibrium"
+            },
+            {
+              "id": "PHY-04-T021",
+              "title": "Quasistatic processes"
+            },
+            {
+              "id": "PHY-04-T022",
+              "title": "Pressure-volume work"
+            },
+            {
+              "id": "PHY-04-T023",
+              "title": "Internal energy"
+            },
+            {
+              "id": "PHY-04-T024",
+              "title": "First law and sign conventions"
+            }
+          ]
+        },
+        {
+          "id": "PHY-04-U005",
+          "title": "Ideal gas processes",
+          "topics": [
+            {
+              "id": "PHY-04-T025",
+              "title": "Isochoric process"
+            },
+            {
+              "id": "PHY-04-T026",
+              "title": "Isobaric process"
+            },
+            {
+              "id": "PHY-04-T027",
+              "title": "Isothermal process"
+            },
+            {
+              "id": "PHY-04-T028",
+              "title": "Adiabatic process"
+            },
+            {
+              "id": "PHY-04-T029",
+              "title": "Heat capacities at constant pressure and volume"
+            },
+            {
+              "id": "PHY-04-T030",
+              "title": "Reversible adiabatic relations"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PHY-04-B004",
+      "title": "Entropy and Thermal Machines",
+      "units": [
+        {
+          "id": "PHY-04-U006",
+          "title": "Second law",
+          "topics": [
+            {
+              "id": "PHY-04-T031",
+              "title": "Spontaneous heat flow"
+            },
+            {
+              "id": "PHY-04-T032",
+              "title": "Reversible and irreversible processes"
+            },
+            {
+              "id": "PHY-04-T033",
+              "title": "Kelvin-Planck and Clausius statements"
+            },
+            {
+              "id": "PHY-04-T034",
+              "title": "Entropy change for reversible heat transfer"
+            },
+            {
+              "id": "PHY-04-T035",
+              "title": "Entropy changes of ideal gases"
+            },
+            {
+              "id": "PHY-04-T036",
+              "title": "Entropy production and isolated systems"
+            }
+          ]
+        },
+        {
+          "id": "PHY-04-U007",
+          "title": "Cycles",
+          "topics": [
+            {
+              "id": "PHY-04-T037",
+              "title": "Heat engines and efficiency"
+            },
+            {
+              "id": "PHY-04-T038",
+              "title": "Refrigerators and heat pumps"
+            },
+            {
+              "id": "PHY-04-T039",
+              "title": "Carnot cycle and efficiency bound"
+            },
+            {
+              "id": "PHY-04-T040",
+              "title": "Otto cycle introduction"
+            },
+            {
+              "id": "PHY-04-T041",
+              "title": "Thermodynamic interpretation of energy quality"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "prerequisites": {
+    "required": [
+      "FND-04"
+    ],
+    "recommended": [
+      "PHY-01",
+      "MAT-02"
+    ]
+  }
+}

@@ -1,6 +1,6 @@
 # Physics Roadmap
 
-From fundamentals to research. An open-learning tracker for physics, starting with a development preview (v0.6.0).
+From fundamentals to research. An open-learning tracker for physics, starting with a development preview (v0.7.0).
 
 ## Run locally
 
@@ -66,3 +66,7 @@ The CI workflow uses `npm ci` and requires a committed `package-lock.json`. Depl
 ## v0.6.0 — Level 00 foundations
 
 The five Level 00 courses are now available as draft syllabi. Existing topic IDs are unchanged. See [curriculum design notes](docs/CURRICULUM.md). The Level 01 courses remain previews. The Vitest command is scoped to `tests/` to avoid collecting the separate Node.js curriculum tests.
+
+## v0.7.0 — Introductory Physics
+
+All twelve Level 01 courses now have original draft syllabi; the three existing course previews are expanded without changing previous IDs or titles. Level 00 is unchanged. Existing paths have been expanded; personal custom paths and storage are unchanged. See [curriculum design notes](docs/CURRICULUM.md).

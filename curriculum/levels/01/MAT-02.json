@@ -1,0 +1,324 @@
+{
+  "id": "MAT-02",
+  "title": "Integral Calculus",
+  "level": "01",
+  "area": "mathematics",
+  "version": 1,
+  "status": "draft",
+  "blocks": [
+    {
+      "id": "MAT-02-B001",
+      "title": "Integral Foundations",
+      "units": [
+        {
+          "id": "MAT-02-U001",
+          "title": "Antiderivatives",
+          "topics": [
+            {
+              "id": "MAT-02-T001",
+              "title": "Families of antiderivatives"
+            },
+            {
+              "id": "MAT-02-T002",
+              "title": "Indefinite integrals and constants"
+            },
+            {
+              "id": "MAT-02-T003",
+              "title": "Initial value conditions"
+            },
+            {
+              "id": "MAT-02-T004",
+              "title": "Elementary antiderivative rules"
+            }
+          ]
+        },
+        {
+          "id": "MAT-02-U002",
+          "title": "Definite integration",
+          "topics": [
+            {
+              "id": "MAT-02-T005",
+              "title": "Signed area"
+            },
+            {
+              "id": "MAT-02-T006",
+              "title": "Riemann sums"
+            },
+            {
+              "id": "MAT-02-T007",
+              "title": "Definite integral properties"
+            },
+            {
+              "id": "MAT-02-T008",
+              "title": "Fundamental theorem of calculus"
+            },
+            {
+              "id": "MAT-02-T009",
+              "title": "Average value of a function"
+            },
+            {
+              "id": "MAT-02-T010",
+              "title": "Differentiation of integrals with variable endpoints"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "MAT-02-B002",
+      "title": "Integration Methods",
+      "units": [
+        {
+          "id": "MAT-02-U003",
+          "title": "Substitution and parts",
+          "topics": [
+            {
+              "id": "MAT-02-T011",
+              "title": "Change of variable in indefinite integrals"
+            },
+            {
+              "id": "MAT-02-T012",
+              "title": "Change of variable in definite integrals"
+            },
+            {
+              "id": "MAT-02-T013",
+              "title": "Integration by parts"
+            },
+            {
+              "id": "MAT-02-T014",
+              "title": "Repeated integration by parts"
+            }
+          ]
+        },
+        {
+          "id": "MAT-02-U004",
+          "title": "Special integrands",
+          "topics": [
+            {
+              "id": "MAT-02-T015",
+              "title": "Trigonometric powers and products"
+            },
+            {
+              "id": "MAT-02-T016",
+              "title": "Trigonometric substitution"
+            },
+            {
+              "id": "MAT-02-T017",
+              "title": "Partial fraction decomposition"
+            },
+            {
+              "id": "MAT-02-T018",
+              "title": "Integrals involving radicals"
+            },
+            {
+              "id": "MAT-02-T019",
+              "title": "Recognizing non-elementary antiderivatives"
+            }
+          ]
+        },
+        {
+          "id": "MAT-02-U005",
+          "title": "Improper integrals",
+          "topics": [
+            {
+              "id": "MAT-02-T020",
+              "title": "Infinite integration intervals"
+            },
+            {
+              "id": "MAT-02-T021",
+              "title": "Unbounded integrands"
+            },
+            {
+              "id": "MAT-02-T022",
+              "title": "Convergence by comparison"
+            },
+            {
+              "id": "MAT-02-T023",
+              "title": "Absolute convergence of improper integrals"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "MAT-02-B003",
+      "title": "Applications of Integration",
+      "units": [
+        {
+          "id": "MAT-02-U006",
+          "title": "Geometry",
+          "topics": [
+            {
+              "id": "MAT-02-T024",
+              "title": "Area between curves"
+            },
+            {
+              "id": "MAT-02-T025",
+              "title": "Volumes by cross sections"
+            },
+            {
+              "id": "MAT-02-T026",
+              "title": "Volumes by cylindrical shells"
+            },
+            {
+              "id": "MAT-02-T027",
+              "title": "Arc length"
+            },
+            {
+              "id": "MAT-02-T028",
+              "title": "Surface area of revolution"
+            }
+          ]
+        },
+        {
+          "id": "MAT-02-U007",
+          "title": "Physical quantities",
+          "topics": [
+            {
+              "id": "MAT-02-T029",
+              "title": "Displacement from velocity"
+            },
+            {
+              "id": "MAT-02-T030",
+              "title": "Work by a variable force"
+            },
+            {
+              "id": "MAT-02-T031",
+              "title": "Mass from a density distribution"
+            },
+            {
+              "id": "MAT-02-T032",
+              "title": "First moments and center of mass"
+            },
+            {
+              "id": "MAT-02-T033",
+              "title": "Continuous hydrostatic force"
+            },
+            {
+              "id": "MAT-02-T034",
+              "title": "Accumulated flux in one dimension"
+            }
+          ]
+        },
+        {
+          "id": "MAT-02-U008",
+          "title": "Numerical integration",
+          "topics": [
+            {
+              "id": "MAT-02-T035",
+              "title": "Midpoint quadrature"
+            },
+            {
+              "id": "MAT-02-T036",
+              "title": "Trapezoidal quadrature"
+            },
+            {
+              "id": "MAT-02-T037",
+              "title": "Simpson quadrature"
+            },
+            {
+              "id": "MAT-02-T038",
+              "title": "Quadrature error and convergence"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "MAT-02-B004",
+      "title": "Sequences and Series",
+      "units": [
+        {
+          "id": "MAT-02-U009",
+          "title": "Infinite sequences",
+          "topics": [
+            {
+              "id": "MAT-02-T039",
+              "title": "Convergence of sequences"
+            },
+            {
+              "id": "MAT-02-T040",
+              "title": "Monotone bounded sequences"
+            },
+            {
+              "id": "MAT-02-T041",
+              "title": "Geometric sequences"
+            }
+          ]
+        },
+        {
+          "id": "MAT-02-U010",
+          "title": "Series convergence",
+          "topics": [
+            {
+              "id": "MAT-02-T042",
+              "title": "Partial sums"
+            },
+            {
+              "id": "MAT-02-T043",
+              "title": "Geometric series"
+            },
+            {
+              "id": "MAT-02-T044",
+              "title": "Telescoping series"
+            },
+            {
+              "id": "MAT-02-T045",
+              "title": "Integral test"
+            },
+            {
+              "id": "MAT-02-T046",
+              "title": "Comparison tests"
+            },
+            {
+              "id": "MAT-02-T047",
+              "title": "Ratio and root tests"
+            },
+            {
+              "id": "MAT-02-T048",
+              "title": "Alternating series"
+            },
+            {
+              "id": "MAT-02-T049",
+              "title": "Absolute and conditional convergence"
+            }
+          ]
+        },
+        {
+          "id": "MAT-02-U011",
+          "title": "Power series",
+          "topics": [
+            {
+              "id": "MAT-02-T050",
+              "title": "Radius of convergence"
+            },
+            {
+              "id": "MAT-02-T051",
+              "title": "Endpoint convergence"
+            },
+            {
+              "id": "MAT-02-T052",
+              "title": "Termwise differentiation and integration"
+            },
+            {
+              "id": "MAT-02-T053",
+              "title": "Taylor and Maclaurin series"
+            },
+            {
+              "id": "MAT-02-T054",
+              "title": "Remainder bounds and truncation"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "prerequisites": {
+    "required": [
+      "MAT-01"
+    ],
+    "recommended": [
+      "FND-03"
+    ]
+  }
+}

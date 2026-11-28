@@ -1,0 +1,273 @@
+{
+  "id": "CHM-01",
+  "title": "Chemistry for Physicists",
+  "level": "01",
+  "area": "chemistry",
+  "version": 1,
+  "status": "draft",
+  "blocks": [
+    {
+      "id": "CHM-01-B001",
+      "title": "Atomic and Molecular Foundations",
+      "units": [
+        {
+          "id": "CHM-01-U001",
+          "title": "Atomic structure",
+          "topics": [
+            {
+              "id": "CHM-01-T001",
+              "title": "Isotopes and atomic mass"
+            },
+            {
+              "id": "CHM-01-T002",
+              "title": "Moles and Avogadro constant"
+            },
+            {
+              "id": "CHM-01-T003",
+              "title": "Electronic configurations"
+            },
+            {
+              "id": "CHM-01-T004",
+              "title": "Periodic trends"
+            },
+            {
+              "id": "CHM-01-T005",
+              "title": "Ionization energy and electron affinity"
+            }
+          ]
+        },
+        {
+          "id": "CHM-01-U002",
+          "title": "Chemical bonding",
+          "topics": [
+            {
+              "id": "CHM-01-T006",
+              "title": "Ionic and covalent bonding"
+            },
+            {
+              "id": "CHM-01-T007",
+              "title": "Lewis structures and formal charge"
+            },
+            {
+              "id": "CHM-01-T008",
+              "title": "Molecular geometry"
+            },
+            {
+              "id": "CHM-01-T009",
+              "title": "Polarity and dipole moments"
+            },
+            {
+              "id": "CHM-01-T010",
+              "title": "Intermolecular interactions"
+            },
+            {
+              "id": "CHM-01-T011",
+              "title": "Metallic bonding"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CHM-01-B002",
+      "title": "Chemical Quantities and Reactions",
+      "units": [
+        {
+          "id": "CHM-01-U003",
+          "title": "Stoichiometry",
+          "topics": [
+            {
+              "id": "CHM-01-T012",
+              "title": "Chemical formulae and molar mass"
+            },
+            {
+              "id": "CHM-01-T013",
+              "title": "Balanced chemical equations"
+            },
+            {
+              "id": "CHM-01-T014",
+              "title": "Limiting reactants"
+            },
+            {
+              "id": "CHM-01-T015",
+              "title": "Reaction yield"
+            },
+            {
+              "id": "CHM-01-T016",
+              "title": "Solution concentrations"
+            },
+            {
+              "id": "CHM-01-T017",
+              "title": "Dilution and preparation of solutions"
+            }
+          ]
+        },
+        {
+          "id": "CHM-01-U004",
+          "title": "Reaction types",
+          "topics": [
+            {
+              "id": "CHM-01-T018",
+              "title": "Acid-base reactions"
+            },
+            {
+              "id": "CHM-01-T019",
+              "title": "Oxidation numbers"
+            },
+            {
+              "id": "CHM-01-T020",
+              "title": "Redox balancing"
+            },
+            {
+              "id": "CHM-01-T021",
+              "title": "Precipitation and solubility"
+            },
+            {
+              "id": "CHM-01-T022",
+              "title": "Net ionic equations"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CHM-01-B003",
+      "title": "States and Energetics",
+      "units": [
+        {
+          "id": "CHM-01-U005",
+          "title": "Matter and solutions",
+          "topics": [
+            {
+              "id": "CHM-01-T023",
+              "title": "Gas mixtures and partial pressures"
+            },
+            {
+              "id": "CHM-01-T024",
+              "title": "Liquid properties"
+            },
+            {
+              "id": "CHM-01-T025",
+              "title": "Crystal and amorphous solids"
+            },
+            {
+              "id": "CHM-01-T026",
+              "title": "Phase diagrams"
+            },
+            {
+              "id": "CHM-01-T027",
+              "title": "Solution formation"
+            },
+            {
+              "id": "CHM-01-T028",
+              "title": "Colligative properties"
+            }
+          ]
+        },
+        {
+          "id": "CHM-01-U006",
+          "title": "Chemical thermodynamics",
+          "topics": [
+            {
+              "id": "CHM-01-T029",
+              "title": "Reaction enthalpy"
+            },
+            {
+              "id": "CHM-01-T030",
+              "title": "Hess law"
+            },
+            {
+              "id": "CHM-01-T031",
+              "title": "Standard formation enthalpy"
+            },
+            {
+              "id": "CHM-01-T032",
+              "title": "Chemical entropy"
+            },
+            {
+              "id": "CHM-01-T033",
+              "title": "Gibbs energy and spontaneity"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CHM-01-B004",
+      "title": "Chemical Equilibrium and Kinetics",
+      "units": [
+        {
+          "id": "CHM-01-U007",
+          "title": "Equilibrium",
+          "topics": [
+            {
+              "id": "CHM-01-T034",
+              "title": "Mass-action expression"
+            },
+            {
+              "id": "CHM-01-T035",
+              "title": "Equilibrium constants and reaction quotient"
+            },
+            {
+              "id": "CHM-01-T036",
+              "title": "Le Chatelier principle"
+            },
+            {
+              "id": "CHM-01-T037",
+              "title": "Acid dissociation and pH"
+            },
+            {
+              "id": "CHM-01-T038",
+              "title": "Buffers"
+            },
+            {
+              "id": "CHM-01-T039",
+              "title": "Solubility product"
+            }
+          ]
+        },
+        {
+          "id": "CHM-01-U008",
+          "title": "Kinetics and electrochemistry",
+          "topics": [
+            {
+              "id": "CHM-01-T040",
+              "title": "Reaction rates and rate laws"
+            },
+            {
+              "id": "CHM-01-T041",
+              "title": "Reaction order"
+            },
+            {
+              "id": "CHM-01-T042",
+              "title": "Arrhenius temperature dependence"
+            },
+            {
+              "id": "CHM-01-T043",
+              "title": "Catalysis"
+            },
+            {
+              "id": "CHM-01-T044",
+              "title": "Galvanic cells"
+            },
+            {
+              "id": "CHM-01-T045",
+              "title": "Electrode potentials"
+            },
+            {
+              "id": "CHM-01-T046",
+              "title": "Nernst equation introduction"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "prerequisites": {
+    "required": [],
+    "recommended": [
+      "FND-01",
+      "FND-04"
+    ]
+  }
+}

@@ -10,8 +10,17 @@
       "FND-04",
       "FND-05",
       "MAT-01",
+      "MAT-02",
+      "MAT-03",
+      "MAT-04",
       "PHY-01",
-      "CMP-01"
+      "PHY-02",
+      "PHY-03",
+      "PHY-04",
+      "PHY-05",
+      "CMP-01",
+      "EXP-01",
+      "CHM-01"
     ]
   },
   {
@@ -20,8 +29,17 @@
     "description": "Review the core undergraduate topics currently available.",
     "courseIds": [
       "MAT-01",
+      "MAT-02",
+      "MAT-03",
+      "MAT-04",
       "PHY-01",
-      "CMP-01"
+      "PHY-02",
+      "PHY-03",
+      "PHY-04",
+      "PHY-05",
+      "CMP-01",
+      "EXP-01",
+      "CHM-01"
     ]
   },
   {
@@ -35,7 +53,15 @@
       "FND-04",
       "FND-05",
       "MAT-01",
-      "PHY-01"
+      "MAT-02",
+      "MAT-03",
+      "MAT-04",
+      "PHY-01",
+      "PHY-02",
+      "PHY-03",
+      "PHY-04",
+      "CMP-01",
+      "EXP-01"
     ]
   },
   {
@@ -46,8 +72,16 @@
       "FND-01",
       "FND-03",
       "FND-05",
+      "FND-04",
       "MAT-01",
-      "CMP-01"
+      "MAT-02",
+      "MAT-03",
+      "MAT-04",
+      "CMP-01",
+      "PHY-01",
+      "PHY-02",
+      "PHY-03",
+      "PHY-04"
     ]
   }
 ]

@@ -3,12 +3,14 @@
   "title": "Differential Calculus",
   "level": "01",
   "area": "mathematics",
-  "version": 2,
+  "version": 3,
   "status": "draft",
   "prerequisites": {
-    "required": [],
-    "recommended": [
+    "required": [
       "FND-03"
+    ],
+    "recommended": [
+      "FND-05"
     ]
   },
   "blocks": [
@@ -31,6 +33,62 @@
             {
               "id": "MAT-01-T003",
               "title": "Continuity"
+            }
+          ]
+        },
+        {
+          "id": "MAT-01-U003",
+          "title": "Limit techniques",
+          "topics": [
+            {
+              "id": "MAT-01-T008",
+              "title": "Limit laws and algebraic simplification"
+            },
+            {
+              "id": "MAT-01-T009",
+              "title": "Limits of rational functions"
+            },
+            {
+              "id": "MAT-01-T010",
+              "title": "Squeeze theorem"
+            },
+            {
+              "id": "MAT-01-T011",
+              "title": "Trigonometric limits"
+            },
+            {
+              "id": "MAT-01-T012",
+              "title": "Infinite limits and vertical asymptotes"
+            },
+            {
+              "id": "MAT-01-T013",
+              "title": "Limits at infinity and horizontal asymptotes"
+            }
+          ]
+        },
+        {
+          "id": "MAT-01-U004",
+          "title": "Continuity on intervals",
+          "topics": [
+            {
+              "id": "MAT-01-T014",
+              "title": "Continuity of composite functions"
+            },
+            {
+              "id": "MAT-01-T015",
+              "title": "Removable and jump discontinuities"
+            },
+            {
+              "id": "MAT-01-T016",
+              "title": "Intermediate value theorem"
+            },
+            {
+              "id": "MAT-01-T017",
+              "title": "Extreme value theorem"
+            },
+            {
+              "id": "MAT-01-T018",
+              "title": "Epsilon-delta definition of a finite limit"
             }
           ]
         }
@@ -59,6 +117,144 @@
             {
               "id": "MAT-01-T007",
               "title": "Taylor approximations"
+            }
+          ]
+        },
+        {
+          "id": "MAT-01-U005",
+          "title": "Differentiation rules",
+          "topics": [
+            {
+              "id": "MAT-01-T019",
+              "title": "Power rule"
+            },
+            {
+              "id": "MAT-01-T020",
+              "title": "Derivatives of trigonometric functions"
+            },
+            {
+              "id": "MAT-01-T021",
+              "title": "Derivatives of exponentials and logarithms"
+            },
+            {
+              "id": "MAT-01-T022",
+              "title": "Derivatives of inverse functions"
+            },
+            {
+              "id": "MAT-01-T023",
+              "title": "Inverse trigonometric derivatives"
+            },
+            {
+              "id": "MAT-01-T024",
+              "title": "Implicit differentiation"
+            },
+            {
+              "id": "MAT-01-T025",
+              "title": "Logarithmic differentiation"
+            },
+            {
+              "id": "MAT-01-T026",
+              "title": "Higher-order derivatives"
+            }
+          ]
+        },
+        {
+          "id": "MAT-01-U006",
+          "title": "Differential quantities",
+          "topics": [
+            {
+              "id": "MAT-01-T027",
+              "title": "Tangent and normal lines"
+            },
+            {
+              "id": "MAT-01-T028",
+              "title": "Differentials and linearization"
+            },
+            {
+              "id": "MAT-01-T029",
+              "title": "Related rates"
+            },
+            {
+              "id": "MAT-01-T030",
+              "title": "Velocity and acceleration as derivatives"
+            },
+            {
+              "id": "MAT-01-T031",
+              "title": "Sensitivity to parameter changes"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "MAT-01-B003",
+      "title": "Applications of Derivatives",
+      "units": [
+        {
+          "id": "MAT-01-U007",
+          "title": "Qualitative analysis",
+          "topics": [
+            {
+              "id": "MAT-01-T032",
+              "title": "Critical points"
+            },
+            {
+              "id": "MAT-01-T033",
+              "title": "Rolle's theorem"
+            },
+            {
+              "id": "MAT-01-T034",
+              "title": "Mean value theorem"
+            },
+            {
+              "id": "MAT-01-T035",
+              "title": "Increasing and decreasing intervals"
+            },
+            {
+              "id": "MAT-01-T036",
+              "title": "First derivative test"
+            },
+            {
+              "id": "MAT-01-T037",
+              "title": "Concavity and inflection points"
+            },
+            {
+              "id": "MAT-01-T038",
+              "title": "Second derivative test"
+            },
+            {
+              "id": "MAT-01-T039",
+              "title": "Curve sketching"
+            }
+          ]
+        },
+        {
+          "id": "MAT-01-U008",
+          "title": "Optimization and approximations",
+          "topics": [
+            {
+              "id": "MAT-01-T040",
+              "title": "Constrained one-variable optimization"
+            },
+            {
+              "id": "MAT-01-T041",
+              "title": "Optimization with boundary points"
+            },
+            {
+              "id": "MAT-01-T042",
+              "title": "Newton's root-finding iteration"
+            },
+            {
+              "id": "MAT-01-T043",
+              "title": "Indeterminate forms and L'Hopital's rule"
+            },
+            {
+              "id": "MAT-01-T044",
+              "title": "Small-angle expansions"
+            },
+            {
+              "id": "MAT-01-T045",
+              "title": "Taylor polynomial remainder estimates"
             }
           ]
         }

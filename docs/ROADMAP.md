@@ -42,5 +42,6 @@
 
 ## Phase 07 — Curriculum expansion
 - [x] Level 00 foundation drafts (v0.6.0)
-- [ ] Academic review and full Level 01 curricula
+- [x] Level 01 draft curricula (v0.7.0)
+- [ ] Academic review of Levels 00–01
 - [ ] Levels 02–05 and release review

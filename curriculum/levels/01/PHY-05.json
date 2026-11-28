@@ -1,0 +1,214 @@
+{
+  "id": "PHY-05",
+  "title": "Introductory Optics",
+  "level": "01",
+  "area": "physics",
+  "version": 1,
+  "status": "draft",
+  "blocks": [
+    {
+      "id": "PHY-05-B001",
+      "title": "Light and Ray Optics",
+      "units": [
+        {
+          "id": "PHY-05-U001",
+          "title": "Light propagation",
+          "topics": [
+            {
+              "id": "PHY-05-T001",
+              "title": "Speed and refractive index"
+            },
+            {
+              "id": "PHY-05-T002",
+              "title": "Ray approximation"
+            },
+            {
+              "id": "PHY-05-T003",
+              "title": "Reflection law"
+            },
+            {
+              "id": "PHY-05-T004",
+              "title": "Snell refraction law"
+            },
+            {
+              "id": "PHY-05-T005",
+              "title": "Total internal reflection"
+            },
+            {
+              "id": "PHY-05-T006",
+              "title": "Dispersion and prisms"
+            }
+          ]
+        },
+        {
+          "id": "PHY-05-U002",
+          "title": "Image formation",
+          "topics": [
+            {
+              "id": "PHY-05-T007",
+              "title": "Plane mirror images"
+            },
+            {
+              "id": "PHY-05-T008",
+              "title": "Spherical mirrors and sign conventions"
+            },
+            {
+              "id": "PHY-05-T009",
+              "title": "Thin lenses and focal length"
+            },
+            {
+              "id": "PHY-05-T010",
+              "title": "Lens equation and magnification"
+            },
+            {
+              "id": "PHY-05-T011",
+              "title": "Ray tracing for compound systems"
+            },
+            {
+              "id": "PHY-05-T012",
+              "title": "Eye and vision correction"
+            },
+            {
+              "id": "PHY-05-T013",
+              "title": "Microscopes and telescopes"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PHY-05-B002",
+      "title": "Wave Optics",
+      "units": [
+        {
+          "id": "PHY-05-U003",
+          "title": "Interference",
+          "topics": [
+            {
+              "id": "PHY-05-T014",
+              "title": "Optical path length"
+            },
+            {
+              "id": "PHY-05-T015",
+              "title": "Temporal and spatial coherence introduction"
+            },
+            {
+              "id": "PHY-05-T016",
+              "title": "Two-slit interference"
+            },
+            {
+              "id": "PHY-05-T017",
+              "title": "Thin-film interference"
+            },
+            {
+              "id": "PHY-05-T018",
+              "title": "Michelson interferometer principle"
+            }
+          ]
+        },
+        {
+          "id": "PHY-05-U004",
+          "title": "Diffraction",
+          "topics": [
+            {
+              "id": "PHY-05-T019",
+              "title": "Huygens construction"
+            },
+            {
+              "id": "PHY-05-T020",
+              "title": "Single-slit diffraction"
+            },
+            {
+              "id": "PHY-05-T021",
+              "title": "Multiple-slit interference"
+            },
+            {
+              "id": "PHY-05-T022",
+              "title": "Diffraction grating"
+            },
+            {
+              "id": "PHY-05-T023",
+              "title": "Circular-aperture diffraction"
+            },
+            {
+              "id": "PHY-05-T024",
+              "title": "Rayleigh resolution criterion"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PHY-05-B003",
+      "title": "Polarization and Optical Measurements",
+      "units": [
+        {
+          "id": "PHY-05-U005",
+          "title": "Polarization",
+          "topics": [
+            {
+              "id": "PHY-05-T025",
+              "title": "Linear polarization"
+            },
+            {
+              "id": "PHY-05-T026",
+              "title": "Malus law"
+            },
+            {
+              "id": "PHY-05-T027",
+              "title": "Polarization by reflection"
+            },
+            {
+              "id": "PHY-05-T028",
+              "title": "Brewster angle"
+            },
+            {
+              "id": "PHY-05-T029",
+              "title": "Circular and elliptical polarization introduction"
+            },
+            {
+              "id": "PHY-05-T030",
+              "title": "Birefringence and wave plates introduction"
+            }
+          ]
+        },
+        {
+          "id": "PHY-05-U006",
+          "title": "Optical quantities",
+          "topics": [
+            {
+              "id": "PHY-05-T031",
+              "title": "Radiant power and irradiance"
+            },
+            {
+              "id": "PHY-05-T032",
+              "title": "Transmission and reflection coefficients"
+            },
+            {
+              "id": "PHY-05-T033",
+              "title": "Absorption and Beer-Lambert relation"
+            },
+            {
+              "id": "PHY-05-T034",
+              "title": "Spectral resolution"
+            },
+            {
+              "id": "PHY-05-T035",
+              "title": "Basic optical alignment and sources of error"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "prerequisites": {
+    "required": [
+      "FND-02",
+      "PHY-02"
+    ],
+    "recommended": [
+      "PHY-03",
+      "MAT-01"
+    ]
+  }
+}

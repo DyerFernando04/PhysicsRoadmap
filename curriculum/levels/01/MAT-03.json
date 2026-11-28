@@ -1,0 +1,291 @@
+{
+  "id": "MAT-03",
+  "title": "Linear Algebra I",
+  "level": "01",
+  "area": "mathematics",
+  "version": 1,
+  "status": "draft",
+  "blocks": [
+    {
+      "id": "MAT-03-B001",
+      "title": "Linear Systems and Matrices",
+      "units": [
+        {
+          "id": "MAT-03-U001",
+          "title": "Linear systems",
+          "topics": [
+            {
+              "id": "MAT-03-T001",
+              "title": "Linear equations in matrix form"
+            },
+            {
+              "id": "MAT-03-T002",
+              "title": "Gaussian elimination"
+            },
+            {
+              "id": "MAT-03-T003",
+              "title": "Row echelon forms"
+            },
+            {
+              "id": "MAT-03-T004",
+              "title": "Reduced row echelon forms"
+            },
+            {
+              "id": "MAT-03-T005",
+              "title": "Pivot and free variables"
+            },
+            {
+              "id": "MAT-03-T006",
+              "title": "Consistency and solution sets"
+            },
+            {
+              "id": "MAT-03-T007",
+              "title": "Homogeneous systems"
+            }
+          ]
+        },
+        {
+          "id": "MAT-03-U002",
+          "title": "Matrix algebra",
+          "topics": [
+            {
+              "id": "MAT-03-T008",
+              "title": "Matrix addition and multiplication"
+            },
+            {
+              "id": "MAT-03-T009",
+              "title": "Transpose"
+            },
+            {
+              "id": "MAT-03-T010",
+              "title": "Identity and inverse matrices"
+            },
+            {
+              "id": "MAT-03-T011",
+              "title": "Elementary matrices"
+            },
+            {
+              "id": "MAT-03-T012",
+              "title": "LU factorization"
+            },
+            {
+              "id": "MAT-03-T013",
+              "title": "Rank of a matrix"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "MAT-03-B002",
+      "title": "Vector Spaces and Linear Maps",
+      "units": [
+        {
+          "id": "MAT-03-U003",
+          "title": "Vector spaces",
+          "topics": [
+            {
+              "id": "MAT-03-T014",
+              "title": "Real and complex vector spaces"
+            },
+            {
+              "id": "MAT-03-T015",
+              "title": "Subspaces"
+            },
+            {
+              "id": "MAT-03-T016",
+              "title": "Span and linear combinations"
+            },
+            {
+              "id": "MAT-03-T017",
+              "title": "Linear independence"
+            },
+            {
+              "id": "MAT-03-T018",
+              "title": "Bases and dimension"
+            },
+            {
+              "id": "MAT-03-T019",
+              "title": "Coordinates relative to a basis"
+            }
+          ]
+        },
+        {
+          "id": "MAT-03-U004",
+          "title": "Linear transformations",
+          "topics": [
+            {
+              "id": "MAT-03-T020",
+              "title": "Kernel and image"
+            },
+            {
+              "id": "MAT-03-T021",
+              "title": "Rank-nullity theorem"
+            },
+            {
+              "id": "MAT-03-T022",
+              "title": "Matrix representation of a linear map"
+            },
+            {
+              "id": "MAT-03-T023",
+              "title": "Composition of linear maps"
+            },
+            {
+              "id": "MAT-03-T024",
+              "title": "Change of basis"
+            },
+            {
+              "id": "MAT-03-T025",
+              "title": "Similarity of matrices"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "MAT-03-B003",
+      "title": "Determinants and Eigenvectors",
+      "units": [
+        {
+          "id": "MAT-03-U005",
+          "title": "Determinants",
+          "topics": [
+            {
+              "id": "MAT-03-T026",
+              "title": "Determinants by row reduction"
+            },
+            {
+              "id": "MAT-03-T027",
+              "title": "Cofactor expansion"
+            },
+            {
+              "id": "MAT-03-T028",
+              "title": "Determinant properties"
+            },
+            {
+              "id": "MAT-03-T029",
+              "title": "Invertibility and determinants"
+            },
+            {
+              "id": "MAT-03-T030",
+              "title": "Oriented volume"
+            }
+          ]
+        },
+        {
+          "id": "MAT-03-U006",
+          "title": "Eigenvalue problems",
+          "topics": [
+            {
+              "id": "MAT-03-T031",
+              "title": "Characteristic polynomial"
+            },
+            {
+              "id": "MAT-03-T032",
+              "title": "Eigenvalues and eigenvectors"
+            },
+            {
+              "id": "MAT-03-T033",
+              "title": "Eigenspaces"
+            },
+            {
+              "id": "MAT-03-T034",
+              "title": "Algebraic and geometric multiplicity"
+            },
+            {
+              "id": "MAT-03-T035",
+              "title": "Diagonalization"
+            },
+            {
+              "id": "MAT-03-T036",
+              "title": "Powers of diagonalizable matrices"
+            },
+            {
+              "id": "MAT-03-T037",
+              "title": "Coupled linear systems"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "MAT-03-B004",
+      "title": "Inner Product Spaces",
+      "units": [
+        {
+          "id": "MAT-03-U007",
+          "title": "Orthogonality",
+          "topics": [
+            {
+              "id": "MAT-03-T038",
+              "title": "Real and complex inner products"
+            },
+            {
+              "id": "MAT-03-T039",
+              "title": "Norms and distances"
+            },
+            {
+              "id": "MAT-03-T040",
+              "title": "Cauchy-Schwarz inequality"
+            },
+            {
+              "id": "MAT-03-T041",
+              "title": "Orthogonal complements"
+            },
+            {
+              "id": "MAT-03-T042",
+              "title": "Gram-Schmidt orthogonalization"
+            },
+            {
+              "id": "MAT-03-T043",
+              "title": "Orthogonal projection"
+            }
+          ]
+        },
+        {
+          "id": "MAT-03-U008",
+          "title": "Matrix structure",
+          "topics": [
+            {
+              "id": "MAT-03-T044",
+              "title": "Orthogonal and unitary matrices"
+            },
+            {
+              "id": "MAT-03-T045",
+              "title": "Real symmetric matrices"
+            },
+            {
+              "id": "MAT-03-T046",
+              "title": "Hermitian matrices"
+            },
+            {
+              "id": "MAT-03-T047",
+              "title": "Spectral theorem in finite dimensions"
+            },
+            {
+              "id": "MAT-03-T048",
+              "title": "Quadratic forms and definiteness"
+            },
+            {
+              "id": "MAT-03-T049",
+              "title": "Least-squares solutions"
+            },
+            {
+              "id": "MAT-03-T050",
+              "title": "Singular value decomposition introduction"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "prerequisites": {
+    "required": [
+      "FND-01"
+    ],
+    "recommended": [
+      "FND-02",
+      "FND-05"
+    ]
+  }
+}

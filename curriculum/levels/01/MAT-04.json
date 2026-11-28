@@ -1,0 +1,308 @@
+{
+  "id": "MAT-04",
+  "title": "Multivariable and Vector Calculus",
+  "level": "01",
+  "area": "mathematics",
+  "version": 1,
+  "status": "draft",
+  "blocks": [
+    {
+      "id": "MAT-04-B001",
+      "title": "Geometry and Vector Functions",
+      "units": [
+        {
+          "id": "MAT-04-U001",
+          "title": "Three-dimensional geometry",
+          "topics": [
+            {
+              "id": "MAT-04-T001",
+              "title": "Dot and cross products in three dimensions"
+            },
+            {
+              "id": "MAT-04-T002",
+              "title": "Lines and planes"
+            },
+            {
+              "id": "MAT-04-T003",
+              "title": "Quadric surfaces"
+            },
+            {
+              "id": "MAT-04-T004",
+              "title": "Cylindrical and spherical coordinates"
+            }
+          ]
+        },
+        {
+          "id": "MAT-04-U002",
+          "title": "Parametric curves",
+          "topics": [
+            {
+              "id": "MAT-04-T005",
+              "title": "Vector-valued functions"
+            },
+            {
+              "id": "MAT-04-T006",
+              "title": "Velocity and acceleration vectors"
+            },
+            {
+              "id": "MAT-04-T007",
+              "title": "Arc length parametrization"
+            },
+            {
+              "id": "MAT-04-T008",
+              "title": "Tangent and normal vectors"
+            },
+            {
+              "id": "MAT-04-T009",
+              "title": "Curvature and torsion introduction"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "MAT-04-B002",
+      "title": "Multivariable Differentiation",
+      "units": [
+        {
+          "id": "MAT-04-U003",
+          "title": "Scalar functions",
+          "topics": [
+            {
+              "id": "MAT-04-T010",
+              "title": "Domains and level sets"
+            },
+            {
+              "id": "MAT-04-T011",
+              "title": "Multivariable limits"
+            },
+            {
+              "id": "MAT-04-T012",
+              "title": "Continuity in several variables"
+            },
+            {
+              "id": "MAT-04-T013",
+              "title": "Partial derivatives"
+            },
+            {
+              "id": "MAT-04-T014",
+              "title": "Higher mixed partial derivatives"
+            },
+            {
+              "id": "MAT-04-T015",
+              "title": "Total differential"
+            },
+            {
+              "id": "MAT-04-T016",
+              "title": "Differentiability and tangent planes"
+            }
+          ]
+        },
+        {
+          "id": "MAT-04-U004",
+          "title": "Derivative operators",
+          "topics": [
+            {
+              "id": "MAT-04-T017",
+              "title": "Gradient and directional derivative"
+            },
+            {
+              "id": "MAT-04-T018",
+              "title": "Multivariable chain rule"
+            },
+            {
+              "id": "MAT-04-T019",
+              "title": "Jacobian matrices"
+            },
+            {
+              "id": "MAT-04-T020",
+              "title": "Hessian matrices"
+            },
+            {
+              "id": "MAT-04-T021",
+              "title": "Implicit differentiation in several variables"
+            }
+          ]
+        },
+        {
+          "id": "MAT-04-U005",
+          "title": "Extrema",
+          "topics": [
+            {
+              "id": "MAT-04-T022",
+              "title": "Stationary points"
+            },
+            {
+              "id": "MAT-04-T023",
+              "title": "Hessian classification"
+            },
+            {
+              "id": "MAT-04-T024",
+              "title": "Constrained optimization with Lagrange multipliers"
+            },
+            {
+              "id": "MAT-04-T025",
+              "title": "Multivariable Taylor expansion"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "MAT-04-B003",
+      "title": "Multiple Integration",
+      "units": [
+        {
+          "id": "MAT-04-U006",
+          "title": "Double integrals",
+          "topics": [
+            {
+              "id": "MAT-04-T026",
+              "title": "Iterated integrals and Fubini theorem"
+            },
+            {
+              "id": "MAT-04-T027",
+              "title": "Integration over general planar regions"
+            },
+            {
+              "id": "MAT-04-T028",
+              "title": "Polar-coordinate integrals"
+            },
+            {
+              "id": "MAT-04-T029",
+              "title": "Change of variables and Jacobian determinant"
+            }
+          ]
+        },
+        {
+          "id": "MAT-04-U007",
+          "title": "Triple integrals",
+          "topics": [
+            {
+              "id": "MAT-04-T030",
+              "title": "Cartesian volume integrals"
+            },
+            {
+              "id": "MAT-04-T031",
+              "title": "Cylindrical-coordinate integrals"
+            },
+            {
+              "id": "MAT-04-T032",
+              "title": "Spherical-coordinate integrals"
+            },
+            {
+              "id": "MAT-04-T033",
+              "title": "Mass and center of mass"
+            },
+            {
+              "id": "MAT-04-T034",
+              "title": "Moments of inertia by integration"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "MAT-04-B004",
+      "title": "Vector Fields and Integral Theorems",
+      "units": [
+        {
+          "id": "MAT-04-U008",
+          "title": "Vector fields",
+          "topics": [
+            {
+              "id": "MAT-04-T035",
+              "title": "Scalar and vector fields"
+            },
+            {
+              "id": "MAT-04-T036",
+              "title": "Gradient fields and potentials"
+            },
+            {
+              "id": "MAT-04-T037",
+              "title": "Divergence"
+            },
+            {
+              "id": "MAT-04-T038",
+              "title": "Curl"
+            },
+            {
+              "id": "MAT-04-T039",
+              "title": "Conservative fields"
+            }
+          ]
+        },
+        {
+          "id": "MAT-04-U009",
+          "title": "Curve and surface integrals",
+          "topics": [
+            {
+              "id": "MAT-04-T040",
+              "title": "Scalar line integrals"
+            },
+            {
+              "id": "MAT-04-T041",
+              "title": "Work along a curve"
+            },
+            {
+              "id": "MAT-04-T042",
+              "title": "Path independence"
+            },
+            {
+              "id": "MAT-04-T043",
+              "title": "Parametric surfaces and normals"
+            },
+            {
+              "id": "MAT-04-T044",
+              "title": "Surface area integrals"
+            },
+            {
+              "id": "MAT-04-T045",
+              "title": "Flux through oriented surfaces"
+            }
+          ]
+        },
+        {
+          "id": "MAT-04-U010",
+          "title": "Integral theorems",
+          "topics": [
+            {
+              "id": "MAT-04-T046",
+              "title": "Fundamental theorem for line integrals"
+            },
+            {
+              "id": "MAT-04-T047",
+              "title": "Green's theorem"
+            },
+            {
+              "id": "MAT-04-T048",
+              "title": "Stokes' theorem"
+            },
+            {
+              "id": "MAT-04-T049",
+              "title": "Divergence theorem"
+            },
+            {
+              "id": "MAT-04-T050",
+              "title": "Orientation and boundary conventions"
+            },
+            {
+              "id": "MAT-04-T051",
+              "title": "Integral and differential conservation laws"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "prerequisites": {
+    "required": [
+      "MAT-01",
+      "MAT-02"
+    ],
+    "recommended": [
+      "MAT-03",
+      "FND-02"
+    ]
+  }
+}

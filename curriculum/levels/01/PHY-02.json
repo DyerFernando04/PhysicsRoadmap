@@ -1,0 +1,261 @@
+{
+  "id": "PHY-02",
+  "title": "Oscillations, Waves and Fluids",
+  "level": "01",
+  "area": "physics",
+  "version": 1,
+  "status": "draft",
+  "blocks": [
+    {
+      "id": "PHY-02-B001",
+      "title": "Oscillatory Motion",
+      "units": [
+        {
+          "id": "PHY-02-U001",
+          "title": "Simple harmonic motion",
+          "topics": [
+            {
+              "id": "PHY-02-T001",
+              "title": "Restoring force and equilibrium"
+            },
+            {
+              "id": "PHY-02-T002",
+              "title": "Harmonic oscillator equation"
+            },
+            {
+              "id": "PHY-02-T003",
+              "title": "Amplitude, frequency and phase"
+            },
+            {
+              "id": "PHY-02-T004",
+              "title": "Energy exchange in harmonic motion"
+            },
+            {
+              "id": "PHY-02-T005",
+              "title": "Mass-spring systems"
+            },
+            {
+              "id": "PHY-02-T006",
+              "title": "Small-angle pendulum"
+            }
+          ]
+        },
+        {
+          "id": "PHY-02-U002",
+          "title": "Damping and driving",
+          "topics": [
+            {
+              "id": "PHY-02-T007",
+              "title": "Underdamped and overdamped motion"
+            },
+            {
+              "id": "PHY-02-T008",
+              "title": "Critical damping"
+            },
+            {
+              "id": "PHY-02-T009",
+              "title": "Forced oscillations"
+            },
+            {
+              "id": "PHY-02-T010",
+              "title": "Resonance and bandwidth"
+            },
+            {
+              "id": "PHY-02-T011",
+              "title": "Quality factor"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PHY-02-B002",
+      "title": "Mechanical Waves",
+      "units": [
+        {
+          "id": "PHY-02-U003",
+          "title": "Wave kinematics",
+          "topics": [
+            {
+              "id": "PHY-02-T012",
+              "title": "Traveling waves"
+            },
+            {
+              "id": "PHY-02-T013",
+              "title": "Wavelength and wave speed"
+            },
+            {
+              "id": "PHY-02-T014",
+              "title": "Wave phase and wave number"
+            },
+            {
+              "id": "PHY-02-T015",
+              "title": "Transverse and longitudinal waves"
+            },
+            {
+              "id": "PHY-02-T016",
+              "title": "Wave equation for a string"
+            },
+            {
+              "id": "PHY-02-T017",
+              "title": "Energy transport and intensity"
+            }
+          ]
+        },
+        {
+          "id": "PHY-02-U004",
+          "title": "Wave superposition",
+          "topics": [
+            {
+              "id": "PHY-02-T018",
+              "title": "Superposition principle"
+            },
+            {
+              "id": "PHY-02-T019",
+              "title": "Interference and phase difference"
+            },
+            {
+              "id": "PHY-02-T020",
+              "title": "Standing waves"
+            },
+            {
+              "id": "PHY-02-T021",
+              "title": "Boundary conditions on strings"
+            },
+            {
+              "id": "PHY-02-T022",
+              "title": "Normal modes and harmonics"
+            },
+            {
+              "id": "PHY-02-T023",
+              "title": "Beats and group motion introduction"
+            }
+          ]
+        },
+        {
+          "id": "PHY-02-U005",
+          "title": "Sound",
+          "topics": [
+            {
+              "id": "PHY-02-T024",
+              "title": "Sound speed and pressure waves"
+            },
+            {
+              "id": "PHY-02-T025",
+              "title": "Sound intensity and decibel scale"
+            },
+            {
+              "id": "PHY-02-T026",
+              "title": "Resonance in air columns"
+            },
+            {
+              "id": "PHY-02-T027",
+              "title": "Doppler effect"
+            },
+            {
+              "id": "PHY-02-T028",
+              "title": "Acoustic impedance and reflection introduction"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PHY-02-B003",
+      "title": "Fluid Mechanics",
+      "units": [
+        {
+          "id": "PHY-02-U006",
+          "title": "Hydrostatics",
+          "topics": [
+            {
+              "id": "PHY-02-T029",
+              "title": "Density and pressure"
+            },
+            {
+              "id": "PHY-02-T030",
+              "title": "Pressure variation with depth"
+            },
+            {
+              "id": "PHY-02-T031",
+              "title": "Pascal principle"
+            },
+            {
+              "id": "PHY-02-T032",
+              "title": "Buoyancy and Archimedes principle"
+            },
+            {
+              "id": "PHY-02-T033",
+              "title": "Floating equilibrium"
+            }
+          ]
+        },
+        {
+          "id": "PHY-02-U007",
+          "title": "Ideal flow",
+          "topics": [
+            {
+              "id": "PHY-02-T034",
+              "title": "Streamlines and steady flow"
+            },
+            {
+              "id": "PHY-02-T035",
+              "title": "Volume and mass flow rates"
+            },
+            {
+              "id": "PHY-02-T036",
+              "title": "Continuity equation"
+            },
+            {
+              "id": "PHY-02-T037",
+              "title": "Bernoulli equation"
+            },
+            {
+              "id": "PHY-02-T038",
+              "title": "Torricelli efflux"
+            },
+            {
+              "id": "PHY-02-T039",
+              "title": "Limits of ideal-fluid assumptions"
+            }
+          ]
+        },
+        {
+          "id": "PHY-02-U008",
+          "title": "Real fluids",
+          "topics": [
+            {
+              "id": "PHY-02-T040",
+              "title": "Dynamic viscosity"
+            },
+            {
+              "id": "PHY-02-T041",
+              "title": "Laminar pipe flow and Poiseuille law"
+            },
+            {
+              "id": "PHY-02-T042",
+              "title": "Reynolds number"
+            },
+            {
+              "id": "PHY-02-T043",
+              "title": "Turbulence and drag"
+            },
+            {
+              "id": "PHY-02-T044",
+              "title": "Surface tension and capillary rise"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "prerequisites": {
+    "required": [
+      "PHY-01"
+    ],
+    "recommended": [
+      "MAT-01",
+      "MAT-02"
+    ]
+  }
+}

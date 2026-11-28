@@ -3,13 +3,14 @@
   "title": "Scientific Programming",
   "level": "01",
   "area": "computational",
-  "version": 2,
+  "version": 3,
   "status": "draft",
   "prerequisites": {
     "required": [],
     "recommended": [
       "FND-01",
-      "FND-05"
+      "FND-05",
+      "MAT-01"
     ]
   },
   "blocks": [
@@ -34,6 +35,82 @@
               "title": "Functions"
             }
           ]
+        },
+        {
+          "id": "CMP-01-U003",
+          "title": "Data and program structure",
+          "topics": [
+            {
+              "id": "CMP-01-T007",
+              "title": "Numeric and Boolean expressions"
+            },
+            {
+              "id": "CMP-01-T008",
+              "title": "Strings and formatting"
+            },
+            {
+              "id": "CMP-01-T009",
+              "title": "Lists and tuples"
+            },
+            {
+              "id": "CMP-01-T010",
+              "title": "Dictionaries and sets"
+            },
+            {
+              "id": "CMP-01-T011",
+              "title": "Indexing and slicing"
+            },
+            {
+              "id": "CMP-01-T012",
+              "title": "Loops and comprehensions"
+            },
+            {
+              "id": "CMP-01-T013",
+              "title": "Scope and function arguments"
+            },
+            {
+              "id": "CMP-01-T014",
+              "title": "Modules and imports"
+            },
+            {
+              "id": "CMP-01-T015",
+              "title": "Exceptions and input validation"
+            }
+          ]
+        },
+        {
+          "id": "CMP-01-U004",
+          "title": "Files and reproducibility",
+          "topics": [
+            {
+              "id": "CMP-01-T016",
+              "title": "Text and CSV files"
+            },
+            {
+              "id": "CMP-01-T017",
+              "title": "File paths and directories"
+            },
+            {
+              "id": "CMP-01-T018",
+              "title": "JSON serialization"
+            },
+            {
+              "id": "CMP-01-T019",
+              "title": "Virtual environments and package installation"
+            },
+            {
+              "id": "CMP-01-T020",
+              "title": "Command-line arguments"
+            },
+            {
+              "id": "CMP-01-T021",
+              "title": "Random seed control"
+            },
+            {
+              "id": "CMP-01-T022",
+              "title": "Docstrings and basic documentation"
+            }
+          ]
         }
       ]
     },
@@ -56,6 +133,170 @@
             {
               "id": "CMP-01-T006",
               "title": "Numerical precision"
+            }
+          ]
+        },
+        {
+          "id": "CMP-01-U005",
+          "title": "Array operations",
+          "topics": [
+            {
+              "id": "CMP-01-T023",
+              "title": "Array shapes and dtypes"
+            },
+            {
+              "id": "CMP-01-T024",
+              "title": "Array indexing and masks"
+            },
+            {
+              "id": "CMP-01-T025",
+              "title": "Broadcasting"
+            },
+            {
+              "id": "CMP-01-T026",
+              "title": "Vectorized operations"
+            },
+            {
+              "id": "CMP-01-T027",
+              "title": "Reductions and axis conventions"
+            },
+            {
+              "id": "CMP-01-T028",
+              "title": "Matrix multiplication with NumPy"
+            },
+            {
+              "id": "CMP-01-T029",
+              "title": "Memory views and copies"
+            }
+          ]
+        },
+        {
+          "id": "CMP-01-U006",
+          "title": "Scientific visualization",
+          "topics": [
+            {
+              "id": "CMP-01-T030",
+              "title": "Labeled axes and units"
+            },
+            {
+              "id": "CMP-01-T031",
+              "title": "Scatter and line plots"
+            },
+            {
+              "id": "CMP-01-T032",
+              "title": "Histograms"
+            },
+            {
+              "id": "CMP-01-T033",
+              "title": "Logarithmic scales"
+            },
+            {
+              "id": "CMP-01-T034",
+              "title": "Error bars"
+            },
+            {
+              "id": "CMP-01-T035",
+              "title": "Multiple panels"
+            },
+            {
+              "id": "CMP-01-T036",
+              "title": "Saving figures reproducibly"
+            }
+          ]
+        },
+        {
+          "id": "CMP-01-U007",
+          "title": "Numerical error",
+          "topics": [
+            {
+              "id": "CMP-01-T037",
+              "title": "Floating-point representation"
+            },
+            {
+              "id": "CMP-01-T038",
+              "title": "Roundoff and cancellation"
+            },
+            {
+              "id": "CMP-01-T039",
+              "title": "Absolute and relative error"
+            },
+            {
+              "id": "CMP-01-T040",
+              "title": "Tolerance-based comparisons"
+            },
+            {
+              "id": "CMP-01-T041",
+              "title": "Truncation error"
+            },
+            {
+              "id": "CMP-01-T042",
+              "title": "Convergence checks"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CMP-01-B003",
+      "title": "Scientific Algorithms",
+      "units": [
+        {
+          "id": "CMP-01-U008",
+          "title": "Elementary methods",
+          "topics": [
+            {
+              "id": "CMP-01-T043",
+              "title": "Bisection root finding"
+            },
+            {
+              "id": "CMP-01-T044",
+              "title": "Newton iteration"
+            },
+            {
+              "id": "CMP-01-T045",
+              "title": "Finite difference derivatives"
+            },
+            {
+              "id": "CMP-01-T046",
+              "title": "Trapezoidal and Simpson integration"
+            },
+            {
+              "id": "CMP-01-T047",
+              "title": "Euler time stepping"
+            },
+            {
+              "id": "CMP-01-T048",
+              "title": "Comparing results against analytic benchmarks"
+            }
+          ]
+        },
+        {
+          "id": "CMP-01-U009",
+          "title": "Software practice",
+          "topics": [
+            {
+              "id": "CMP-01-T049",
+              "title": "Decomposing a problem into functions"
+            },
+            {
+              "id": "CMP-01-T050",
+              "title": "Assertions and unit tests"
+            },
+            {
+              "id": "CMP-01-T051",
+              "title": "Debugging and traceback reading"
+            },
+            {
+              "id": "CMP-01-T052",
+              "title": "Basic time measurements"
+            },
+            {
+              "id": "CMP-01-T053",
+              "title": "Version control with Git"
+            },
+            {
+              "id": "CMP-01-T054",
+              "title": "Reproducible computational notebooks"
             }
           ]
         }

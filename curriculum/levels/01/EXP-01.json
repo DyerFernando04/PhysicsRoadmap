@@ -1,0 +1,253 @@
+{
+  "id": "EXP-01",
+  "title": "Foundations of Experimental Physics",
+  "level": "01",
+  "area": "experimental",
+  "version": 1,
+  "status": "draft",
+  "blocks": [
+    {
+      "id": "EXP-01-B001",
+      "title": "Measurement and Instrumentation",
+      "units": [
+        {
+          "id": "EXP-01-U001",
+          "title": "Measurement design",
+          "topics": [
+            {
+              "id": "EXP-01-T001",
+              "title": "Measurand and measurement model"
+            },
+            {
+              "id": "EXP-01-T002",
+              "title": "SI units and traceability"
+            },
+            {
+              "id": "EXP-01-T003",
+              "title": "Instrument range and resolution"
+            },
+            {
+              "id": "EXP-01-T004",
+              "title": "Calibration and reference standards"
+            },
+            {
+              "id": "EXP-01-T005",
+              "title": "Zero offsets and drift"
+            },
+            {
+              "id": "EXP-01-T006",
+              "title": "Repeatability and reproducibility"
+            }
+          ]
+        },
+        {
+          "id": "EXP-01-U002",
+          "title": "Laboratory practice",
+          "topics": [
+            {
+              "id": "EXP-01-T007",
+              "title": "Laboratory safety and risk assessment"
+            },
+            {
+              "id": "EXP-01-T008",
+              "title": "Mechanical measuring instruments"
+            },
+            {
+              "id": "EXP-01-T009",
+              "title": "Electronic multimeter use"
+            },
+            {
+              "id": "EXP-01-T010",
+              "title": "Oscilloscope time and voltage scales"
+            },
+            {
+              "id": "EXP-01-T011",
+              "title": "Data acquisition and sampling"
+            },
+            {
+              "id": "EXP-01-T012",
+              "title": "Laboratory notebook records"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "EXP-01-B002",
+      "title": "Uncertainty and Data Analysis",
+      "units": [
+        {
+          "id": "EXP-01-U003",
+          "title": "Uncertainty components",
+          "topics": [
+            {
+              "id": "EXP-01-T013",
+              "title": "Random and systematic effects"
+            },
+            {
+              "id": "EXP-01-T014",
+              "title": "Type A and Type B evaluations"
+            },
+            {
+              "id": "EXP-01-T015",
+              "title": "Mean and sample standard deviation"
+            },
+            {
+              "id": "EXP-01-T016",
+              "title": "Standard uncertainty of a mean"
+            },
+            {
+              "id": "EXP-01-T017",
+              "title": "Resolution uncertainty"
+            },
+            {
+              "id": "EXP-01-T018",
+              "title": "Combined standard uncertainty"
+            },
+            {
+              "id": "EXP-01-T019",
+              "title": "Expanded uncertainty and coverage factors"
+            }
+          ]
+        },
+        {
+          "id": "EXP-01-U004",
+          "title": "Propagation",
+          "topics": [
+            {
+              "id": "EXP-01-T020",
+              "title": "Sensitivity coefficients"
+            },
+            {
+              "id": "EXP-01-T021",
+              "title": "Propagation through sums and products"
+            },
+            {
+              "id": "EXP-01-T022",
+              "title": "Correlated measurement errors"
+            },
+            {
+              "id": "EXP-01-T023",
+              "title": "Dimensional consistency of uncertainty"
+            },
+            {
+              "id": "EXP-01-T024",
+              "title": "Significant figures and uncertainty reporting"
+            }
+          ]
+        },
+        {
+          "id": "EXP-01-U005",
+          "title": "Data visualization and fitting",
+          "topics": [
+            {
+              "id": "EXP-01-T025",
+              "title": "Independent and dependent variables"
+            },
+            {
+              "id": "EXP-01-T026",
+              "title": "Error bars and plotting conventions"
+            },
+            {
+              "id": "EXP-01-T027",
+              "title": "Linear regression"
+            },
+            {
+              "id": "EXP-01-T028",
+              "title": "Weighted least-squares introduction"
+            },
+            {
+              "id": "EXP-01-T029",
+              "title": "Residual plots"
+            },
+            {
+              "id": "EXP-01-T030",
+              "title": "Model adequacy and systematic patterns"
+            },
+            {
+              "id": "EXP-01-T031",
+              "title": "Comparison with reference values"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "EXP-01-B003",
+      "title": "Experimental Design and Communication",
+      "units": [
+        {
+          "id": "EXP-01-U006",
+          "title": "Design and interpretation",
+          "topics": [
+            {
+              "id": "EXP-01-T032",
+              "title": "Control variables"
+            },
+            {
+              "id": "EXP-01-T033",
+              "title": "Independent repetitions"
+            },
+            {
+              "id": "EXP-01-T034",
+              "title": "Background measurements"
+            },
+            {
+              "id": "EXP-01-T035",
+              "title": "Range selection and sampling strategy"
+            },
+            {
+              "id": "EXP-01-T036",
+              "title": "Testing model predictions"
+            },
+            {
+              "id": "EXP-01-T037",
+              "title": "Distinguishing precision and accuracy"
+            }
+          ]
+        },
+        {
+          "id": "EXP-01-U007",
+          "title": "Reporting",
+          "topics": [
+            {
+              "id": "EXP-01-T038",
+              "title": "Experimental methods description"
+            },
+            {
+              "id": "EXP-01-T039",
+              "title": "Tables with units and uncertainties"
+            },
+            {
+              "id": "EXP-01-T040",
+              "title": "Figure captions and reproducible plots"
+            },
+            {
+              "id": "EXP-01-T041",
+              "title": "Results versus interpretation"
+            },
+            {
+              "id": "EXP-01-T042",
+              "title": "Limitations and error budget"
+            },
+            {
+              "id": "EXP-01-T043",
+              "title": "Reproducible data and code archiving"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "prerequisites": {
+    "required": [
+      "FND-04"
+    ],
+    "recommended": [
+      "PHY-01",
+      "PHY-03",
+      "CMP-01",
+      "MAT-01"
+    ]
+  }
+}
