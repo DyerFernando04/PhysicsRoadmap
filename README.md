@@ -1,6 +1,6 @@
 # Physics Roadmap
 
-From fundamentals to research. An open-learning tracker for physics, starting with a development preview (v0.2.1).
+From fundamentals to research. An open-learning tracker for physics, starting with a development preview (v0.3.0).
 
 ## Run locally
 
@@ -28,7 +28,7 @@ The first installation generates `package-lock.json`; commit it after validating
 - Light, dark and system appearance, saved locally.
 - Four draft courses, 36 sample topics; search, expandable blocks, checkboxes, progress and basic prerequisites.
 - LocalStorage preview for topic completion and appearance; real progress displayed on Overview and Statistics. No fabricated history.
-- Activity, daily goals, streaks, achievements, backup, and the full curriculum are not yet implemented. The visible roadmap and activity placeholders are illustrative, not working features.
+- Habit tracking is functional; achievements, backup and the full curriculum remain planned.
 
 This is a development preview. Do not depend on it for irreplaceable long-term progress: backup and migrations are not yet implemented. Clearing browser data will remove local progress. Multiple tabs may overwrite one another. The source repository is public; this archive does not deploy a site.
 
@@ -41,3 +41,7 @@ Adds selectable and custom learning paths, prior-knowledge marking, level filter
 ## v0.2.1 — Resume learning
 
 Overview links directly to the saved pending topic or the next unfinished topic after the last normal completion. Use the bookmark beside a pending topic to save it without completing it. Prior knowledge does not move the study point. After finishing the current course, the active path supplies the next unfinished topic. Existing v0.2.0 local progress is preserved.
+
+## Habit tracking (v0.3.0)
+
+Daily goals (time, topics or both), scheduled rest days, study sessions, streaks and a 52-week activity heatmap. Existing topic progress is preserved; habit history starts on the first visit to v0.3.0. Default goal: 60 minutes daily. Goal changes apply tomorrow. Study time is entered manually; prior knowledge and bookmarks do not count as new activity. The browser time zone is saved at migration. Sessions can be deleted, and unchecking a topic corrects its activity record. Data remains local; export/import is planned.

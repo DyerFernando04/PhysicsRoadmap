@@ -19,7 +19,8 @@
 - [ ] Complete tests and learning paths
 
 ## Phase 04 — Habit tracking
-- [ ] Sessions, goals, streaks, local calendar and activity heatmap
+- [x] Sessions, goals, streaks, local calendar and activity heatmap
+- [ ] Verify full build and browser behavior for v0.3.0
 
 ## Phase 05 — Statistics and achievements
 - [ ] Historical statistics and achievement engine
