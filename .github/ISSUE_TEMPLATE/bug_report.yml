@@ -20,6 +20,6 @@ body:
     id: environment
     attributes:
       label: Browser, OS and app version
-      placeholder: 'Firefox / Android / v1.0.0-rc.1'
+      placeholder: 'Firefox / Android / v1.0.0-rc.2'
     validations:
       required: true

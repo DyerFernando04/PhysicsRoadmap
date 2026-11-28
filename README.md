@@ -4,7 +4,7 @@
 
 Physics Roadmap is an independent, browser-based learning tracker for physics. Explore **56 draft courses and 2,679 learning objectives** across pre-university foundations, undergraduate physics, and graduate physics. Choose a learning path, track topics, build study habits, and resume exactly where you left off.
 
-**Status:** v1.0.0-rc.1 — release candidate. Intended public URL: https://dyerfernando04.github.io/PhysicsRoadmap/ (deployment pending maintainer verification).
+**Status:** v1.0.0-rc.2 — release candidate. Intended public URL: https://dyerfernando04.github.io/PhysicsRoadmap/ (deployment pending maintainer verification).
 
 ## Features
 

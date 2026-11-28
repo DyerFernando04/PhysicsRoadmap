@@ -63,3 +63,8 @@
 - [ ] Real screenshots, licensing adoption and maintainer academic review
 - [ ] Manual Pages deployment and published-site acceptance
 - [ ] v1.0.0 release tag after verification
+
+## Release candidate — v1.0.0-rc.2
+- [x] Quantum Violet brand palette with stronger light-mode contrast.
+- [x] Theme-aware controls, activity colors, charts, favicon and social preview.
+- [ ] Browser acceptance in light and dark modes; native browser scroll controls are unchanged.
