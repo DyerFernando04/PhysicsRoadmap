@@ -1,0 +1,14 @@
+import {describe,it,expect} from 'vitest';
+import {createHabits} from '../src/domain/activity/habits';
+import {academicStatistics,lifetimeStatistics,periodStatistics} from '../src/domain/statistics/learningStatistics';
+const make=()=>createHabits(new Date('2026-11-01T12:00:00Z'),'America/Lima');
+function log(h:ReturnType<typeof make>,day:string,minutes:number,courseId='A',type:'learning'|'review'='learning'){h.sessions.push({id:String(h.sessions.length),day,minutes,courseId,type,createdAt:day+'T12:00:00Z'});}
+describe('statistics engine',()=>{
+ it('handles empty history without division by zero',()=>{const s=periodStatistics(make(),'2026-11-01',7);expect(s.goalRate).toBe(null);expect(s.averageActiveMinutes).toBe(0);expect(s.minutes).toBe(0);});
+ it('uses inclusive dates and excludes outside period',()=>{const h=make();log(h,'2026-11-20',20);log(h,'2026-11-21',30);log(h,'2026-11-27',40);log(h,'2026-11-28',50);const s=periodStatistics(h,'2026-11-27',7);expect(s.minutes).toBe(70);expect(s.sessionCount).toBe(2);});
+ it('sums course and review distribution',()=>{const h=make();log(h,'2026-11-27',30,'A');log(h,'2026-11-27',40,'B','review');log(h,'2026-11-27',20,'A','review');const s=periodStatistics(h,'2026-11-27',7);expect([...s.byCourse]).toEqual([['A',50],['B',40]]);expect(s.reviewMinutes).toBe(60);expect(s.learningMinutes).toBe(30);});
+ it('excludes rest, pre-tracking and unfinished today from goal rate',()=>{const h=make();h.goals[0].effectiveFrom='2026-11-23';h.goals[0].studyDays=[0,2,4];log(h,'2026-11-23',60);const s=periodStatistics(h,'2026-11-27',7);expect(s.scheduledDays).toBe(2);expect(s.goalRate).toBe(50);log(h,'2026-11-27',60);expect(periodStatistics(h,'2026-11-27',7).scheduledDays).toBe(3);});
+ it('preserves cumulative baseline and exact bucket totals',()=>{const h=make();h.topicDays={a:'2026-11-01',b:'2026-11-21',c:'2026-11-27'};log(h,'2026-11-27',45);const s=periodStatistics(h,'2026-11-27',7);expect(s.baseline).toBe(1);expect(s.buckets.at(-1)?.cumulativeTopics).toBe(3);expect(s.topics).toBe(2);for(const p of [30,90] as const){const x=periodStatistics(h,'2026-11-27',p);expect(x.buckets.reduce((a,b)=>a+b.minutes,0)).toBe(x.minutes);expect(x.buckets.reduce((a,b)=>a+b.topics,0)).toBe(x.topics);expect(x.buckets.at(-1)?.end).toBe('2026-11-27');}});
+ it('counts academic coverage, prior knowledge and nonempty finished courses',()=>{const a=academicStatistics([{id:'A',title:'A',topicIds:['x','y','y']},{id:'B',title:'B',topicIds:[]}],{x:'date',y:'date',unknown:'date'},{x:true});expect([a.total,a.completed,a.prior,a.other,a.finishedCourses]).toEqual([2,2,1,1,1]);});
+ it('recomputes when activity is corrected',()=>{const h=make();h.topicDays.a='2026-11-27';log(h,'2026-11-27',60,'A','review');expect(lifetimeStatistics(h,'2026-11-27').reviewSessions).toBe(1);h.sessions=[];delete h.topicDays.a;expect(lifetimeStatistics(h,'2026-11-27').activeDays).toBe(0);});
+});

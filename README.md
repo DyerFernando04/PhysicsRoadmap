@@ -1,6 +1,6 @@
 # Physics Roadmap
 
-From fundamentals to research. An open-learning tracker for physics, starting with a development preview (v0.3.0).
+From fundamentals to research. An open-learning tracker for physics, starting with a development preview (v0.4.0).
 
 ## Run locally
 
@@ -28,7 +28,7 @@ The first installation generates `package-lock.json`; commit it after validating
 - Light, dark and system appearance, saved locally.
 - Four draft courses, 36 sample topics; search, expandable blocks, checkboxes, progress and basic prerequisites.
 - LocalStorage preview for topic completion and appearance; real progress displayed on Overview and Statistics. No fabricated history.
-- Habit tracking is functional; achievements, backup and the full curriculum remain planned.
+- Habit tracking, period statistics and derived achievements are functional; backup and the full curriculum remain planned.
 
 This is a development preview. Do not depend on it for irreplaceable long-term progress: backup and migrations are not yet implemented. Clearing browser data will remove local progress. Multiple tabs may overwrite one another. The source repository is public; this archive does not deploy a site.
 
@@ -45,3 +45,7 @@ Overview links directly to the saved pending topic or the next unfinished topic 
 ## Habit tracking (v0.3.0)
 
 Daily goals (time, topics or both), scheduled rest days, study sessions, streaks and a 52-week activity heatmap. Existing topic progress is preserved; habit history starts on the first visit to v0.3.0. Default goal: 60 minutes daily. Goal changes apply tomorrow. Study time is entered manually; prior knowledge and bookmarks do not count as new activity. The browser time zone is saved at migration. Sessions can be deleted, and unchecking a topic corrects its activity record. Data remains local; export/import is planned.
+
+## Statistics and achievements (v0.4.0)
+
+7-, 30- and 90-day statistics, study time by course, learning versus review, cumulative tracked topics, lifetime consistency and academic coverage. Thirteen milestones are derived from the existing records; corrections may change unlocked status. No storage changes or additional dependencies. Historical topic counts exclude prior knowledge and activity before v0.3.0.

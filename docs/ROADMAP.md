@@ -23,7 +23,8 @@
 - [ ] Verify full build and browser behavior for v0.3.0
 
 ## Phase 05 — Statistics and achievements
-- [ ] Historical statistics and achievement engine
+- [x] Historical statistics and achievement engine
+- [ ] Verify v0.4.0 build and browser behavior
 
 ## Phase 06 — Quality and release
 - [ ] Accessibility, responsive browser tests, storage tests, CI and deployment
