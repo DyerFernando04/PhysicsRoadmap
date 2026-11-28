@@ -1,0 +1,338 @@
+{
+  "id": "FND-01",
+  "title": "Arithmetic and Algebra",
+  "level": "00",
+  "area": "mathematics",
+  "version": 1,
+  "status": "draft",
+  "prerequisites": {
+    "required": [],
+    "recommended": []
+  },
+  "blocks": [
+    {
+      "id": "FND-01-B001",
+      "title": "Number Systems and Arithmetic",
+      "units": [
+        {
+          "id": "FND-01-U001",
+          "title": "Number systems",
+          "topics": [
+            {
+              "id": "FND-01-T001",
+              "title": "Natural numbers and integers"
+            },
+            {
+              "id": "FND-01-T002",
+              "title": "Rational and irrational numbers"
+            },
+            {
+              "id": "FND-01-T003",
+              "title": "Real numbers and the number line"
+            },
+            {
+              "id": "FND-01-T004",
+              "title": "Absolute value and distance"
+            }
+          ]
+        },
+        {
+          "id": "FND-01-U002",
+          "title": "Arithmetic operations",
+          "topics": [
+            {
+              "id": "FND-01-T005",
+              "title": "Order of operations"
+            },
+            {
+              "id": "FND-01-T006",
+              "title": "Signed-number arithmetic"
+            },
+            {
+              "id": "FND-01-T007",
+              "title": "Fractions and equivalent fractions"
+            },
+            {
+              "id": "FND-01-T008",
+              "title": "Fraction arithmetic"
+            },
+            {
+              "id": "FND-01-T009",
+              "title": "Decimal representation and rounding"
+            }
+          ]
+        },
+        {
+          "id": "FND-01-U003",
+          "title": "Divisibility",
+          "topics": [
+            {
+              "id": "FND-01-T010",
+              "title": "Prime numbers and factorization"
+            },
+            {
+              "id": "FND-01-T011",
+              "title": "Greatest common divisor"
+            },
+            {
+              "id": "FND-01-T012",
+              "title": "Least common multiple"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "FND-01-B002",
+      "title": "Ratios, Proportions and Powers",
+      "units": [
+        {
+          "id": "FND-01-U004",
+          "title": "Proportional reasoning",
+          "topics": [
+            {
+              "id": "FND-01-T013",
+              "title": "Ratios and rates"
+            },
+            {
+              "id": "FND-01-T014",
+              "title": "Direct proportionality"
+            },
+            {
+              "id": "FND-01-T015",
+              "title": "Inverse proportionality"
+            },
+            {
+              "id": "FND-01-T016",
+              "title": "Percentages and percentage change"
+            }
+          ]
+        },
+        {
+          "id": "FND-01-U005",
+          "title": "Powers and roots",
+          "topics": [
+            {
+              "id": "FND-01-T017",
+              "title": "Integer exponents"
+            },
+            {
+              "id": "FND-01-T018",
+              "title": "Laws of exponents"
+            },
+            {
+              "id": "FND-01-T019",
+              "title": "Fractional exponents"
+            },
+            {
+              "id": "FND-01-T020",
+              "title": "Radicals and simplification"
+            },
+            {
+              "id": "FND-01-T021",
+              "title": "Scientific notation"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "FND-01-B003",
+      "title": "Algebraic Expressions",
+      "units": [
+        {
+          "id": "FND-01-U006",
+          "title": "Manipulation",
+          "topics": [
+            {
+              "id": "FND-01-T022",
+              "title": "Variables and algebraic notation"
+            },
+            {
+              "id": "FND-01-T023",
+              "title": "Like terms and distributive law"
+            },
+            {
+              "id": "FND-01-T024",
+              "title": "Algebraic fractions and restrictions"
+            },
+            {
+              "id": "FND-01-T025",
+              "title": "Rearranging formulas"
+            }
+          ]
+        },
+        {
+          "id": "FND-01-U007",
+          "title": "Polynomials",
+          "topics": [
+            {
+              "id": "FND-01-T026",
+              "title": "Polynomial addition and multiplication"
+            },
+            {
+              "id": "FND-01-T027",
+              "title": "Special products"
+            },
+            {
+              "id": "FND-01-T028",
+              "title": "Factoring by common factors"
+            },
+            {
+              "id": "FND-01-T029",
+              "title": "Factoring quadratic expressions"
+            },
+            {
+              "id": "FND-01-T030",
+              "title": "Polynomial division"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "FND-01-B004",
+      "title": "Equations and Inequalities",
+      "units": [
+        {
+          "id": "FND-01-U008",
+          "title": "Linear equations",
+          "topics": [
+            {
+              "id": "FND-01-T031",
+              "title": "Equations in one variable"
+            },
+            {
+              "id": "FND-01-T032",
+              "title": "Equations with fractions"
+            },
+            {
+              "id": "FND-01-T033",
+              "title": "Literal equations"
+            },
+            {
+              "id": "FND-01-T034",
+              "title": "Translating word problems into equations"
+            }
+          ]
+        },
+        {
+          "id": "FND-01-U009",
+          "title": "Quadratic equations",
+          "topics": [
+            {
+              "id": "FND-01-T035",
+              "title": "Zero-product method"
+            },
+            {
+              "id": "FND-01-T036",
+              "title": "Completing the square"
+            },
+            {
+              "id": "FND-01-T037",
+              "title": "Quadratic formula"
+            },
+            {
+              "id": "FND-01-T038",
+              "title": "Discriminant and nature of roots"
+            }
+          ]
+        },
+        {
+          "id": "FND-01-U010",
+          "title": "Other equations",
+          "topics": [
+            {
+              "id": "FND-01-T039",
+              "title": "Radical equations and extraneous roots"
+            },
+            {
+              "id": "FND-01-T040",
+              "title": "Rational equations and excluded values"
+            },
+            {
+              "id": "FND-01-T041",
+              "title": "Absolute-value equations"
+            }
+          ]
+        },
+        {
+          "id": "FND-01-U011",
+          "title": "Inequalities",
+          "topics": [
+            {
+              "id": "FND-01-T042",
+              "title": "Linear inequalities"
+            },
+            {
+              "id": "FND-01-T043",
+              "title": "Compound inequalities"
+            },
+            {
+              "id": "FND-01-T044",
+              "title": "Quadratic and rational inequalities"
+            },
+            {
+              "id": "FND-01-T045",
+              "title": "Absolute-value inequalities"
+            },
+            {
+              "id": "FND-01-T046",
+              "title": "Interval notation"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "FND-01-B005",
+      "title": "Systems and Complex Numbers",
+      "units": [
+        {
+          "id": "FND-01-U012",
+          "title": "Systems of equations",
+          "topics": [
+            {
+              "id": "FND-01-T047",
+              "title": "Two-variable linear systems"
+            },
+            {
+              "id": "FND-01-T048",
+              "title": "Substitution and elimination"
+            },
+            {
+              "id": "FND-01-T049",
+              "title": "Consistency of linear systems"
+            },
+            {
+              "id": "FND-01-T050",
+              "title": "Three-variable linear systems"
+            }
+          ]
+        },
+        {
+          "id": "FND-01-U013",
+          "title": "Complex numbers",
+          "topics": [
+            {
+              "id": "FND-01-T051",
+              "title": "Imaginary unit"
+            },
+            {
+              "id": "FND-01-T052",
+              "title": "Rectangular form of complex numbers"
+            },
+            {
+              "id": "FND-01-T053",
+              "title": "Complex arithmetic"
+            },
+            {
+              "id": "FND-01-T054",
+              "title": "Conjugate and modulus"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

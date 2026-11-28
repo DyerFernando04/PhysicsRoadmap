@@ -3,11 +3,14 @@
   "title": "Scientific Programming",
   "level": "01",
   "area": "computational",
-  "version": 1,
+  "version": 2,
   "status": "draft",
   "prerequisites": {
     "required": [],
-    "recommended": []
+    "recommended": [
+      "FND-01",
+      "FND-05"
+    ]
   },
   "blocks": [
     {

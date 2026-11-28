@@ -1,0 +1,348 @@
+{
+  "id": "FND-03",
+  "title": "Functions and Precalculus",
+  "level": "00",
+  "area": "mathematics",
+  "version": 1,
+  "status": "draft",
+  "prerequisites": {
+    "required": [
+      "FND-01"
+    ],
+    "recommended": [
+      "FND-02"
+    ]
+  },
+  "blocks": [
+    {
+      "id": "FND-03-B001",
+      "title": "Functions and Their Representations",
+      "units": [
+        {
+          "id": "FND-03-U001",
+          "title": "Function concepts",
+          "topics": [
+            {
+              "id": "FND-03-T001",
+              "title": "Relations and functions"
+            },
+            {
+              "id": "FND-03-T002",
+              "title": "Domain and range"
+            },
+            {
+              "id": "FND-03-T003",
+              "title": "Function notation and evaluation"
+            },
+            {
+              "id": "FND-03-T004",
+              "title": "Piecewise-defined functions"
+            },
+            {
+              "id": "FND-03-T005",
+              "title": "Graph interpretation"
+            }
+          ]
+        },
+        {
+          "id": "FND-03-U002",
+          "title": "Graph properties",
+          "topics": [
+            {
+              "id": "FND-03-T006",
+              "title": "Zeros and intercepts"
+            },
+            {
+              "id": "FND-03-T007",
+              "title": "Increasing and decreasing intervals"
+            },
+            {
+              "id": "FND-03-T008",
+              "title": "Even and odd functions"
+            },
+            {
+              "id": "FND-03-T009",
+              "title": "Boundedness and extrema"
+            },
+            {
+              "id": "FND-03-T010",
+              "title": "Vertical and horizontal transformations"
+            }
+          ]
+        },
+        {
+          "id": "FND-03-U003",
+          "title": "Function operations",
+          "topics": [
+            {
+              "id": "FND-03-T011",
+              "title": "Sum, product and quotient of functions"
+            },
+            {
+              "id": "FND-03-T012",
+              "title": "Composition of functions"
+            },
+            {
+              "id": "FND-03-T013",
+              "title": "One-to-one functions"
+            },
+            {
+              "id": "FND-03-T014",
+              "title": "Inverse functions"
+            },
+            {
+              "id": "FND-03-T015",
+              "title": "Domain restrictions for inverses"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "FND-03-B002",
+      "title": "Algebraic Functions",
+      "units": [
+        {
+          "id": "FND-03-U004",
+          "title": "Linear and quadratic functions",
+          "topics": [
+            {
+              "id": "FND-03-T016",
+              "title": "Linear models"
+            },
+            {
+              "id": "FND-03-T017",
+              "title": "Slope and intercept interpretation"
+            },
+            {
+              "id": "FND-03-T018",
+              "title": "Quadratic graphs"
+            },
+            {
+              "id": "FND-03-T019",
+              "title": "Vertex form"
+            },
+            {
+              "id": "FND-03-T020",
+              "title": "Optimization of quadratic models"
+            }
+          ]
+        },
+        {
+          "id": "FND-03-U005",
+          "title": "Polynomials and rational functions",
+          "topics": [
+            {
+              "id": "FND-03-T021",
+              "title": "Polynomial zeros and multiplicity"
+            },
+            {
+              "id": "FND-03-T022",
+              "title": "End behavior of polynomials"
+            },
+            {
+              "id": "FND-03-T023",
+              "title": "Rational function domains"
+            },
+            {
+              "id": "FND-03-T024",
+              "title": "Vertical and horizontal asymptotes"
+            },
+            {
+              "id": "FND-03-T025",
+              "title": "Removable discontinuities"
+            }
+          ]
+        },
+        {
+          "id": "FND-03-U006",
+          "title": "Power and radical functions",
+          "topics": [
+            {
+              "id": "FND-03-T026",
+              "title": "Power-law graphs"
+            },
+            {
+              "id": "FND-03-T027",
+              "title": "Root functions"
+            },
+            {
+              "id": "FND-03-T028",
+              "title": "Absolute-value functions"
+            },
+            {
+              "id": "FND-03-T029",
+              "title": "Scaling laws"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "FND-03-B003",
+      "title": "Exponential and Logarithmic Functions",
+      "units": [
+        {
+          "id": "FND-03-U007",
+          "title": "Exponential functions",
+          "topics": [
+            {
+              "id": "FND-03-T030",
+              "title": "Exponential growth and decay"
+            },
+            {
+              "id": "FND-03-T031",
+              "title": "Natural exponential function"
+            },
+            {
+              "id": "FND-03-T032",
+              "title": "Exponential equations"
+            },
+            {
+              "id": "FND-03-T033",
+              "title": "Doubling time and half-life"
+            }
+          ]
+        },
+        {
+          "id": "FND-03-U008",
+          "title": "Logarithmic functions",
+          "topics": [
+            {
+              "id": "FND-03-T034",
+              "title": "Logarithm definitions and domains"
+            },
+            {
+              "id": "FND-03-T035",
+              "title": "Logarithm properties"
+            },
+            {
+              "id": "FND-03-T036",
+              "title": "Natural logarithms"
+            },
+            {
+              "id": "FND-03-T037",
+              "title": "Logarithmic equations"
+            },
+            {
+              "id": "FND-03-T038",
+              "title": "Logarithmic and semilogarithmic scales"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "FND-03-B004",
+      "title": "Trigonometric Functions",
+      "units": [
+        {
+          "id": "FND-03-U009",
+          "title": "Periodic graphs",
+          "topics": [
+            {
+              "id": "FND-03-T039",
+              "title": "Graphs of sine and cosine"
+            },
+            {
+              "id": "FND-03-T040",
+              "title": "Graphs of tangent and reciprocal functions"
+            },
+            {
+              "id": "FND-03-T041",
+              "title": "Amplitude and period"
+            },
+            {
+              "id": "FND-03-T042",
+              "title": "Phase shifts"
+            },
+            {
+              "id": "FND-03-T043",
+              "title": "Sinusoidal models"
+            }
+          ]
+        },
+        {
+          "id": "FND-03-U010",
+          "title": "Inverse trigonometric functions",
+          "topics": [
+            {
+              "id": "FND-03-T044",
+              "title": "Principal branches of inverse sine and cosine"
+            },
+            {
+              "id": "FND-03-T045",
+              "title": "Inverse tangent"
+            },
+            {
+              "id": "FND-03-T046",
+              "title": "Compositions and domain restrictions"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "FND-03-B005",
+      "title": "Sequences and the Transition to Calculus",
+      "units": [
+        {
+          "id": "FND-03-U011",
+          "title": "Sequences and sums",
+          "topics": [
+            {
+              "id": "FND-03-T047",
+              "title": "Sequence notation"
+            },
+            {
+              "id": "FND-03-T048",
+              "title": "Arithmetic sequences and finite sums"
+            },
+            {
+              "id": "FND-03-T049",
+              "title": "Geometric sequences and finite sums"
+            },
+            {
+              "id": "FND-03-T050",
+              "title": "Sigma notation"
+            },
+            {
+              "id": "FND-03-T051",
+              "title": "Informal convergence of sequences"
+            }
+          ]
+        },
+        {
+          "id": "FND-03-U012",
+          "title": "Rates and limits",
+          "topics": [
+            {
+              "id": "FND-03-T052",
+              "title": "Average rate of change"
+            },
+            {
+              "id": "FND-03-T053",
+              "title": "Secant slopes"
+            },
+            {
+              "id": "FND-03-T054",
+              "title": "Intuitive limits from tables and graphs"
+            },
+            {
+              "id": "FND-03-T055",
+              "title": "One-sided limits conceptually"
+            },
+            {
+              "id": "FND-03-T056",
+              "title": "Intuitive continuity"
+            },
+            {
+              "id": "FND-03-T057",
+              "title": "Tangent slope as a limiting rate"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

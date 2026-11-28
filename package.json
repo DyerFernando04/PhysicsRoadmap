@@ -1,6 +1,6 @@
 {
   "name": "physics-roadmap",
-  "version": "0.5.0",
+  "version": "0.6.0",
   "private": true,
   "type": "module",
   "engines": {
@@ -18,18 +18,18 @@
     "check": "npm run curriculum:validate && npm run test:curriculum && npm run typecheck && npm run test && npm run build"
   },
   "dependencies": {
-    "lucide-react": "^0.468.0",
     "react": "^19.1.0",
     "react-dom": "^19.1.0",
     "react-router-dom": "^7.6.0",
-    "zod": "^3.25.0",
-    "zustand": "^5.0.5"
+    "lucide-react": "^0.468.0",
+    "zustand": "^5.0.5",
+    "zod": "^3.25.0"
   },
   "devDependencies": {
-    "@tailwindcss/vite": "^4.1.0",
     "@types/react": "^19.1.0",
     "@types/react-dom": "^19.1.0",
     "@vitejs/plugin-react": "^4.5.0",
+    "@tailwindcss/vite": "^4.1.0",
     "tailwindcss": "^4.1.0",
     "typescript": "~5.8.3",
     "vite": "^6.3.5",

@@ -3,11 +3,14 @@
   "title": "Foundations of Physics",
   "level": "00",
   "area": "physics",
-  "version": 1,
+  "version": 2,
   "status": "draft",
   "prerequisites": {
     "required": [],
-    "recommended": []
+    "recommended": [
+      "FND-01",
+      "FND-02"
+    ]
   },
   "blocks": [
     {
@@ -71,6 +74,250 @@
             {
               "id": "FND-04-T009",
               "title": "Vector addition"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "FND-04-B003",
+      "title": "Physical Modeling and Estimates",
+      "units": [
+        {
+          "id": "FND-04-U004",
+          "title": "Measurement practice",
+          "topics": [
+            {
+              "id": "FND-04-T010",
+              "title": "Unit conversion and conversion factors"
+            },
+            {
+              "id": "FND-04-T011",
+              "title": "Prefixes and scientific notation in measurements"
+            },
+            {
+              "id": "FND-04-T012",
+              "title": "Precision versus accuracy"
+            },
+            {
+              "id": "FND-04-T013",
+              "title": "Estimation and Fermi problems"
+            }
+          ]
+        },
+        {
+          "id": "FND-04-U005",
+          "title": "Physical models",
+          "topics": [
+            {
+              "id": "FND-04-T014",
+              "title": "Physical systems and surroundings"
+            },
+            {
+              "id": "FND-04-T015",
+              "title": "Idealizations and assumptions"
+            },
+            {
+              "id": "FND-04-T016",
+              "title": "Independent and dependent variables"
+            },
+            {
+              "id": "FND-04-T017",
+              "title": "Checking limiting cases and units"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "FND-04-B004",
+      "title": "Vector Applications",
+      "units": [
+        {
+          "id": "FND-04-U006",
+          "title": "Vector operations",
+          "topics": [
+            {
+              "id": "FND-04-T018",
+              "title": "Unit vectors and basis directions"
+            },
+            {
+              "id": "FND-04-T019",
+              "title": "Vector subtraction"
+            },
+            {
+              "id": "FND-04-T020",
+              "title": "Multiplication by a scalar"
+            },
+            {
+              "id": "FND-04-T021",
+              "title": "Dot product and projections"
+            },
+            {
+              "id": "FND-04-T022",
+              "title": "Cross product and orientation"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "FND-04-B005",
+      "title": "A First View of Mechanics",
+      "units": [
+        {
+          "id": "FND-04-U007",
+          "title": "Motion and interactions",
+          "topics": [
+            {
+              "id": "FND-04-T023",
+              "title": "Reference frames"
+            },
+            {
+              "id": "FND-04-T024",
+              "title": "Position and displacement in physics"
+            },
+            {
+              "id": "FND-04-T025",
+              "title": "Speed and velocity conceptually"
+            },
+            {
+              "id": "FND-04-T026",
+              "title": "Acceleration conceptually"
+            },
+            {
+              "id": "FND-04-T027",
+              "title": "Force and free-body diagrams"
+            },
+            {
+              "id": "FND-04-T028",
+              "title": "Mass and weight"
+            }
+          ]
+        },
+        {
+          "id": "FND-04-U008",
+          "title": "Conservation concepts",
+          "topics": [
+            {
+              "id": "FND-04-T029",
+              "title": "Work and energy conceptually"
+            },
+            {
+              "id": "FND-04-T030",
+              "title": "Kinetic and potential energy"
+            },
+            {
+              "id": "FND-04-T031",
+              "title": "Conservation of energy"
+            },
+            {
+              "id": "FND-04-T032",
+              "title": "Momentum and impulse conceptually"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "FND-04-B006",
+      "title": "Matter, Waves and Fields",
+      "units": [
+        {
+          "id": "FND-04-U009",
+          "title": "Matter and thermal phenomena",
+          "topics": [
+            {
+              "id": "FND-04-T033",
+              "title": "Density and pressure"
+            },
+            {
+              "id": "FND-04-T034",
+              "title": "Temperature versus heat"
+            },
+            {
+              "id": "FND-04-T035",
+              "title": "States of matter"
+            },
+            {
+              "id": "FND-04-T036",
+              "title": "Thermal equilibrium conceptually"
+            }
+          ]
+        },
+        {
+          "id": "FND-04-U010",
+          "title": "Waves and light",
+          "topics": [
+            {
+              "id": "FND-04-T037",
+              "title": "Oscillations and periodic motion"
+            },
+            {
+              "id": "FND-04-T038",
+              "title": "Frequency and wavelength"
+            },
+            {
+              "id": "FND-04-T039",
+              "title": "Wave speed"
+            },
+            {
+              "id": "FND-04-T040",
+              "title": "Reflection and refraction conceptually"
+            }
+          ]
+        },
+        {
+          "id": "FND-04-U011",
+          "title": "Electric and magnetic phenomena",
+          "topics": [
+            {
+              "id": "FND-04-T041",
+              "title": "Electric charge"
+            },
+            {
+              "id": "FND-04-T042",
+              "title": "Current and potential difference"
+            },
+            {
+              "id": "FND-04-T043",
+              "title": "Simple electric circuits"
+            },
+            {
+              "id": "FND-04-T044",
+              "title": "Electric and magnetic fields conceptually"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "FND-04-B007",
+      "title": "Reading Physical Data",
+      "units": [
+        {
+          "id": "FND-04-U012",
+          "title": "Graphs and empirical relationships",
+          "topics": [
+            {
+              "id": "FND-04-T045",
+              "title": "Axes, units and scales"
+            },
+            {
+              "id": "FND-04-T046",
+              "title": "Interpreting slopes and intercepts"
+            },
+            {
+              "id": "FND-04-T047",
+              "title": "Linear versus nonlinear relationships"
+            },
+            {
+              "id": "FND-04-T048",
+              "title": "Estimating area under a graph"
+            },
+            {
+              "id": "FND-04-T049",
+              "title": "Recognizing scatter and trends"
             }
           ]
         }

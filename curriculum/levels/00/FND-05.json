@@ -1,0 +1,298 @@
+{
+  "id": "FND-05",
+  "title": "Mathematical and Scientific Reasoning",
+  "level": "00",
+  "area": "mathematics",
+  "version": 1,
+  "status": "draft",
+  "prerequisites": {
+    "required": [],
+    "recommended": [
+      "FND-01",
+      "FND-03",
+      "FND-04"
+    ]
+  },
+  "blocks": [
+    {
+      "id": "FND-05-B001",
+      "title": "Sets and Mathematical Language",
+      "units": [
+        {
+          "id": "FND-05-U001",
+          "title": "Sets and notation",
+          "topics": [
+            {
+              "id": "FND-05-T001",
+              "title": "Set membership and subsets"
+            },
+            {
+              "id": "FND-05-T002",
+              "title": "Set union and intersection"
+            },
+            {
+              "id": "FND-05-T003",
+              "title": "Set difference and complement"
+            },
+            {
+              "id": "FND-05-T004",
+              "title": "Cartesian products"
+            },
+            {
+              "id": "FND-05-T005",
+              "title": "Venn diagrams"
+            }
+          ]
+        },
+        {
+          "id": "FND-05-U002",
+          "title": "Statements and logic",
+          "topics": [
+            {
+              "id": "FND-05-T006",
+              "title": "Propositions and truth values"
+            },
+            {
+              "id": "FND-05-T007",
+              "title": "Negation, conjunction and disjunction"
+            },
+            {
+              "id": "FND-05-T008",
+              "title": "Implication and equivalence"
+            },
+            {
+              "id": "FND-05-T009",
+              "title": "Truth tables"
+            },
+            {
+              "id": "FND-05-T010",
+              "title": "Universal and existential quantifiers"
+            },
+            {
+              "id": "FND-05-T011",
+              "title": "Negation of quantified statements"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "FND-05-B002",
+      "title": "Arguments and Proof",
+      "units": [
+        {
+          "id": "FND-05-U003",
+          "title": "Mathematical reasoning",
+          "topics": [
+            {
+              "id": "FND-05-T012",
+              "title": "Definitions, axioms and theorems"
+            },
+            {
+              "id": "FND-05-T013",
+              "title": "Necessary and sufficient conditions"
+            },
+            {
+              "id": "FND-05-T014",
+              "title": "Direct proof"
+            },
+            {
+              "id": "FND-05-T015",
+              "title": "Proof by contrapositive"
+            },
+            {
+              "id": "FND-05-T016",
+              "title": "Proof by contradiction"
+            },
+            {
+              "id": "FND-05-T017",
+              "title": "Counterexamples"
+            },
+            {
+              "id": "FND-05-T018",
+              "title": "Mathematical induction"
+            }
+          ]
+        },
+        {
+          "id": "FND-05-U004",
+          "title": "Problem-solving strategies",
+          "topics": [
+            {
+              "id": "FND-05-T019",
+              "title": "Identifying knowns and unknowns"
+            },
+            {
+              "id": "FND-05-T020",
+              "title": "Choosing representations"
+            },
+            {
+              "id": "FND-05-T021",
+              "title": "Working with symbolic parameters"
+            },
+            {
+              "id": "FND-05-T022",
+              "title": "Checking special cases"
+            },
+            {
+              "id": "FND-05-T023",
+              "title": "Detecting invalid algebraic steps"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "FND-05-B003",
+      "title": "Counting and Data Literacy",
+      "units": [
+        {
+          "id": "FND-05-U005",
+          "title": "Elementary counting",
+          "topics": [
+            {
+              "id": "FND-05-T024",
+              "title": "Addition and multiplication principles"
+            },
+            {
+              "id": "FND-05-T025",
+              "title": "Permutations"
+            },
+            {
+              "id": "FND-05-T026",
+              "title": "Combinations"
+            },
+            {
+              "id": "FND-05-T027",
+              "title": "Binomial coefficients"
+            }
+          ]
+        },
+        {
+          "id": "FND-05-U006",
+          "title": "Descriptive reasoning",
+          "topics": [
+            {
+              "id": "FND-05-T028",
+              "title": "Mean, median and range"
+            },
+            {
+              "id": "FND-05-T029",
+              "title": "Relative frequency"
+            },
+            {
+              "id": "FND-05-T030",
+              "title": "Reading histograms"
+            },
+            {
+              "id": "FND-05-T031",
+              "title": "Association versus causation"
+            },
+            {
+              "id": "FND-05-T032",
+              "title": "Elementary probability and sample spaces"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "FND-05-B004",
+      "title": "Scientific Reasoning",
+      "units": [
+        {
+          "id": "FND-05-U007",
+          "title": "Evidence and models",
+          "topics": [
+            {
+              "id": "FND-05-T033",
+              "title": "Observations versus interpretations"
+            },
+            {
+              "id": "FND-05-T034",
+              "title": "Testable hypotheses"
+            },
+            {
+              "id": "FND-05-T035",
+              "title": "Model predictions"
+            },
+            {
+              "id": "FND-05-T036",
+              "title": "Controlled comparisons"
+            },
+            {
+              "id": "FND-05-T037",
+              "title": "Reproducibility and independent verification"
+            },
+            {
+              "id": "FND-05-T038",
+              "title": "Uncertainty and strength of evidence"
+            }
+          ]
+        },
+        {
+          "id": "FND-05-U008",
+          "title": "Research and communication",
+          "topics": [
+            {
+              "id": "FND-05-T039",
+              "title": "Distinguishing primary and secondary sources"
+            },
+            {
+              "id": "FND-05-T040",
+              "title": "Evaluating scientific claims"
+            },
+            {
+              "id": "FND-05-T041",
+              "title": "Documenting assumptions"
+            },
+            {
+              "id": "FND-05-T042",
+              "title": "Explaining a derivation step by step"
+            },
+            {
+              "id": "FND-05-T043",
+              "title": "Academic attribution and citation"
+            },
+            {
+              "id": "FND-05-T044",
+              "title": "Recognizing limitations of a model"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "FND-05-B005",
+      "title": "Independent Learning Skills",
+      "units": [
+        {
+          "id": "FND-05-U009",
+          "title": "Active problem solving",
+          "topics": [
+            {
+              "id": "FND-05-T045",
+              "title": "Reconstructing results without notes"
+            },
+            {
+              "id": "FND-05-T046",
+              "title": "Solving unfamiliar problems before consulting solutions"
+            },
+            {
+              "id": "FND-05-T047",
+              "title": "Diagnosing conceptual and algebraic errors"
+            },
+            {
+              "id": "FND-05-T048",
+              "title": "Testing understanding with examples"
+            },
+            {
+              "id": "FND-05-T049",
+              "title": "Revisiting earlier material through retrieval practice"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -3,11 +3,13 @@
   "title": "Differential Calculus",
   "level": "01",
   "area": "mathematics",
-  "version": 1,
+  "version": 2,
   "status": "draft",
   "prerequisites": {
     "required": [],
-    "recommended": []
+    "recommended": [
+      "FND-03"
+    ]
   },
   "blocks": [
     {

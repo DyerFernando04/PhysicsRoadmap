@@ -1,0 +1,310 @@
+{
+  "id": "FND-02",
+  "title": "Geometry and Trigonometry",
+  "level": "00",
+  "area": "mathematics",
+  "version": 1,
+  "status": "draft",
+  "prerequisites": {
+    "required": [
+      "FND-01"
+    ],
+    "recommended": []
+  },
+  "blocks": [
+    {
+      "id": "FND-02-B001",
+      "title": "Euclidean Geometry",
+      "units": [
+        {
+          "id": "FND-02-U001",
+          "title": "Basic objects",
+          "topics": [
+            {
+              "id": "FND-02-T001",
+              "title": "Points, lines and planes"
+            },
+            {
+              "id": "FND-02-T002",
+              "title": "Angles and angle relationships"
+            },
+            {
+              "id": "FND-02-T003",
+              "title": "Parallel and perpendicular lines"
+            },
+            {
+              "id": "FND-02-T004",
+              "title": "Geometric constructions"
+            }
+          ]
+        },
+        {
+          "id": "FND-02-U002",
+          "title": "Triangles",
+          "topics": [
+            {
+              "id": "FND-02-T005",
+              "title": "Triangle angle sum"
+            },
+            {
+              "id": "FND-02-T006",
+              "title": "Congruence criteria"
+            },
+            {
+              "id": "FND-02-T007",
+              "title": "Similarity criteria"
+            },
+            {
+              "id": "FND-02-T008",
+              "title": "Pythagorean theorem"
+            },
+            {
+              "id": "FND-02-T009",
+              "title": "Triangle inequality"
+            }
+          ]
+        },
+        {
+          "id": "FND-02-U003",
+          "title": "Plane figures",
+          "topics": [
+            {
+              "id": "FND-02-T010",
+              "title": "Quadrilateral properties"
+            },
+            {
+              "id": "FND-02-T011",
+              "title": "Polygon interior angles"
+            },
+            {
+              "id": "FND-02-T012",
+              "title": "Perimeters and areas"
+            },
+            {
+              "id": "FND-02-T013",
+              "title": "Circles, chords and tangents"
+            },
+            {
+              "id": "FND-02-T014",
+              "title": "Arc length and sector area"
+            }
+          ]
+        },
+        {
+          "id": "FND-02-U004",
+          "title": "Solid geometry",
+          "topics": [
+            {
+              "id": "FND-02-T015",
+              "title": "Prisms and cylinders"
+            },
+            {
+              "id": "FND-02-T016",
+              "title": "Pyramids and cones"
+            },
+            {
+              "id": "FND-02-T017",
+              "title": "Spheres"
+            },
+            {
+              "id": "FND-02-T018",
+              "title": "Surface area and volume"
+            },
+            {
+              "id": "FND-02-T019",
+              "title": "Geometric scaling"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "FND-02-B002",
+      "title": "Coordinate Geometry",
+      "units": [
+        {
+          "id": "FND-02-U005",
+          "title": "Cartesian plane",
+          "topics": [
+            {
+              "id": "FND-02-T020",
+              "title": "Cartesian coordinates"
+            },
+            {
+              "id": "FND-02-T021",
+              "title": "Distance between two points"
+            },
+            {
+              "id": "FND-02-T022",
+              "title": "Midpoint and section formulas"
+            },
+            {
+              "id": "FND-02-T023",
+              "title": "Slope of a line"
+            }
+          ]
+        },
+        {
+          "id": "FND-02-U006",
+          "title": "Lines and conics",
+          "topics": [
+            {
+              "id": "FND-02-T024",
+              "title": "Equation of a straight line"
+            },
+            {
+              "id": "FND-02-T025",
+              "title": "Intersections of lines"
+            },
+            {
+              "id": "FND-02-T026",
+              "title": "Distance from a point to a line"
+            },
+            {
+              "id": "FND-02-T027",
+              "title": "Circle equations"
+            },
+            {
+              "id": "FND-02-T028",
+              "title": "Parabolas in standard form"
+            },
+            {
+              "id": "FND-02-T029",
+              "title": "Ellipses and hyperbolas in standard form"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "FND-02-B003",
+      "title": "Trigonometric Foundations",
+      "units": [
+        {
+          "id": "FND-02-U007",
+          "title": "Angles and ratios",
+          "topics": [
+            {
+              "id": "FND-02-T030",
+              "title": "Degrees and radians"
+            },
+            {
+              "id": "FND-02-T031",
+              "title": "Right-triangle trigonometric ratios"
+            },
+            {
+              "id": "FND-02-T032",
+              "title": "Special-angle values"
+            },
+            {
+              "id": "FND-02-T033",
+              "title": "Unit circle"
+            },
+            {
+              "id": "FND-02-T034",
+              "title": "Signs of trigonometric functions"
+            }
+          ]
+        },
+        {
+          "id": "FND-02-U008",
+          "title": "Identities",
+          "topics": [
+            {
+              "id": "FND-02-T035",
+              "title": "Reciprocal and quotient identities"
+            },
+            {
+              "id": "FND-02-T036",
+              "title": "Pythagorean identities"
+            },
+            {
+              "id": "FND-02-T037",
+              "title": "Symmetry and periodicity identities"
+            },
+            {
+              "id": "FND-02-T038",
+              "title": "Angle sum and difference formulas"
+            },
+            {
+              "id": "FND-02-T039",
+              "title": "Double-angle and half-angle formulas"
+            }
+          ]
+        },
+        {
+          "id": "FND-02-U009",
+          "title": "Triangle applications",
+          "topics": [
+            {
+              "id": "FND-02-T040",
+              "title": "Solving right triangles"
+            },
+            {
+              "id": "FND-02-T041",
+              "title": "Law of sines"
+            },
+            {
+              "id": "FND-02-T042",
+              "title": "Law of cosines"
+            },
+            {
+              "id": "FND-02-T043",
+              "title": "Triangle area from two sides and an angle"
+            },
+            {
+              "id": "FND-02-T044",
+              "title": "Ambiguous case of the law of sines"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "FND-02-B004",
+      "title": "Trigonometric Equations and Coordinates",
+      "units": [
+        {
+          "id": "FND-02-U010",
+          "title": "Equations",
+          "topics": [
+            {
+              "id": "FND-02-T045",
+              "title": "Principal angle solutions"
+            },
+            {
+              "id": "FND-02-T046",
+              "title": "General periodic solutions"
+            },
+            {
+              "id": "FND-02-T047",
+              "title": "Equations using trigonometric identities"
+            }
+          ]
+        },
+        {
+          "id": "FND-02-U011",
+          "title": "Coordinate representations",
+          "topics": [
+            {
+              "id": "FND-02-T048",
+              "title": "Polar coordinates"
+            },
+            {
+              "id": "FND-02-T049",
+              "title": "Cartesian-polar conversion"
+            },
+            {
+              "id": "FND-02-T050",
+              "title": "Three-dimensional Cartesian coordinates"
+            },
+            {
+              "id": "FND-02-T051",
+              "title": "Geometric direction angles"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

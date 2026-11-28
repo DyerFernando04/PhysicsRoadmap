@@ -1,6 +1,6 @@
 # Physics Roadmap
 
-From fundamentals to research. An open-learning tracker for physics, starting with a development preview (v0.5.0).
+From fundamentals to research. An open-learning tracker for physics, starting with a development preview (v0.6.0).
 
 ## Run locally
 
@@ -26,7 +26,7 @@ The first installation generates `package-lock.json`; commit it after validating
 
 - Responsive desktop sidebar and mobile navigation; seven routes using HashRouter.
 - Light, dark and system appearance, saved locally.
-- Four draft courses, 36 sample topics; search, expandable blocks, checkboxes, progress and basic prerequisites.
+- Five expanded foundation courses and three introductory sample courses; search, expandable blocks, checkboxes, progress and basic prerequisites.
 - LocalStorage preview for topic completion and appearance; real progress displayed on Overview and Statistics. No fabricated history.
 - Habit tracking, period statistics and derived achievements are functional; backup tools are available; the full curriculum remains planned.
 
@@ -62,3 +62,7 @@ npm run check
 ```
 
 The CI workflow uses `npm ci` and requires a committed `package-lock.json`. Deployment is manual until the curriculum is ready. See [deployment instructions](docs/DEPLOYMENT.md). No user progress is uploaded to GitHub by the application. Do not commit personal backup files.
+
+## v0.6.0 — Level 00 foundations
+
+The five Level 00 courses are now available as draft syllabi. Existing topic IDs are unchanged. See [curriculum design notes](docs/CURRICULUM.md). The Level 01 courses remain previews. The Vitest command is scoped to `tests/` to avoid collecting the separate Node.js curriculum tests.

@@ -39,3 +39,8 @@
 - [x] CI and manual Pages workflow configuration
 - [ ] Verify npm build, GitHub Actions and browser behavior
 - [ ] Complete academic curriculum, review accessibility and publish stable release
+
+## Phase 07 — Curriculum expansion
+- [x] Level 00 foundation drafts (v0.6.0)
+- [ ] Academic review and full Level 01 curricula
+- [ ] Levels 02–05 and release review
