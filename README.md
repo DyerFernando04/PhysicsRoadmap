@@ -1,6 +1,6 @@
 # Physics Roadmap
 
-From fundamentals to research. An open-learning tracker for physics, starting with a development preview (v0.4.0).
+From fundamentals to research. An open-learning tracker for physics, starting with a development preview (v0.5.0).
 
 ## Run locally
 
@@ -28,9 +28,9 @@ The first installation generates `package-lock.json`; commit it after validating
 - Light, dark and system appearance, saved locally.
 - Four draft courses, 36 sample topics; search, expandable blocks, checkboxes, progress and basic prerequisites.
 - LocalStorage preview for topic completion and appearance; real progress displayed on Overview and Statistics. No fabricated history.
-- Habit tracking, period statistics and derived achievements are functional; backup and the full curriculum remain planned.
+- Habit tracking, period statistics and derived achievements are functional; backup tools are available; the full curriculum remains planned.
 
-This is a development preview. Do not depend on it for irreplaceable long-term progress: backup and migrations are not yet implemented. Clearing browser data will remove local progress. Multiple tabs may overwrite one another. The source repository is public; this archive does not deploy a site.
+This is a development preview. Export JSON backups regularly, especially before changing browser, origin or versions. Clearing browser data removes local progress and recovery snapshots. Conflicting snapshots from another tab are detected on write (this is not transactional multi-tab synchronization). The source repository is public; this archive does not deploy a site.
 
 See `docs/ARCHITECTURE.md` and `docs/ROADMAP.md`.
 
@@ -49,3 +49,16 @@ Daily goals (time, topics or both), scheduled rest days, study sessions, streaks
 ## Statistics and achievements (v0.4.0)
 
 7-, 30- and 90-day statistics, study time by course, learning versus review, cumulative tracked topics, lifetime consistency and academic coverage. Thirteen milestones are derived from the existing records; corrections may change unlocked status. No storage changes or additional dependencies. Historical topic counts exclude prior knowledge and activity before v0.3.0.
+
+
+## Data management and quality (v0.5.0)
+
+Settings → Data & backup exports a versioned JSON backup and restores validated backups after an explicit confirmation. Restore replaces, not merges, personal data. The previous persisted snapshot is retained in a separate recovery key before restore/reset; if the copy or replacement cannot be written, the operation fails. A recovery copy is local, not a substitute for an external backup. Raw saved snapshots from earlier versions can be imported if valid. Reset requires typing RESET and keeps the current appearance. Storage schema version 1 retains the original browser key and supports unversioned saves from v0.1–v0.4. Unknown future formats are rejected. Unknown curriculum IDs are preserved for future migrations, not mapped automatically.
+
+```sh
+npm run curriculum:validate
+npm run test:curriculum
+npm run check
+```
+
+The CI workflow uses `npm ci` and requires a committed `package-lock.json`. Deployment is manual until the curriculum is ready. See [deployment instructions](docs/DEPLOYMENT.md). No user progress is uploaded to GitHub by the application. Do not commit personal backup files.

@@ -1,9 +1,9 @@
 import {dayKey,scheduleGoal,isDay,type Goal,type StudySession} from '../domain/activity/habits';
 import { create } from 'zustand';
-import { load, save, type SavedData, type Theme } from '../services/storageService';
+import { load, writeSnapshot, freshData, parseSavedData, type SavedData, type Theme } from '../services/storageService';
 import { allTopics, courses, topicIds } from '../services/curriculumService';
 interface LearningState extends SavedData {
-  warning:string|null; toggleTopic:(id:string,prior?:boolean)=>void;
+  warning:string|null; storageBlocked:boolean; dataRevision:number; restoreData:(data:SavedData)=>string|null; resetData:()=>string|null; exportData:()=>SavedData; toggleTopic:(id:string,prior?:boolean)=>void;
   setResumeTopic:(id:string)=>void;
   logSession:(session:Omit<StudySession,'id'|'createdAt'>)=>boolean;
   deleteSession:(id:string)=>void;
@@ -12,16 +12,30 @@ interface LearningState extends SavedData {
   toggleCustomCourse:(id:string)=>void;
 }
 const loaded=load();
+function write(data:SavedData,expected:string|null,recover=false){try{return writeSnapshot(window.localStorage,data,expected,recover);}catch{return {ok:false as const,message:'Browser storage is unavailable.'};}}
 export const useLearningStore=create<LearningState>((set,get)=>{
-  function update(patch:Partial<SavedData>) {
+  let expectedRaw=loaded.raw,blocked=loaded.blocked;
+  function snapshot():SavedData {
     const {completed,theme,prior,activePath,customCourses,lastStudied,resumeTopicId,habits}=get();
-    const data:SavedData={completed,theme,prior,activePath,customCourses,lastStudied,resumeTopicId,habits,...patch};
-    const warning=loaded.warning??(save(data)?null:'Changes could not be saved. They will be lost when this page closes.');
-    set({...data,warning});
+    return {completed,theme,prior,activePath,customCourses,lastStudied,resumeTopicId,habits};
   }
-  // Save the initial tracking date even if the first visit has no activity.
-  const initialWarning=loaded.warning??(save(loaded.data)?null:'Changes could not be saved.');
-  return {...loaded.data,warning:initialWarning,
+  function persist(data:SavedData,recover=false):string|null {
+    if(blocked&&!recover)return 'Automatic saving is blocked. Restore a backup or reload after resolving the storage problem.';
+    const result=write(data,expectedRaw,recover);
+    if(!result.ok){set({warning:result.message});return result.message;}
+    expectedRaw=result.raw;blocked=false;set({...data,warning:null,storageBlocked:false});return null;
+  }
+  function update(patch:Partial<SavedData>) {
+    const data={...snapshot(),...patch};
+    const error=persist(data);
+    if(error)set({...data,warning:error});
+  }
+  let initialWarning=loaded.warning;
+  if(!blocked){const result=write(loaded.data,expectedRaw);if(result.ok)expectedRaw=result.raw;else initialWarning=result.message;}
+  return {...loaded.data,warning:initialWarning,storageBlocked:blocked,dataRevision:0,
+    exportData:snapshot,
+    restoreData(data){try{const error=persist(parseSavedData(data),true);if(!error)set({dataRevision:get().dataRevision+1});return error;}catch{return 'Invalid backup data.';}},
+    resetData(){const error=persist({...freshData(),theme:get().theme},true);if(!error)set({dataRevision:get().dataRevision+1});return error;},
     toggleTopic(id,asPrior=false) {
       if(!topicIds.has(id))return;
       let resumeTopicId=get().resumeTopicId;

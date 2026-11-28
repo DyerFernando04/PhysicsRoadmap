@@ -17,7 +17,7 @@ export function weekday(day:string):number {return (new Date(day+'T00:00:00Z').g
 export function createHabits(now=new Date(),timeZone=Intl.DateTimeFormat().resolvedOptions().timeZone):Habits {
  return {timeZone,goals:[{effectiveFrom:dayKey(now,timeZone),mode:'time',minutes:60,topics:3,studyDays:[0,1,2,3,4,5,6]}],sessions:[],topicDays:{}};
 }
-export function goalAt(goals:Goal[],day:string):Goal|undefined {return [...goals].reverse().find(g=>g.effectiveFrom<=day);}
+export function goalAt(goals:Goal[],day:string):Goal|undefined {let lo=0,hi=goals.length;while(lo<hi){const mid=(lo+hi)>>>1;if(goals[mid].effectiveFrom<=day)lo=mid+1;else hi=mid;}return goals[lo-1];}
 export function scheduleGoal(goals:Goal[],goal:Omit<Goal,'effectiveFrom'>,today:string):Goal[] {
  const effectiveFrom=shiftDay(today,1);return [...goals.filter(g=>g.effectiveFrom<effectiveFrom),{...goal,effectiveFrom}];
 }

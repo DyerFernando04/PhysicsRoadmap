@@ -28,3 +28,14 @@
 
 ## Phase 06 — Quality and release
 - [ ] Accessibility, responsive browser tests, storage tests, CI and deployment
+
+
+## Phase 06 — v0.5.0
+- [x] Versioned backup export/import with review and confirmation
+- [x] Local recovery snapshot and guarded reset
+- [x] Storage migration and conflict checks
+- [x] Curriculum validator and tests
+- [x] Keyboard focus and selected activity-cell state
+- [x] CI and manual Pages workflow configuration
+- [ ] Verify npm build, GitHub Actions and browser behavior
+- [ ] Complete academic curriculum, review accessibility and publish stable release

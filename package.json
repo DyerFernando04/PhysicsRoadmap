@@ -1,10 +1,38 @@
 {
   "name": "physics-roadmap",
-  "version": "0.4.0",
+  "version": "0.5.0",
   "private": true,
   "type": "module",
-  "engines": { "node": "^22.12.0 || >=24.0.0" },
-  "scripts": { "dev": "vite", "build": "tsc --noEmit && vite build", "preview": "vite preview", "typecheck": "tsc --noEmit", "test": "vitest run" },
-  "dependencies": { "react": "^19.1.0", "react-dom": "^19.1.0", "react-router-dom": "^7.6.0", "lucide-react": "^0.468.0", "zustand": "^5.0.5", "zod": "^3.25.0" },
-  "devDependencies": { "@types/react": "^19.1.0", "@types/react-dom": "^19.1.0", "@vitejs/plugin-react": "^4.5.0", "@tailwindcss/vite": "^4.1.0", "tailwindcss": "^4.1.0", "typescript": "~5.8.3", "vite": "^6.3.5", "vitest": "^3.2.0" }
+  "engines": {
+    "node": "^22.12.0 || >=24.0.0"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run tests/",
+    "curriculum:validate": "node scripts/validate-curriculum.mjs",
+    "curriculum:report": "node scripts/validate-curriculum.mjs",
+    "test:curriculum": "node --test scripts/curriculum-validator.test.mjs",
+    "check": "npm run curriculum:validate && npm run test:curriculum && npm run typecheck && npm run test && npm run build"
+  },
+  "dependencies": {
+    "lucide-react": "^0.468.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "react-router-dom": "^7.6.0",
+    "zod": "^3.25.0",
+    "zustand": "^5.0.5"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.1.0",
+    "@types/react": "^19.1.0",
+    "@types/react-dom": "^19.1.0",
+    "@vitejs/plugin-react": "^4.5.0",
+    "tailwindcss": "^4.1.0",
+    "typescript": "~5.8.3",
+    "vite": "^6.3.5",
+    "vitest": "^3.2.0"
+  }
 }
