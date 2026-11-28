@@ -14,7 +14,7 @@ export function PathsPage(){
       const ids=pathTopicIds(p.courseIds),n=countCompleted(ids,completed),selected=active.id===p.id;
       return <section className="panel" key={p.id}><div className="icon-tile"><Route size={24}/></div><h2>{p.title}</h2><p className="muted">{p.description}</p><ProgressBar value={calculateProgress(n,ids.length)}/><p className="muted">{n}/{ids.length} topics · {p.courseIds.length} courses</p><button className="path-button" disabled={selected} onClick={()=>setActivePath(p.id)}>{selected?'Active path':'Select path'}</button></section>;
     })}</div>
-    <section className="panel"><h2>Active path · {active.title}</h2>{courses.filter(c=>active.courseIds.includes(c.id)).map(c=><Link className="result-row" key={c.id} to={`/curriculum/course/${c.id}`}><strong>{c.title}</strong></Link>)}{!active.courseIds.length&&<p className="muted">Choose courses below to start.</p>}</section>
+    <section className="panel"><h2>Active path · {active.title}</h2>{active.courseIds.flatMap(id=>courses.filter(c=>c.id===id)).map(c=><Link className="result-row" key={c.id} to={`/curriculum/course/${c.id}`}><strong>{c.title}</strong></Link>)}{!active.courseIds.length&&<p className="muted">Choose courses below to start.</p>}</section>
     <section className="panel"><h2>Customize your path</h2>{courses.map(c=><label className="topic-row" key={c.id}><input type="checkbox" checked={customCourses.includes(c.id)} onChange={()=>toggleCustomCourse(c.id)}/><span>{c.title}</span></label>)}</section>
   </>;
 }

@@ -1,0 +1,22 @@
+name: Curriculum correction or suggestion
+description: Suggest a missing topic, correction, or better academic sequence.
+title: '[Curriculum] '
+body:
+  - type: input
+    id: location
+    attributes:
+      label: Course or topic ID
+      placeholder: PHY-13 or PHY-13-T001
+    validations:
+      required: true
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: Proposed change and reason
+    validations:
+      required: true
+  - type: textarea
+    id: references
+    attributes:
+      label: Supporting references (optional)
+      description: Link to a syllabus, textbook chapter, or relevant article. Do not upload copyrighted materials.

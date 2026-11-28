@@ -7,9 +7,9 @@ export type Theme = 'light' | 'dark' | 'system';
 export interface SavedData {
   completed: Record<string,string>; theme: Theme;
   prior: Record<string,boolean>; activePath: string; customCourses: string[];
-  lastStudied: Record<string,string>; resumeTopicId: string | null; habits: Habits;
+  lastStudied: Record<string,string>; resumeTopicId: string | null; habits: Habits; onboardingDone: boolean;
 }
-export function freshData(): SavedData {return {completed:{},theme:'system',prior:{},activePath:'physics-from-zero',customCourses:[],lastStudied:{},resumeTopicId:null,habits:createHabits()};}
+export function freshData(): SavedData {return {completed:{},theme:'system',prior:{},activePath:'physics-from-zero',customCourses:[],lastStudied:{},resumeTopicId:null,habits:createHabits(),onboardingDone:false};}
 export const initialData = freshData();
 const safeKey=(key:string)=>key.length>0&&!Object.hasOwn(Object.prototype,key)&&key!=='prototype';
 function record(x:unknown): x is Record<string,unknown> {return !!x&&typeof x==='object'&&!Array.isArray(x)&&Object.keys(x).every(safeKey);}
@@ -27,9 +27,10 @@ export function parseSavedData(value:unknown): SavedData {
   if(!dateRecord(lastStudied)||typeof (x.activePath??'')!=='string')throw new Error('Invalid activity');
   const resumeTopicId=x.resumeTopicId??null;
   if(resumeTopicId!==null&&(typeof resumeTopicId!=='string'||!safeKey(resumeTopicId)))throw new Error('Invalid study point');
+  if(x.onboardingDone!==undefined&&typeof x.onboardingDone!=='boolean')throw new Error('Invalid onboarding status');
   const habits=parseHabits(x.habits);
   if(!record(habits.topicDays)||Object.keys(habits.topicDays).some(id=>!Object.hasOwn(x.completed!,id)||prior[id]===true))throw new Error('Topic activity must refer to a completed, non-prior topic');
-  return {completed:x.completed,theme:x.theme!,prior,activePath:x.activePath??initialData.activePath,customCourses:[...new Set(customCourses)],lastStudied,resumeTopicId,habits};
+  return {completed:x.completed,theme:x.theme!,prior,activePath:x.activePath??initialData.activePath,customCourses:[...new Set(customCourses)],lastStudied,resumeTopicId,habits,onboardingDone:x.onboardingDone??true};
 }
 export function serialize(data:SavedData):string {return JSON.stringify({...data,schemaVersion:SCHEMA_VERSION});}
 export function load(): {data:SavedData;warning:string|null;raw:string|null;blocked:boolean} {

@@ -1,4 +1,4 @@
-name: Deploy preview to GitHub Pages
+name: Deploy Physics Roadmap to GitHub Pages
 on:
   workflow_dispatch:
 permissions:

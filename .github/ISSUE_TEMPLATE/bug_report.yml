@@ -1,0 +1,25 @@
+name: Report a bug
+description: Report a reproducible problem with the tracker.
+title: '[Bug] '
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What happened?
+      description: Describe the expected and actual behavior. Do not attach personal backups or private information.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: '1. Open ...'
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Browser, OS and app version
+      placeholder: 'Firefox / Android / v1.0.0-rc.1'
+    validations:
+      required: true

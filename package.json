@@ -1,6 +1,6 @@
 {
   "name": "physics-roadmap",
-  "version": "0.10.0",
+  "version": "1.0.0-rc.1",
   "private": true,
   "type": "module",
   "engines": {
@@ -15,7 +15,8 @@
     "curriculum:validate": "node scripts/validate-curriculum.mjs",
     "curriculum:report": "node scripts/validate-curriculum.mjs",
     "test:curriculum": "node --test scripts/curriculum-validator.test.mjs",
-    "check": "npm run curriculum:validate && npm run test:curriculum && npm run typecheck && npm run test && npm run build"
+    "check": "npm run curriculum:validate && npm run curriculum:audit && npm run test:curriculum && npm run typecheck && npm run test && npm run build",
+    "curriculum:audit": "node scripts/audit-curriculum.mjs"
   },
   "dependencies": {
     "react": "^19.1.0",

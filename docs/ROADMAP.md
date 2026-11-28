@@ -52,3 +52,14 @@
 ## Post-launch — Specializations & Research
 - [ ] Prioritize Level 05 based on community feedback; no specialization topics are required for the first release.
 - [ ] Review educational content, exercises, references and optional synchronization separately.
+
+## Release candidate — v1.0.0-rc.1
+- [x] First-run setup and legacy-user handling
+- [x] About, privacy explanation and public issue templates
+- [x] Structural curriculum audit and duplicate-title report
+- [x] Search indexing and bounded results; path order correction
+- [x] Responsive CSS and social preview metadata
+- [ ] Complete production build and browser acceptance
+- [ ] Real screenshots, licensing adoption and maintainer academic review
+- [ ] Manual Pages deployment and published-site acceptance
+- [ ] v1.0.0 release tag after verification

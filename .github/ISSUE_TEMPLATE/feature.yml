@@ -1,0 +1,25 @@
+name: Feature or specialization request
+description: Suggest a feature or a future research roadmap.
+title: '[Suggestion] '
+body:
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Type of request
+      options:
+        - Tracker or interface
+        - Learning path
+        - Specialization or research area
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: request
+    attributes:
+      label: What would help you learn, and why?
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Suggested scope or example (optional)

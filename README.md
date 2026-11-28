@@ -1,38 +1,51 @@
 # Physics Roadmap
 
-From fundamentals to research. An open-learning tracker for physics, starting with a development preview (v0.10.0).
+**From fundamentals to research.**
 
-## Run locally
+Physics Roadmap is an independent, browser-based learning tracker for physics. Explore **56 draft courses and 2,679 learning objectives** across pre-university foundations, undergraduate physics, and graduate physics. Choose a learning path, track topics, build study habits, and resume exactly where you left off.
 
-Install Node.js 24 LTS (or a compatible Node.js 22 release >=22.12) and npm. From the repository root:
+**Status:** v1.0.0-rc.1 — release candidate. Intended public URL: https://dyerfernando04.github.io/PhysicsRoadmap/ (deployment pending maintainer verification).
+
+## Features
+
+- Searchable curriculum with course, block, unit and topic progress; advisory prerequisites.
+- Four predefined learning paths, custom paths, prior knowledge and resume bookmarks.
+- Daily goals, scheduled rest days, manually logged learning/review sessions and activity heatmap.
+- Historical statistics and 13 derived achievements.
+- Responsive desktop/mobile navigation, light/dark/system themes and first-run setup.
+- Local storage, versioned JSON backups, safe restore and recovery. No account, backend or application analytics.
+
+The tracker does not provide lessons, solutions, certificates or accreditation. Completion is self-reported and the curriculum remains a draft. Research specializations are planned for after community feedback.
+
+## Quick start
+
+Install Node.js 24 LTS (or a supported Node 22 release >=22.12), then:
 
 ```sh
 npm install
 npm run dev
 ```
 
-Open the URL printed by Vite (normally http://localhost:5173). Stop the server with Ctrl+C.
+Open the URL printed by Vite. For the production build:
 
 ```sh
-npm run typecheck
-npm run test
-npm run build
+npm run check
 npm run preview
 ```
 
-The first installation generates `package-lock.json`; commit it after validating the dependencies. No dependencies or production build are included in this archive. The npm registry was unavailable in the generation environment, so the React build and Vitest suite have not been executed there.
+Commit the npm lockfile; CI uses `npm ci`. Export backups before switching browser, site origin or device. Do not commit personal backups. Clearing browser data removes local progress. Restore replaces, rather than merges, data.
 
-## Scope
+## Project and feedback
 
-- Responsive desktop sidebar and mobile navigation; seven routes using HashRouter.
-- Light, dark and system appearance, saved locally.
-- 56 draft courses across Levels 00–04; search, expandable blocks, checkboxes, progress and basic prerequisites.
-- LocalStorage preview for topic completion and appearance; real progress displayed on Overview and Statistics. No fabricated history.
-- Habit tracking, period statistics and derived achievements are functional; backup tools are available; specialization roadmaps are deferred until after initial community feedback.
+- [Curriculum design and sources](docs/CURRICULUM.md) · [Academic audit](docs/CURRICULUM-AUDIT.md)
+- [Architecture](docs/ARCHITECTURE.md) · [Roadmap](docs/ROADMAP.md)
+- [Release checklist](docs/RELEASE-CHECKLIST.md) · [Deployment](docs/DEPLOYMENT.md)
+- [Report a bug or suggest a topic](https://github.com/DyerFernando04/PhysicsRoadmap/issues/new/choose) · [Contributing](CONTRIBUTING.md)
+- [Licensing proposal](docs/LICENSING.md): MIT code / CC BY 4.0 original curriculum, pending maintainer adoption.
 
-This is a development preview. Export JSON backups regularly, especially before changing browser, origin or versions. Clearing browser data removes local progress and recovery snapshots. Conflicting snapshots from another tab are detected on write (this is not transactional multi-tab synchronization). The source repository is public; this archive does not deploy a site.
+GitHub Issues are public. Do not include personal learning data. Real application screenshots will be added after browser acceptance; see [capture instructions](docs/screenshots/README.md).
 
-See `docs/ARCHITECTURE.md` and `docs/ROADMAP.md`.
+## Development history
 
 ## v0.2.0 — Core tracker preview
 
