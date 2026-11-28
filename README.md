@@ -1,6 +1,6 @@
 # Physics Roadmap
 
-From fundamentals to research. An open-learning tracker for physics, starting with a development preview (v0.2.0).
+From fundamentals to research. An open-learning tracker for physics, starting with a development preview (v0.2.1).
 
 ## Run locally
 
@@ -28,12 +28,16 @@ The first installation generates `package-lock.json`; commit it after validating
 - Light, dark and system appearance, saved locally.
 - Four draft courses, 36 sample topics; search, expandable blocks, checkboxes, progress and basic prerequisites.
 - LocalStorage preview for topic completion and appearance; real progress displayed on Overview and Statistics. No fabricated history.
-- Activity, daily goals, streaks, achievements, path selection, backup, and the full curriculum are not yet implemented. The visible roadmap and activity placeholders are illustrative, not working features.
+- Activity, daily goals, streaks, achievements, backup, and the full curriculum are not yet implemented. The visible roadmap and activity placeholders are illustrative, not working features.
 
-This is a development preview. Do not depend on it for irreplaceable long-term progress: backup and migrations are not yet implemented. Clearing browser data will remove local progress. Multiple tabs may overwrite one another. No public GitHub repository or deployment is created by this archive.
+This is a development preview. Do not depend on it for irreplaceable long-term progress: backup and migrations are not yet implemented. Clearing browser data will remove local progress. Multiple tabs may overwrite one another. The source repository is public; this archive does not deploy a site.
 
 See `docs/ARCHITECTURE.md` and `docs/ROADMAP.md`.
 
 ## v0.2.0 — Core tracker preview
 
 Adds selectable and custom learning paths, prior-knowledge marking, level filtering, unit and prerequisite progress, recent-course ordering and required-prerequisite cycle validation. The sample curriculum is unchanged. Storage retains the v0.1 key and reads the old format. Study sessions, goals, streaks and backups remain planned. Local progress is specific to the browser origin; retain the same localhost URL/port when testing updates.
+
+## v0.2.1 — Resume learning
+
+Overview links directly to the saved pending topic or the next unfinished topic after the last normal completion. Use the bookmark beside a pending topic to save it without completing it. Prior knowledge does not move the study point. After finishing the current course, the active path supplies the next unfinished topic. Existing v0.2.0 local progress is preserved.

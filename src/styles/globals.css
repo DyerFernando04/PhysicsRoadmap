@@ -12,3 +12,19 @@
 .prior-label { display:block; font-size:11px; opacity:.75; }
 .path-button { border:1px solid #0d9488; border-radius:8px; padding:8px 14px; color:inherit; cursor:pointer; margin-top:8px; }
 .path-button:disabled { opacity:.65; cursor:default; }
+
+/* Resume learning */
+.resume-card { border-color:var(--primary); }
+.resume-heading { display:flex; align-items:center; gap:12px; }
+.resume-content { display:flex; align-items:center; gap:24px; justify-content:space-between; }
+.resume-details { flex:1; min-width:0; display:grid; gap:5px; max-width:620px; }
+.resume-details h3 { font-size:20px; }
+.resume-cta { display:inline-flex; align-items:center; justify-content:center; gap:8px; padding:10px 16px; background:#0f766e; color:#fff; border-radius:9px; font-weight:650; flex:none; }
+.resume-cta:hover { background:#115e59; }
+.topic-entry { display:flex; align-items:center; gap:6px; border:1px solid transparent; border-radius:8px; scroll-margin-top:80px; }
+.topic-entry .topic-row { flex:1; min-width:0; }
+.topic-entry.resume-highlight { border-color:var(--primary); background:var(--primary-soft); }
+.resume-bookmark { display:inline-flex; align-items:center; gap:5px; padding:7px; background:transparent; border:0; border-radius:6px; color:var(--muted); font-size:11px; flex:none; }
+.resume-bookmark:hover,.resume-bookmark.saved { background:var(--primary-soft); color:var(--primary); }
+.resume-bookmark.saved svg { fill:var(--primary); }
+@media(max-width:760px){.resume-content{align-items:stretch;flex-direction:column;gap:12px}.resume-bookmark span{display:none}.resume-bookmark{padding:10px}}

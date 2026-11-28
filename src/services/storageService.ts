@@ -4,8 +4,9 @@ export interface SavedData {
   completed: Record<string,string>; theme: Theme;
   prior: Record<string,boolean>; activePath: string; customCourses: string[];
   lastStudied: Record<string,string>;
+  resumeTopicId: string | null;
 }
-export const initialData: SavedData = {completed:{},theme:'system',prior:{},activePath:'physics-from-zero',customCourses:[],lastStudied:{}};
+export const initialData: SavedData = {completed:{},theme:'system',prior:{},activePath:'physics-from-zero',customCourses:[],lastStudied:{},resumeTopicId:null};
 function dateRecord(x:unknown): x is Record<string,string> {
   return !!x && typeof x==='object' && !Array.isArray(x) && Object.values(x).every(v=>typeof v==='string' && Number.isFinite(Date.parse(v)));
 }
@@ -19,7 +20,9 @@ export function parseSavedData(value:unknown): SavedData {
   if(!Array.isArray(customCourses)||!customCourses.every(v=>typeof v==='string')) throw new Error('Invalid custom path');
   const lastStudied=x.lastStudied??{};
   if(!dateRecord(lastStudied)||typeof (x.activePath??'')!=='string') throw new Error('Invalid activity');
-  return {completed:x.completed,theme:x.theme!,prior,activePath:x.activePath??initialData.activePath,customCourses:[...new Set(customCourses)],lastStudied};
+  const resumeTopicId=x.resumeTopicId??null;
+  if(resumeTopicId!==null&&typeof resumeTopicId!=='string') throw new Error('Invalid study point');
+  return {completed:x.completed,theme:x.theme!,prior,activePath:x.activePath??initialData.activePath,customCourses:[...new Set(customCourses)],lastStudied,resumeTopicId};
 }
 export function load(): {data:SavedData;warning:string|null} {
   try {const raw=localStorage.getItem(KEY);return {data:raw?parseSavedData(JSON.parse(raw)):initialData,warning:null};}
